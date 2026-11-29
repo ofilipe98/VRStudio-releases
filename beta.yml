@@ -1,39 +1,19 @@
-version: 0.6.21-beta.8
+version: 0.6.21-beta.9
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21-beta.8/Keystone-Studio-0.6.21-beta.8-x64.exe
-    sha512: IiIsb6xYGbzeRcaPyCIkDbSdEF0PrUpOLIGwwGOwVXH9IqFHXf1kLgDPwBwvAaa8+pwRtMCAVpA0Sx1aBAQ1Nw==
-    size: 614571649
-releaseDate: '2026-11-28T23:36:09Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21-beta.9/Keystone-Studio-0.6.21-beta.9-x64.exe
+    sha512: n5f3+fC+JWtZc2Bgikteg1iIdk+bbe70GEKT/5/e8DT2yXOY5OrfIfaEEOUMDnPL4MulZRukQzLyfOTeX4izJw==
+    size: 615111666
+releaseDate: '2026-11-29T17:54:57Z'
 releaseNotes: |
-  **v0.6.21-beta.8** · 18 mudanças de 1 colaborador
+  **v0.6.21-beta.9** · 2 mudanças de 1 colaborador
 
-  - **Remote.** Fase 6 - paridade restante das conversas, painéis e configurações do host.
-  - **Remote.** Fase 5 - Conexões → Ambientes: mapa, lista, diagnóstico, adicionar e dispositivos Tailscale.
-  - **Remote.** Fase 4 - conversas remotas operáveis no chat do desktop.
-  - **Remote.** Fase 3 - ambientes nativos na barra lateral e conversas remotas somente leitura.
-
-  ### Mais 9 correções e melhorias de desempenho.
+  - **Remote.** Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador.
+  - **Remote.** As fontes das abas remotas sem ciclo de importação.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(remote): fase 6 - paridade restante das conversas, painéis e configurações do host
-  * feat(remote): fase 5 - Conexões → Ambientes: mapa, lista, diagnóstico, adicionar e dispositivos Tailscale
-  * feat(remote): fase 4 - conversas remotas operáveis no chat do desktop
-  * feat(remote): fase 3 - ambientes nativos na barra lateral e conversas remotas somente leitura
-  * fix(providers): login do Antigravity limpa a sessão antes do estado final
-  * fix(ui): GC do QML roda cada coleta até o fim (QTBUG-148459)
-  * fix(ui): ícones e press scale sem aviso QML ao serem destruídos
-  * fix(chat): títulos seguem o t3 com os anexos e o corte de 50 caracteres
-  * test(ui): estabiliza cenarios Qt e isola os dados das fixtures
-  * fix(ui): janela do Studio com estilos de janela normal para FancyZones e Snap
-  * test(knowledge): raiz curta nos testes de nome do Markdown
-  * fix(knowledge): limita o nome do Markdown para o caminho caber em MAX_PATH
-  * fix(knowledge): grava temporários e backups além de MAX_PATH com prefixo estendido
-  * fix(chat): esconde o prompt de mensagem só com anexos como o t3
-  * fix(approval): segura steering após troca de permissão e registra a política efetiva do Codex
-  * feat(remote): fase 2 - cliente nativo tailscale, supervisor, snapshot e linhagem de sessao
-  * feat(remote): fase 1 - autenticacao tailnet nativa, aprovacao e descritor v1
-  * docs(remote): especifica ambientes remotos nativos pela Tailscale (Fase 0)
+  * fix(remote): as fontes das abas remotas sem ciclo de importação
+  * feat(remote): Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador
 
   </details>
