@@ -1,19 +1,23 @@
-version: 0.6.21-beta.9
+version: 0.6.21-beta.10
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21-beta.9/Keystone-Studio-0.6.21-beta.9-x64.exe
-    sha512: n5f3+fC+JWtZc2Bgikteg1iIdk+bbe70GEKT/5/e8DT2yXOY5OrfIfaEEOUMDnPL4MulZRukQzLyfOTeX4izJw==
-    size: 615111666
-releaseDate: '2026-11-29T17:54:57Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21-beta.10/Keystone-Studio-0.6.21-beta.10-x64.exe
+    sha512: DTVReR5Iz3kudfv9RuQFS3oYNKm9bmpeoKzKXVfo0jvpl4eYgiymjpXo4F/oP/CcADJNGxPr0bKLtZB0RHKvTw==
+    size: 615181565
+releaseDate: '2026-11-30T14:45:22Z'
 releaseNotes: |
-  **v0.6.21-beta.9** · 2 mudanças de 1 colaborador
+  **v0.6.21-beta.10** · 4 mudanças de 1 colaborador
 
-  - **Remote.** Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador.
-  - **Remote.** As fontes das abas remotas sem ciclo de importação.
+  - **Interface.** Deslizamento da roda não religa o fim da timeline no meio do caminho.
+  - **Interface.** Roda da timeline QML desliza em pixels inteiros e nunca recua.
+  - **Interface.** Avisos do Qt e eventos de renderização no studio.log.
+  - **Chat.** Anexos de turno sem resposta acompanham o próximo prompt.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(remote): as fontes das abas remotas sem ciclo de importação
-  * feat(remote): Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador
+  * fix(ui): deslizamento da roda não religa o fim da timeline no meio do caminho
+  * fix(ui): roda da timeline QML desliza em pixels inteiros e nunca recua
+  * fix(ui): avisos do Qt e eventos de renderização no studio.log
+  * fix(chat): anexos de turno sem resposta acompanham o próximo prompt
 
   </details>
