@@ -1,19 +1,17 @@
-version: 0.6.22-beta.2
+version: 0.6.22-beta.3
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.2/Keystone-Studio-0.6.22-beta.2-x64.exe
-    sha512: 6KFoNNwvP4sPKUaAnAp8KvY6bgKdmPalcoMRIF7KpwjhqEDOfupwTvQ5ZM3O13ZFyIPXazMcX7sOCKDsakDXpw==
-    size: 615173827
-releaseDate: '2026-12-01T13:45:26Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.3/Keystone-Studio-0.6.22-beta.3-x64.exe
+    sha512: CLzG4ExUnFxioBVXVsZahi2ynOAPm1qAk0zf3BGgwP16EKNw42PjOWe6MkkMMFwT9oGBWzWDwCudJyDqGvzetw==
+    size: 615231319
+releaseDate: '2026-12-01T18:13:00Z'
 releaseNotes: |
-  **v0.6.22-beta.2** · 2 mudanças de 1 colaborador
+  **v0.6.22-beta.3** · 1 mudança de 1 colaborador
 
-  - **Interface.** Botão quebrável do provider dimensionado pelo layout, sem rearranjo recursivo.
-  - **Auditoria DB.** Antigravity aprova as tools da auditoria pedidas pelo título do agy 1.5.
+  - **Interface.** Recorta maximizar nativo na área de trabalho e sincroniza estado no Windows.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(ui): botão quebrável do provider dimensionado pelo layout, sem rearranjo recursivo
-  * fix(audit): Antigravity aprova as tools da auditoria pedidas pelo título do agy 1.5
+  * fix(ui): recorta maximizar nativo na área de trabalho e sincroniza estado no Windows
 
   </details>
