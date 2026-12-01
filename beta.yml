@@ -1,20 +1,19 @@
-version: 0.6.22-beta.1
+version: 0.6.22-beta.2
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.1/Keystone-Studio-0.6.22-beta.1-x64.exe
-    sha512: NP5AwuVqSFLh57mzLJFHhZiBoLEdnlhl09QazwaEwJURwTZBeIx8L0jE8Pmkvp6wUu+JJiWA9kjR0K9rv7ZYvA==
-    size: 615182650
-releaseDate: '2026-12-01T02:44:23Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.2/Keystone-Studio-0.6.22-beta.2-x64.exe
+    sha512: 6KFoNNwvP4sPKUaAnAp8KvY6bgKdmPalcoMRIF7KpwjhqEDOfupwTvQ5ZM3O13ZFyIPXazMcX7sOCKDsakDXpw==
+    size: 615173827
+releaseDate: '2026-12-01T13:45:26Z'
 releaseNotes: |
-  **v0.6.22-beta.1** · 4 mudanças de 1 colaborador
+  **v0.6.22-beta.2** · 2 mudanças de 1 colaborador
 
-  - **Interface.** Caret próprio nos campos de texto, visível em x,5 com a janela maximizada.
+  - **Interface.** Botão quebrável do provider dimensionado pelo layout, sem rearranjo recursivo.
+  - **Auditoria DB.** Antigravity aprova as tools da auditoria pedidas pelo título do agy 1.5.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test(webhooks): repetição dentro da janela de dedupe sem corrida com o relógio
-  * test(browser): artefatos fora da viewport verificados pela regra, não por contagem
-  * fix(ui): caret próprio nos campos de texto, visível em x,5 com a janela maximizada
-  * chore(release): start 0.6.22
+  * fix(ui): botão quebrável do provider dimensionado pelo layout, sem rearranjo recursivo
+  * fix(audit): Antigravity aprova as tools da auditoria pedidas pelo título do agy 1.5
 
   </details>
