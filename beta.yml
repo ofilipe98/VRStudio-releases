@@ -1,23 +1,20 @@
-version: 0.6.21-beta.10
+version: 0.6.22-beta.1
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21-beta.10/Keystone-Studio-0.6.21-beta.10-x64.exe
-    sha512: DTVReR5Iz3kudfv9RuQFS3oYNKm9bmpeoKzKXVfo0jvpl4eYgiymjpXo4F/oP/CcADJNGxPr0bKLtZB0RHKvTw==
-    size: 615181565
-releaseDate: '2026-11-30T14:45:22Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.1/Keystone-Studio-0.6.22-beta.1-x64.exe
+    sha512: NP5AwuVqSFLh57mzLJFHhZiBoLEdnlhl09QazwaEwJURwTZBeIx8L0jE8Pmkvp6wUu+JJiWA9kjR0K9rv7ZYvA==
+    size: 615182650
+releaseDate: '2026-12-01T02:44:23Z'
 releaseNotes: |
-  **v0.6.21-beta.10** · 4 mudanças de 1 colaborador
+  **v0.6.22-beta.1** · 4 mudanças de 1 colaborador
 
-  - **Interface.** Deslizamento da roda não religa o fim da timeline no meio do caminho.
-  - **Interface.** Roda da timeline QML desliza em pixels inteiros e nunca recua.
-  - **Interface.** Avisos do Qt e eventos de renderização no studio.log.
-  - **Chat.** Anexos de turno sem resposta acompanham o próximo prompt.
+  - **Interface.** Caret próprio nos campos de texto, visível em x,5 com a janela maximizada.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(ui): deslizamento da roda não religa o fim da timeline no meio do caminho
-  * fix(ui): roda da timeline QML desliza em pixels inteiros e nunca recua
-  * fix(ui): avisos do Qt e eventos de renderização no studio.log
-  * fix(chat): anexos de turno sem resposta acompanham o próximo prompt
+  * test(webhooks): repetição dentro da janela de dedupe sem corrida com o relógio
+  * test(browser): artefatos fora da viewport verificados pela regra, não por contagem
+  * fix(ui): caret próprio nos campos de texto, visível em x,5 com a janela maximizada
+  * chore(release): start 0.6.22
 
   </details>
