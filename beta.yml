@@ -7,7 +7,7 @@ releaseDate: '2026-12-03T14:57:22Z'
 releaseNotes: |
   **v0.6.22-beta.6** · 43 mudanças de 1 colaborador
 
-  - **Voz e ditado no composer.** Nova tela **Configurações → Voz** com motor local 	ranscribe-cpp embutido, transcrição em nuvem (OpenAI, xAI e OpenRouter) e em outros ambientes, limpeza automática, dicionário de voz e ditado ao vivo no desktop e no cliente web (Ctrl+Shift+D).
+  - **Voz e ditado no composer.** Nova tela **Configurações → Voz** com motor local transcribe-cpp embutido, transcrição em nuvem (OpenAI, xAI e OpenRouter) e em outros ambientes, limpeza automática, dicionário de voz e ditado ao vivo no desktop e no cliente web (Ctrl+Shift+D).
   - **Composer e Markdown (T3 Nightly).** Edição inteligente em blocos de código cercados e listas, tecla de envio configurável em Configurações → Geral, prompts guardados com lista global, selo e menu (Ctrl+S), digitar/colar para focar o composer e atalhos Ctrl+Shift+M/E/A/H.
   - **Tabelas, prévia e desempenho do Markdown.** Menu de cópia de tabelas, prévia renderizada de Markdown, fade suave no streaming de respostas e sanitizer otimizado sem criar um HTMLParser por tag.
   - **Tela de Uso no padrão T3 Nightly.** Modal de Uso com filtros de ambientes e provedores, limites agrupados por provedor, visão de Custo/Tokens e seletores centralizados nas Configurações.
