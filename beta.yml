@@ -1,64 +1,17 @@
-version: 0.6.22-beta.6
+version: 0.6.22-beta.7
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.6/Keystone-Studio-0.6.22-beta.6-x64.exe
-    sha512: OgKFRa0K/xR+ZOvkR3PehiMciKwsoCq3wRxAJWevtWTWN0k4MweKwM3s06zXvTdBtJwIKa/aAoCSRK3uECOOFA==
-    size: 636007344
-releaseDate: '2026-12-03T14:57:22Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22-beta.7/Keystone-Studio-0.6.22-beta.7-x64.exe
+    sha512: lvicDMQ69RdLaXfaw3EgHfju5yfgvV8Qvj/l9JGSV9tT6cie3MYAX+vHr55vMhaxG4Z1hJeKelhozR+zzIUBvw==
+    size: 636010679
+releaseDate: '2026-12-03T17:18:54Z'
 releaseNotes: |
-  **v0.6.22-beta.6** · 43 mudanças de 1 colaborador
+  **v0.6.22-beta.7** · 1 mudança de 1 colaborador
 
-  - **Voz e ditado no composer.** Nova tela **Configurações → Voz** com motor local transcribe-cpp embutido, transcrição em nuvem (OpenAI, xAI e OpenRouter) e em outros ambientes, limpeza automática, dicionário de voz e ditado ao vivo no desktop e no cliente web (Ctrl+Shift+D).
-  - **Composer e Markdown (T3 Nightly).** Edição inteligente em blocos de código cercados e listas, tecla de envio configurável em Configurações → Geral, prompts guardados com lista global, selo e menu (Ctrl+S), digitar/colar para focar o composer e atalhos Ctrl+Shift+M/E/A/H.
-  - **Tabelas, prévia e desempenho do Markdown.** Menu de cópia de tabelas, prévia renderizada de Markdown, fade suave no streaming de respostas e sanitizer otimizado sem criar um HTMLParser por tag.
-  - **Tela de Uso no padrão T3 Nightly.** Modal de Uso com filtros de ambientes e provedores, limites agrupados por provedor, visão de Custo/Tokens e seletores centralizados nas Configurações.
-
-  ### Mais 13 correções e melhorias de desempenho.
+  - **Voz.** Pt-BR e paridade com o t3 Nightly 23edd5bf; nome do modelo OpenCode.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(orchestration): isolar childApprovalsChanged, guardar providers e manter painel rolavel
-  * fix(voz): um TypeError do motor não repete a transcrição
-  * fix(ui): picker de modelo de outro computador não esvazia ao abrir
-  * feat(orchestration): paridade de orquestracao, subagentes nativos, MCP deferred e UI com T3 Nightly
-  * feat(ui): tela de Uso como o modal do t3 Nightly e seletores centralizados
-  * fix(voice): resolve audit findings across remote, worker, bridges and web client
-  * fix(ui): achados da auditoria do composer e do Markdown
-  * fix(voz): elimina polish loop em MicrophoneTestRow e remove literais de produto em superfícies de voz
-  * style(voz): remove linhas em branco extras no fim dos testes de voz
-  * feat(web): ditado no composer do cliente web (microfone, prévia ao vivo, pílulas, assistente e testes)
-  * docs(voz): atualiza spec com runtime único, ambientes remotos e rotas cleanup-model
-  * feat(web): adiciona linha Modelo de limpeza em Configuracoes -> Voz para paridade 1:1 com desktop e t3
-  * feat(voz): expõe rotas GET/POST /api/v1/voice/cleanup-model no servidor web
-  * fix(voz): evita deadlock do Loader da aba Voz, corrige environmentTabs e sombra de enabled em CleanupSettings
-  * docs(voz): documenta captura segura e tela/ditado no cliente web em WEB_CLIENT.md
-  * docs(voz): corrige escapes literais na seção Configurações → Voz de INTERFACE.md
-  * refactor(voz): isola QtMultimedia em vrstudio.ui.speech, registra camada speech e corrige atalho/BOM
-  * feat(web): biblioteca de voz e tela Configuracoes -> Voz
-  * fix(voz): paridade 1:1 no cartão de modelo, lista vazia e seletor de microfone do assistente
-  * fix(ui): a timeline Chromium decide digitar-para-focar com o foco da página
-  * fix(voz): evita sobreposição do botão de microfone com os seletores do composer e atualiza documentação
-  * feat(voz): integra runtime único, ambientes remotos, limpeza no host e diálogo de nuvem
-  * feat(voz): tela Configurações → Voz com runtime e bridge próprios
-  * feat(voz): ditado no composer com microfone, prévia ao vivo e configuração inicial
-  * feat(ui): digitar/colar foca o composer e atalhos do composer (t3)
-  * feat(voz): transcrever em outro ambiente pelo cliente web
-  * feat(ui): prompts guardados com lista global, menu e selo como o t3 Nightly
-  * feat(ui): paridade t3 na edição do composer (cercas, listas e tecla de envio)
-  * feat(ui): menu de copia da tabela e previa de Markdown como no t3 Nightly
-  * fix(voz): cancelar o download mantém o parcial para retomar, como no t3
-  * build(voz): incorpora o motor transcribe-cpp e os dados do catálogo no EXE
-  * test(voz): serviço de voz com motor falso e ponta a ponta pelo processo isolado
-  * feat(voz): segmentacao de audio, processo isolado do motor e cliente
-  * feat(voz): serviço de voz do ambiente e composição do runtime
-  * feat(voz): máquina de estados do ditado e roteamento do atalho
-  * feat(voz): correcao pelo dicionario, hesitacoes e limpeza da transcricao
-  * feat(voz): transcricao em nuvem (OpenAI, xAI e OpenRouter)
-  * fix(voz): ordem de idiomas segue o t3 (comuns antes, colação pt-BR)
-  * feat(voz): idioma, recomendacao, navegador de modelos e ordem de microfones
-  * feat(voz): armazenamento de modelos, configurações do ambiente e preferências do cliente
-  * feat(voz): captura de microfone e teste de 10 s
-  * perf(timeline): sanitize do Markdown sem um HTMLParser por tag
-  * feat(voz): base da tela Voz — plano, especificação, contratos e catálogo
+  * feat(voz): pt-BR e paridade com o t3 Nightly 23edd5bf; nome do modelo OpenCode
 
   </details>
