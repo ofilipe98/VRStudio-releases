@@ -1,77 +1,76 @@
-version: 0.6.21
+version: 0.6.22
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.21/Keystone-Studio-0.6.21-x64.exe
-    sha512: qeogSyMilVrYueebKkurnlvylb1eQMiB7rGMvR6CxVo135fbsG6u/EfhHwNFUJgKWRZHpg/QDEXEzPaXoebvQQ==
-    size: 615135493
-releaseDate: '2026-11-30T17:32:44Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.22/Keystone-Studio-0.6.22-x64.exe
+    sha512: gpjfQ/Zy07BHpy0HUE318P3HEJgFsAvGRjNNVu4032qlRylr+Ku1tcV2+FcojX7ILXwt2gL0Z4mFRcqmfvrGvw==
+    size: 635984237
+releaseDate: '2026-12-03T18:32:51Z'
 releaseNotes: |
-  **v0.6.21** · 56 mudanças de 1 colaborador
+  **v0.6.22** · 55 mudanças de 1 colaborador
 
-  - **Remote.** Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador.
-  - **Remote.** Fase 6 - paridade restante das conversas, painéis e configurações do host.
-  - **Remote.** Fase 5 - Conexões → Ambientes: mapa, lista, diagnóstico, adicionar e dispositivos Tailscale.
-  - **Remote.** Fase 4 - conversas remotas operáveis no chat do desktop.
+  - **Voz.** Pt-BR e paridade com o t3 Nightly 23edd5bf; nome do modelo OpenCode.
+  - **Orchestration.** Paridade de orquestracao, subagentes nativos, MCP deferred e UI com T3 Nightly.
+  - **Interface.** Tela de Uso como o modal do t3 Nightly e seletores centralizados.
+  - **Interface Web.** Ditado no composer do cliente web (microfone, prévia ao vivo, pílulas, assistente e testes).
 
-  ### Mais 37 correções e melhorias de desempenho.
+  ### Mais 19 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(ui): deslizamento da roda não religa o fim da timeline no meio do caminho
-  * fix(ui): roda da timeline QML desliza em pixels inteiros e nunca recua
-  * fix(ui): avisos do Qt e eventos de renderização no studio.log
-  * fix(chat): anexos de turno sem resposta acompanham o próximo prompt
-  * fix(remote): as fontes das abas remotas sem ciclo de importação
-  * feat(remote): Rodar em, mapa de ambientes e todas as abas de Configurações no outro computador
-  * feat(remote): fase 6 - paridade restante das conversas, painéis e configurações do host
-  * feat(remote): fase 5 - Conexões → Ambientes: mapa, lista, diagnóstico, adicionar e dispositivos Tailscale
-  * feat(remote): fase 4 - conversas remotas operáveis no chat do desktop
-  * feat(remote): fase 3 - ambientes nativos na barra lateral e conversas remotas somente leitura
-  * fix(providers): login do Antigravity limpa a sessão antes do estado final
-  * fix(ui): GC do QML roda cada coleta até o fim (QTBUG-148459)
-  * fix(ui): ícones e press scale sem aviso QML ao serem destruídos
-  * fix(chat): títulos seguem o t3 com os anexos e o corte de 50 caracteres
-  * test(ui): estabiliza cenarios Qt e isola os dados das fixtures
-  * fix(ui): janela do Studio com estilos de janela normal para FancyZones e Snap
-  * test(knowledge): raiz curta nos testes de nome do Markdown
-  * fix(knowledge): limita o nome do Markdown para o caminho caber em MAX_PATH
-  * fix(knowledge): grava temporários e backups além de MAX_PATH com prefixo estendido
-  * fix(chat): esconde o prompt de mensagem só com anexos como o t3
-  * fix(approval): segura steering após troca de permissão e registra a política efetiva do Codex
-  * feat(remote): fase 2 - cliente nativo tailscale, supervisor, snapshot e linhagem de sessao
-  * fix(browser): escolhe o encoder WebM que o FFmpeg oferece na gravacao de aba
-  * fix(claude): alinha pin de alias, limites e retomada com t3 e exibe eventos de runtime
-  * fix(codex): retoma threads apos reinicio do app-server e corrige limites e historico
-  * fix(antigravity): corrige steering, sessoes quebradas e multi-instancia da re-auditoria
-  * docs(audit): record full regression gate results
-  * fix: resolve VRStudio integration regression blockers
-  * fix(audit): accept Antigravity tool names and summary metadata
-  * fix(claude): corrige bugs criticos e alinha runtime e limites com t3
-  * fix(codex): corrige bugs criticos e alinha protocolo codex 0.159 com t3
-  * fix(antigravity): corrige bugs criticos e alinha resiliencia agy 1.5 com t3
-  * fix(schema): exibe resultado e erros na indexacao e prioriza refresh do cartao
-  * fix(antigravity): reatribui handlers ao reutilizar sessão aquecida
-  * fix(vr,audit): remove persona do guia VR e limpa steering na Auditoria DB
-  * test(ui): ajusta testes para aba Logs, deep_storage e animacao do seletor de modelo
-  * fix(ui): restaura foco e cursor no composer após abertura e retorno ao chat
-  * fix(ui): reduz travamentos na troca de threads/seleção, melhora telemetria e adiciona aba Logs
-  * test(ui): aguarda selecao de Ctrl+A no Chromium antes de ler window.getSelection
-  * test(ui): aguarda montagem virtualizada em vez de qWait fixo em test_message_collapse
-  * fix(ui): remove binding loop no elide do seletor de modelo e reduz overhead da lista de mensagens
-  * fix(ui): habilita Colar no menu de contexto para imagem e arquivos
-  * fix: exclusão com caminhos longos e foco ao reordenar modelos
-  * test: isola o manifesto do CLI Antigravity entre testes
-  * fix(logs): nome do produto no resumo do diagnóstico vem de core.brand
-  * feat(logs): ciclo de vida dos turnos e pacote de diagnóstico
-  * fix(chat): anexos de texto grandes não estouram o limite do provider
-  * fix(ui): lista de provedores para de piscar durante atualizações
-  * feat(ui): adiciona dicas e setas de histórico ao cabeçalho
-  * fix(ui): estabiliza a timeline ao alternar detalhes da conversa
-  * feat(remote): fase 1 - autenticacao tailnet nativa, aprovacao e descritor v1
-  * docs(remote): especifica ambientes remotos nativos pela Tailscale (Fase 0)
-  * fix(ui): nome do produto via core.brand em Adicionar projeto
-  * feat(ui): Adicionar projeto e Nova conversa em paridade 1:1 com o t3 Nightly
-  * fix(ui): ancora o menu de correcao no ponto do clique direito
-  * chore(release): start 0.6.21
+  * fix(videos): renovar sessão do Endoo ao inventariar cursos
+  * feat(voz): pt-BR e paridade com o t3 Nightly 23edd5bf; nome do modelo OpenCode
+  * fix(orchestration): isolar childApprovalsChanged, guardar providers e manter painel rolavel
+  * fix(voz): um TypeError do motor não repete a transcrição
+  * fix(ui): picker de modelo de outro computador não esvazia ao abrir
+  * feat(orchestration): paridade de orquestracao, subagentes nativos, MCP deferred e UI com T3 Nightly
+  * feat(ui): tela de Uso como o modal do t3 Nightly e seletores centralizados
+  * fix(voice): resolve audit findings across remote, worker, bridges and web client
+  * fix(ui): achados da auditoria do composer e do Markdown
+  * fix(voz): elimina polish loop em MicrophoneTestRow e remove literais de produto em superfícies de voz
+  * style(voz): remove linhas em branco extras no fim dos testes de voz
+  * feat(web): ditado no composer do cliente web (microfone, prévia ao vivo, pílulas, assistente e testes)
+  * docs(voz): atualiza spec com runtime único, ambientes remotos e rotas cleanup-model
+  * feat(web): adiciona linha Modelo de limpeza em Configuracoes -> Voz para paridade 1:1 com desktop e t3
+  * feat(voz): expõe rotas GET/POST /api/v1/voice/cleanup-model no servidor web
+  * fix(voz): evita deadlock do Loader da aba Voz, corrige environmentTabs e sombra de enabled em CleanupSettings
+  * docs(voz): documenta captura segura e tela/ditado no cliente web em WEB_CLIENT.md
+  * docs(voz): corrige escapes literais na seção Configurações → Voz de INTERFACE.md
+  * refactor(voz): isola QtMultimedia em vrstudio.ui.speech, registra camada speech e corrige atalho/BOM
+  * feat(web): biblioteca de voz e tela Configuracoes -> Voz
+  * fix(voz): paridade 1:1 no cartão de modelo, lista vazia e seletor de microfone do assistente
+  * fix(ui): a timeline Chromium decide digitar-para-focar com o foco da página
+  * fix(voz): evita sobreposição do botão de microfone com os seletores do composer e atualiza documentação
+  * feat(voz): integra runtime único, ambientes remotos, limpeza no host e diálogo de nuvem
+  * feat(voz): tela Configurações → Voz com runtime e bridge próprios
+  * feat(voz): ditado no composer com microfone, prévia ao vivo e configuração inicial
+  * feat(ui): digitar/colar foca o composer e atalhos do composer (t3)
+  * feat(voz): transcrever em outro ambiente pelo cliente web
+  * feat(ui): prompts guardados com lista global, menu e selo como o t3 Nightly
+  * feat(ui): paridade t3 na edição do composer (cercas, listas e tecla de envio)
+  * feat(ui): menu de copia da tabela e previa de Markdown como no t3 Nightly
+  * fix(voz): cancelar o download mantém o parcial para retomar, como no t3
+  * build(voz): incorpora o motor transcribe-cpp e os dados do catálogo no EXE
+  * test(voz): serviço de voz com motor falso e ponta a ponta pelo processo isolado
+  * feat(voz): segmentacao de audio, processo isolado do motor e cliente
+  * feat(voz): serviço de voz do ambiente e composição do runtime
+  * feat(voz): máquina de estados do ditado e roteamento do atalho
+  * feat(voz): correcao pelo dicionario, hesitacoes e limpeza da transcricao
+  * feat(voz): transcricao em nuvem (OpenAI, xAI e OpenRouter)
+  * fix(voz): ordem de idiomas segue o t3 (comuns antes, colação pt-BR)
+  * feat(voz): idioma, recomendacao, navegador de modelos e ordem de microfones
+  * feat(voz): armazenamento de modelos, configurações do ambiente e preferências do cliente
+  * feat(voz): captura de microfone e teste de 10 s
+  * perf(timeline): sanitize do Markdown sem um HTMLParser por tag
+  * feat(voz): base da tela Voz — plano, especificação, contratos e catálogo
+  * feat(ui): cabeçalho da barra lateral com dois ícones, como o t3 Nightly
+  * test(ui): caret nativo registra quem tem o primeiro plano quando falta foco
+  * fix(ui): timeline resolve e consulta cada anexo uma vez por seleção
+  * fix(ui): recorta maximizar nativo na área de trabalho e sincroniza estado no Windows
+  * fix(ui): botão quebrável do provider dimensionado pelo layout, sem rearranjo recursivo
+  * fix(audit): Antigravity aprova as tools da auditoria pedidas pelo título do agy 1.5
+  * test(webhooks): repetição dentro da janela de dedupe sem corrida com o relógio
+  * test(browser): artefatos fora da viewport verificados pela regra, não por contagem
+  * fix(ui): caret próprio nos campos de texto, visível em x,5 com a janela maximizada
+  * chore(release): start 0.6.22
 
   </details>
