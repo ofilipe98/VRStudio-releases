@@ -1,18 +1,34 @@
-version: 0.6.23-beta.1
+version: 0.6.23-beta.2
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.1/Keystone-Studio-0.6.23-beta.1-x64.exe
-    sha512: wV/dznswmuzTrADsFPdav5h5Yxm2RvKL8j9mXrJ03lvp+za9BvP7GakZapUY+pDVQbiguLU76yRyDntouCRkUA==
-    size: 636060384
-releaseDate: '2026-12-03T19:19:02Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.2/Keystone-Studio-0.6.23-beta.2-x64.exe
+    sha512: B18x1cWdsGgqwKzirATwSbj/BpEkSmN9xVunounU27Sgets0a+HxH2CVg8VX6evu+L0bJR5HB+AGdM3Ry/71mA==
+    size: 636108181
+releaseDate: '2026-12-04T19:51:38Z'
 releaseNotes: |
-  **v0.6.23-beta.1** · 2 mudanças de 1 colaborador
+  **v0.6.23-beta.2** · 13 mudanças de 1 colaborador
 
-  - **Videos.** Respeitar o limite de consultas do Endoo.
+  - **Auditoria DB.** Explain what the PostgreSQL log can hold when files are denied.
+  - **Auditoria DB.** Sondagens independentes do preflight do Monitor em paralelo.
+  - **Chat.** Admitir o envio do composer fora da thread da interface.
+  - **History.** Resposta legada no mesmo tique da pergunta fecha a base.
+
+  ### Mais 4 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(videos): respeitar o limite de consultas do Endoo
-  * chore(release): start 0.6.23
+  * test(ui): repolir o plano de tarefas antes de mirar a linha pendente
+  * fix(history): resposta legada no mesmo tique da pergunta fecha a base
+  * fix(timeline): registrar saltos de rolagem que o leitor não pediu
+  * docs(audit): expose Docker log discovery in tool guidance
+  * docs(audit): explain Windows probe access to PostgreSQL logs
+  * docs(spec): record log evidence guidance for denied PostgreSQL logs
+  * feat(audit): explain what the PostgreSQL log can hold when files are denied
+  * fix(antigravity): sessão quente só para a sessão gravada que o turno pede
+  * fix(usage): reler bancos do Antigravity gravados no mesmo tique
+  * perf(audit): sondagens independentes do preflight do Monitor em paralelo
+  * perf(chat): admitir o envio do composer fora da thread da interface
+  * test(ui): repolir o layout QML em vez de esperar tempo fixo
+  * fix(ui): abrir a janela centralizada na tela principal
 
   </details>
