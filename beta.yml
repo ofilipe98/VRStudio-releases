@@ -1,47 +1,23 @@
-version: 0.6.23-beta.3
+version: 0.6.23-beta.4
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.3/Keystone-Studio-0.6.23-beta.3-x64.exe
-    sha512: kkBWFSeVzWI5RWyByEJMFDmH/5ubcww75z597Bis8ujcd8l2nQWnDAPvpMVOl+alRkQhANqJRoOEkemOCx1R0A==
-    size: 636332090
-releaseDate: '2026-12-08T17:15:27Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.4/Keystone-Studio-0.6.23-beta.4-x64.exe
+    sha512: KAPqZoaVFPVZ0XW8qK2+OVPWbQq7xKh7j6lXiA8dTkkOeN6ik7ZyR7fLRd5NDU1HJ+8vbkcRStGh7Ygxbf0/Ug==
+    size: 636483244
+releaseDate: '2026-12-09T00:04:02Z'
 releaseNotes: |
-  **v0.6.23-beta.3** · 26 mudanças de 1 colaborador
+  **v0.6.23-beta.4** · 4 mudanças de 1 colaborador
 
-  - **Claude.** Seguir TTL medido do cache na oferta de compactar.
-  - **Interface.** Contextualizar travamentos qt-native com estado da janela.
-  - **Interface.** Lembrar posição, tamanho e maximizado da janela.
-  - **Interface.** Transformar somente a cauda nova do Markdown em streaming.
-
-  ### Mais 18 correções e melhorias de desempenho.
+  - **Interface.** Paridade 1:1 de Composer e Markdown com T3 Nightly v0.1.16.
+  - **Startup.** Otimiza cold-start, incubacao QML e carregamento sob demanda.
+  - **Configurações.** Provedores local construído sobrevive à troca de computador.
+  - **Temas.** Orbs no scene graph e correções do bug hunt da aba Temas.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix: corrigir os achados da 2ª rodada do conselho
-  * docs(interface): incubação de Configurações com outro computador e saída antecipada
-  * fix: espera única medida para páginas incubadas e Provedores local oculto
-  * fix: corrigir os achados da 1ª rodada do conselho
-  * test(ui): roda do mouse em Configurações mede só categorias já incubadas
-  * test(ui): espera a incubação de Configurações nos testes do gate
-  * docs(idle-compaction): corrigir a origem do padrão de 70 min
-  * feat(claude): seguir TTL medido do cache na oferta de compactar
-  * fix(ui): incuba as categorias de Configurações sem travar a troca de aba
-  * fix(ui): fechar o turno sem reprojetar o historico inteiro
-  * perf(ui): transformar somente a cauda nova do Markdown em streaming
-  * perf(ui): cachear o catálogo do seletor de modelo por assinatura
-  * fix(ui): menu @ sem cache de títulos por identidade da lista
-  * perf(ui): reutiliza chaves de busca no menu @ do composer
-  * fix(ui): ações de "Rodar em" validam o estado atual, não o cache do QML
-  * perf(ui): indexar reconciliação e cachear estado da barra lateral
-  * fix(ui): catálogo de skills que chega do worker não abre o menu fechado
-  * fix(ui): reduz travamentos ao trocar de conversa e filtrar a barra lateral
-  * fix(ui): reveal nativo na segunda instância e catálogo forçado sem estado da interface
-  * perf(chat): varrer @arquivo e listar o projeto sem pathlib por entrada
-  * fix(ui): ler catálogo de skills fora da thread da interface
-  * fix(ui): repassar bytes originais das imagens da timeline
-  * feat(ui): contextualizar travamentos qt-native com estado da janela
-  * fix(ui): não listar pastas do navegador de projeto enquanto ele está oculto
-  * feat(ui): lembrar posição, tamanho e maximizado da janela
-  * fix(ui): comandos nativos e hit-test da barra de título
+  * feat(ui): paridade 1:1 de Composer e Markdown com T3 Nightly v0.1.16
+  * perf(startup): otimiza cold-start, incubacao QML e carregamento sob demanda
+  * fix(configurações): Provedores local construído sobrevive à troca de computador
+  * fix(temas): orbs no scene graph e correções do bug hunt da aba Temas
 
   </details>
