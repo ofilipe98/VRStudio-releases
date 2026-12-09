@@ -1,23 +1,46 @@
-version: 0.6.23-beta.4
+version: 0.6.23-beta.5
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.4/Keystone-Studio-0.6.23-beta.4-x64.exe
-    sha512: KAPqZoaVFPVZ0XW8qK2+OVPWbQq7xKh7j6lXiA8dTkkOeN6ik7ZyR7fLRd5NDU1HJ+8vbkcRStGh7Ygxbf0/Ug==
-    size: 636483244
-releaseDate: '2026-12-09T00:04:02Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.5/Keystone-Studio-0.6.23-beta.5-x64.exe
+    sha512: xHYtShBjK4sOXW7JhtFwUa+o1qrm7nchjvO4dp0NPEdLSMQaBOpoxvFUgHVgbOCtoIfEUe2olgFmvPPojdE6Sw==
+    size: 636648392
+releaseDate: '2026-12-09T06:37:06Z'
 releaseNotes: |
-  **v0.6.23-beta.4** · 4 mudanças de 1 colaborador
+  **v0.6.23-beta.5** · 25 mudanças de 1 colaborador
 
-  - **Interface.** Paridade 1:1 de Composer e Markdown com T3 Nightly v0.1.16.
-  - **Startup.** Otimiza cold-start, incubacao QML e carregamento sob demanda.
-  - **Configurações.** Provedores local construído sobrevive à troca de computador.
-  - **Temas.** Orbs no scene graph e correções do bug hunt da aba Temas.
+  - Respostas em streaming mais fluidas, com cache incremental de Markdown e atualização apenas dos trechos alterados.
+  - Abertura e navegação entre conversas mais rápidas, com pré-carregamento ao passar o ponteiro.
+  - Rascunhos preservados ao fechar, barra lateral com atualizações localizadas e seleção em Detalhes mantida durante o autosave.
+  - Hover, foco, menus, modais, rolagem e transições alinhados ao T3 Code Nightly.
+
+  ### Mais 20 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(ui): paridade 1:1 de Composer e Markdown com T3 Nightly v0.1.16
-  * perf(startup): otimiza cold-start, incubacao QML e carregamento sob demanda
-  * fix(configurações): Provedores local construído sobrevive à troca de computador
-  * fix(temas): orbs no scene graph e correções do bug hunt da aba Temas
+  * fix(ui): preserva detalhes no autosave e fecha regressões da integração
+  * fix(ui): evita ciclos na imagem lateral e deadlock do teste de abertura
+  * fix(timeline): nao divide blocos Insight multi-paragrafo no streaming
+  * docs(decisions): registra decisoes D2 e D3 de paridade 1:1 com o T3
+  * feat(ui): paridade 1:1 do composer desktop com T3 Code Nightly e traducao pt-BR
+  * perf(imports): adia renderizadores WebEngine, Monitor e bs4 para o primeiro uso
+  * perf(configuracoes): carrega paginas por URL e aquece a secao no hover
+  * perf(ui): monta paleta, seletor de projeto e dialogo de soneca sob demanda
+  * perf(startup): abre o shell com a conversa inicial e aquece por intencao
+  * docs(interface): timeline com fade CSS, LRU e imagens preguiçosas
+  * perf(timeline): projeções por chave, patches de cauda e imagens cacheadas
+  * perf(timeline): fade do topo em máscara CSS, contexto estável e LRU
+  * perf(chat): atualiza so a linha afetada e preserva o rascunho ao fechar
+  * perf(ui): barra lateral repinta so o que ainda nao esta pronto
+  * fix(ui): mantem ShaderEffectSource do backdrop oculto como fonte do blur
+  * fix(ui): suprime transicoes de cor durante a troca de tema
+  * feat(ui): entradas de dialogos, popups e tooltips fieis ao t3
+  * perf(ui): backdrop de modal do t3 e animacoes ociosas pausadas
+  * fix(ui): barra de rolagem estavel de 6 px com espera de saida
+  * fix(ui): hover, foco visivel e press dos controles base
+  * fix(ui): troca de aba e pagina sem transicao parcial em 0 ms
+  * perf(timeline): só publica deltas visíveis e une display/segments
+  * perf(timeline): divide o Markdown em blocos independentes no streaming
+  * test(storage): unir os with do teste do lock aninhado
+  * perf(storage): banco principal com os ajustes SQLite do T3 e lock reaproveitado
 
   </details>
