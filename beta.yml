@@ -1,23 +1,38 @@
-version: 0.6.23-beta.11
+version: 0.6.23-beta.12
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.11/Keystone-Studio-0.6.23-beta.11-x64.exe
-    sha512: H4i4eSETAkUS3vwWUEWKKBV5GDbjABkxS4rEOTBw/eax/758UWM80ztGGd7R8YTZEkOTeSbkUBdo/KddQSYS9Q==
-    size: 637245048
-releaseDate: '2026-12-11T01:11:07Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.12/Keystone-Studio-0.6.23-beta.12-x64.exe
+    sha512: INvBcOvsxFkZK1IFclyQeIW/3oUTlFUqY3KaiYMmVEywjhlnuNnQagHFnCoUKXgtrczueCzkFbXFN2iUw6mJdg==
+    size: 637347544
+releaseDate: '2026-12-11T03:53:22Z'
 releaseNotes: |
-  **v0.6.23-beta.11** · 5 mudanças de 1 colaborador
+  **v0.6.23-beta.12** · 17 mudanças de 1 colaborador
 
-  - **Interface.** Seletor de modelo do composer sem dica de hover.
-  - **Interface.** Todas as dicas de hover abrem após 600 ms, como no t3.
-  - **Interface.** Bordas translúcidas pintadas sobre o preenchimento, como no t3.
+  - **Interface.** Separa Studios da tailnet de Navegadores em Conexões.
+  - **Interface Web.** Separa acesso nativo dos Studios do acesso pelo navegador.
+  - **Correção.** Nome do produto via core.brand e isolamento do pyfakefs (gate).
+  - **Remote.** TimeoutError do socket conta como timeout, sem depender do relógio.
+
+  ### Mais 12 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test: modificador segurado por um teste não vaza para o próximo do worker
-  * fix(ui): seletor de modelo do composer sem dica de hover
-  * fix(ui): todas as dicas de hover abrem após 600 ms, como no t3
-  * refactor(remote): porta padrão e faixa de portas do Studio num só módulo
-  * fix(ui): bordas translúcidas pintadas sobre o preenchimento, como no t3
+  * test(remote): rota morta do failover reseta na hora
+  * fix: nome do produto via core.brand e isolamento do pyfakefs (gate)
+  * fix(remote): TimeoutError do socket conta como timeout, sem depender do relógio
+  * fix(remote): erro que chega com o prazo vencido conta como timeout
+  * fix(remote,web): nits da rodada 9 do council
+  * fix(remote): achados da rodada 8 do council
+  * fix(remote): achados da rodada 7 do council
+  * fix(remote): achados da rodada 6 do council
+  * fix(remote): achados da rodada 5 do council
+  * fix(remote,web): achados da rodada 4 do council
+  * fix(remote,web): achados da rodada 3 do council
+  * fix(remote,web): achados da rodada 2 do council
+  * fix(remote,web): achados da rodada 1 do council
+  * feat(ui): separa Studios da tailnet de Navegadores em Conexões
+  * fix(web): navegador pela Tailscale com consentimento próprio
+  * feat(web): separa acesso nativo dos Studios do acesso pelo navegador
+  * fix(remote): descoberta na faixa de portas, autorreparo de rota e motivos de erro
 
   </details>
