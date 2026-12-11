@@ -1,56 +1,23 @@
-version: 0.6.23-beta.10
+version: 0.6.23-beta.11
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.10/Keystone-Studio-0.6.23-beta.10-x64.exe
-    sha512: IoNfT9sUQVw5Ld/2qDGGSsxd3CVr92iLySnh4F2KlqBesIwAbUEuKO1wHykqm5KX+5HJ1r2UsFOsuMQup4EV9g==
-    size: 637238681
-releaseDate: '2026-12-10T23:13:24Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.11/Keystone-Studio-0.6.23-beta.11-x64.exe
+    sha512: H4i4eSETAkUS3vwWUEWKKBV5GDbjABkxS4rEOTBw/eax/758UWM80ztGGd7R8YTZEkOTeSbkUBdo/KddQSYS9Q==
+    size: 637245048
+releaseDate: '2026-12-11T01:11:07Z'
 releaseNotes: |
-  **v0.6.23-beta.10** · 35 mudanças de 1 colaborador
+  **v0.6.23-beta.11** · 5 mudanças de 1 colaborador
 
-  - **Diagnostics.** Record short composer surface transitions.
-  - **Interface.** Retomar e adormecer até a renovação no cartão de limite (t3).
-  - **Uso.** Soma os computadores conectados no filtro de ambientes.
-  - **Interface.** Usage-limit card as t3 UsageLimitRecoveryBanner 1:1.
-
-  ### Mais 28 correções e melhorias de desempenho.
+  - **Interface.** Seletor de modelo do composer sem dica de hover.
+  - **Interface.** Todas as dicas de hover abrem após 600 ms, como no t3.
+  - **Interface.** Bordas translúcidas pintadas sobre o preenchimento, como no t3.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(uso): falha real substitui o aviso "não terminou a tempo" da conta remota
-  * fix(uso): leitura remota atrasada marca só as contas ainda em leitura
-  * fix(uso,ui): limites remotos em leitura mostram a falha; cartão web e faixa de upload cabem no estreito
-  * fix(uso,ui): limites remotos desatualizados avisam; ações do cartão cabem no estreito
-  * fix(uso): host responde /usage/limits só por si, sem consultar os conectados
-  * fix(janela): repinta a janela inteira quando a sessão RDP volta
-  * fix(webhooks): drain all rejected uploads before closing transport
-  * fix(schema): conselho R5 — exportação portátil não lê nem leva .FDB de schema/
-  * fix(schema): conselho R4 — publicar sobre um link ao .FDB não o lê
-  * fix(schema): conselho R3 — caminho publicado ligado ao .FDB e caminho malformado
-  * fix(schema): conselho R2 — .FDB recusado pelo arquivo real, não pelo nome digitado
-  * fix(schema): conselho R1 — .FDB recusado, escolha lembrada e rótulos da saúde
-  * feat(diagnostics): record short composer surface transitions
-  * feat(ui): retomar e adormecer até a renovação no cartão de limite (t3)
-  * fix(sidebar): ambiente remoto na linha de baixo do cartão, como no t3
-  * fix(remoto): anexo sobe ao entrar no composer, como no t3
-  * feat(uso): soma os computadores conectados no filtro de ambientes
-  * fix(sidebar): cartões com 78 px sempre, como o t3 atual
-  * fix(ui): auditoria DB mostra o modo de permissão sob o composer
-  * feat(ui): usage-limit card as t3 UsageLimitRecoveryBanner 1:1
-  * fix(remoto): seletor da tela inicial lista projetos remotos
-  * fix(ui): contagem de Concluídas perdia conversa movida e concluída
-  * fix(ui): match T3 delay for usage tooltip
-  * fix(ui): remove context meter from conversation details
-  * fix(remoto): setModel aplica o tier padrao do modelo personalizado (R5)
-  * fix(remoto): restos da rodada 4 do conselho (Opus 9.5, Sol 9.5)
-  * fix(remoto): espera da descoberta presa ao pedido, nao ao relogio (Sol 9.3)
-  * fix(remoto): achados da rodada 3 do conselho (Opus 9.4)
-  * test(web): tipagem estrita no teste do acesso inicial da conversa nova
-  * fix(remoto): achados da rodada 2 do conselho (Opus 9.0, Sol 9.0)
-  * fix(remoto): achados da rodada 1 do conselho (Opus 8.5, Sol 8.5)
-  * fix(remoto): corrige os achados da auditoria do acesso remoto (10/12)
-  * feat(schema): schemas Firebird PDV.FDB e VR.FDB ao lado do PostgreSQL
-  * feat(diagnostico): resumo com CPU e memoria; log das fases da conexao remota
-  * fix(ui): intervalo do GIL nunca abaixo de 1 ms; janela abria vazia
+  * test: modificador segurado por um teste não vaza para o próximo do worker
+  * fix(ui): seletor de modelo do composer sem dica de hover
+  * fix(ui): todas as dicas de hover abrem após 600 ms, como no t3
+  * refactor(remote): porta padrão e faixa de portas do Studio num só módulo
+  * fix(ui): bordas translúcidas pintadas sobre o preenchimento, como no t3
 
   </details>
