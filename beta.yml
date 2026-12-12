@@ -1,20 +1,18 @@
-version: 0.6.24-beta.1
+version: 0.6.24-beta.2
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24-beta.1/Keystone-Studio-0.6.24-beta.1-x64.exe
-    sha512: ljizrpyLhjWM1/uZLtTpbKxHBH/5kR1tr7oiwSeNel51QnYbY6SuDmGfZw7IhikJpdeE2QoJbEQ1KOBG9CWjoQ==
-    size: 638174846
-releaseDate: '2026-12-12T11:55:51Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24-beta.2/Keystone-Studio-0.6.24-beta.2-x64.exe
+    sha512: OEEF5/R5KE4a2PSITh7bKJHcbg1b/YsyYU6M0tXL1lEYV8KHhEbXNCGh/qy3GWeRBBJIHN2GX8z90agBNK6zTw==
+    size: 633410535
+releaseDate: '2026-12-12T14:00:03Z'
 releaseNotes: |
-  **v0.6.24-beta.1** · 3 mudanças de 1 colaborador
+  **v0.6.24-beta.2** · 2 mudanças de 1 colaborador
 
-  - **Release.** Prepara e valida a candidata Beta antes da publicação.
-  - **Interface.** Acelera a abertura a frio do Studio e das Configurações.
+  - **Interface.** Corrige o contraste entre a barra lateral e o chat no VR Code escuro.
 
   <details>
   <summary>Registro completo</summary>
 
-  * perf(release): prepara e valida a candidata Beta antes da publicação
-  * perf(ui): acelera a abertura a frio do Studio e das Configurações
-  * chore(release): start 0.6.24
+  * test(chat): verifica o autosave sem depender de uma espera menor que o debounce
+  * fix(ui): corrige o contraste entre a barra lateral e o chat no VR Code escuro
 
   </details>
