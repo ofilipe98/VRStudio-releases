@@ -1,51 +1,17 @@
-version: 0.6.23-beta.13
+version: 0.6.23-beta.14
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.13/Keystone-Studio-0.6.23-beta.13-x64.exe
-    sha512: c0virbUF2cw6m+fI5EWH7g5KRb6+I3XxDOdzBG8+4n3q4ZqXB09IQVXQOUG8HG4CDnMLM7eTynsV9psVUR/BCw==
-    size: 638136627
-releaseDate: '2026-12-11T19:26:22Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.23-beta.14/Keystone-Studio-0.6.23-beta.14-x64.exe
+    sha512: Ch/t1Nxl4hcLeE13V2SpWNY9Bvvtf8pWSZjyqLqBWHyh87GrPMI2Yk45QVSJ9dq9PjtHaHbm/IdXSt/0A9HcNA==
+    size: 638175623
+releaseDate: '2026-12-12T01:30:49Z'
 releaseNotes: |
-  **v0.6.23-beta.13** · 30 mudanças de 1 colaborador
+  **v0.6.23-beta.14** · 1 mudança de 1 colaborador
 
-  - **Temas.** Editor flutuante do T3 com previa, mescla e inspetor.
-  - **Temas.** Biblioteca e esquema de cores 1:1 com o T3 Code.
-  - **Temas.** Adicionar tema com import VS Code e Open VSX 1:1.
-  - **Temas.** Arte do ambiente só em temas embutidos com sidebarArtwork.
-
-  ### Mais 20 correções e melhorias de desempenho.
+  - **Interface.** Recupera a janela após travas e evita trabalho redundante no início e em Aplicativos.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(temas): canais sRGB fora da gama seguem o T3 sem corte em 0..1
-  * fix(temas): exportar nunca trunca o arquivo e texto salvo inválido é reparado
-  * fix(temas): alfa e canal sRGB enormes, preferências aninhadas
-  * fix(temas): JSON de tema que não vira texto é erro de importação
-  * fix(temas): cor com número enorme não quebra a biblioteca de temas
-  * fix(temas): número malformado numa cor é tema inválido, não exceção
-  * fix(temas): limpar a busca do Open VSX não cancela a instalação
-  * fix(temas): correções do conselho para o beta
-  * fix(ambientes): mostrar só os ambientes adicionados
-  * docs(temas): confirmação de importação de tema como no t3
-  * fix(temas): correções do gate de integração da aba Temas
-  * docs(decisões): aba Temas 1:1 com o T3 Code
-  * fix(paths): pasta removida não é recuperada por âncora ao reabrir o banco
-  * feat(temas): editor flutuante do T3 com previa, mescla e inspetor
-  * docs(providers): record completed nightly parity validation
-  * feat(temas): biblioteca e esquema de cores 1:1 com o T3 Code
-  * fix(codex): retire orphan goal work with its app-server transport
-  * feat(temas): adicionar tema com import VS Code e Open VSX 1:1
-  * fix(providers): validate native outcome and catalog consumer contracts
-  * feat(temas): arte do ambiente só em temas embutidos com sidebarArtwork
-  * feat(temas): paleta de comandos com tema, aparência e editor
-  * fix(codex): preserve explicit goal pauses and stop during resume
-  * fix(paths): recuperação por âncora só para caminhos que não existem aqui
-  * feat(providers): port T3 nightly 6055 provider behavior and regressions
-  * fix(scratch): âncora nunca atravessa scratch e exportação o exclui
-  * feat(temas): modelo e temas embutidos do T3 Code
-  * fix(scratch): base na raiz de um volume e âncoras de qualquer scratch
-  * fix(scratch): pasta das conversas fora da base também nos casos de borda
-  * fix(vr): conversas fora da base e guia VR só com o que a base tem
-  * fix(opencode): retries e compactação do OpenCode 2 aparecem no status e no log
+  * fix(ui): recupera a janela após travas e evita trabalho redundante no início e em Aplicativos
 
   </details>
