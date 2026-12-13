@@ -1,33 +1,21 @@
-version: 0.6.24-beta.3
+version: 0.6.24-beta.4
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24-beta.3/Keystone-Studio-0.6.24-beta.3-x64.exe
-    sha512: IVL53zyNupvpxGiX9v72cYTYeRpI2VfYwggJi5qTsgwchmYcbdUlNq3g7vit0p6C4Vl6I9CCfFxoPrxDPHktCQ==
-    size: 638293724
-releaseDate: '2026-12-13T16:42:24Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24-beta.4/Keystone-Studio-0.6.24-beta.4-x64.exe
+    sha512: 7jl1gZDUzxbLYnTkS/8OaqL1Qsn3aff7t7lVSGYQA7dB5UFXv8t605QGUr3VYprtdduVW5k0t/r3mtKR8I1cwQ==
+    size: 638295554
+releaseDate: '2026-12-13T19:16:37Z'
 releaseNotes: |
-  **v0.6.24-beta.3** · 12 mudanças de 1 colaborador
+  **v0.6.24-beta.4** · 3 mudanças de 1 colaborador
 
-  - **Remote.** Anexos em blocos de 4 MiB e registro de chamadas remotas lentas.
-  - **Remote.** Tira a espera de ~15 ms de cada chamada remota.
-  - **Remote.** Seletor remoto não sonda de novo provider ausente a cada leitura.
-  - Documentar reauditoria e homologação do limite FETCH.
-
-  ### Mais 4 correções e melhorias de desempenho.
+  - **Interface.** Filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal.
+  - **Composer.** Chave "VR" no lugar do chip Agente VR.
+  - **Remote.** Connect remoto não pergunta SO_ERROR depois de concluir.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(remote): seletor remoto não sonda de novo provider ausente a cada leitura
-  * docs: gate completo roda numa unica maquina
-  * Documentar reauditoria e homologação do limite FETCH
-  * Auditoria DB: preservar limites FETCH explícitos na avaliação de cobertura
-  * fix(ui): hover dos controles não passa por uma caixa escura
-  * fix(speech): modelo vinculado por symlink sem o prefixo \\?\
-  * perf(remote): anexos em blocos de 4 MiB e registro de chamadas remotas lentas
-  * fix(web): aviso do build web chega com o switch; teste do connect abortado na camada nova
-  * perf(remote): tira a espera de ~15 ms de cada chamada remota
-  * fix(web): tira a verificação do build web da thread da UI do host
-  * docs: proíbe criar branch remota sem autorização do usuário
-  * Auditoria DB: controlar leituras concorrentes e validar evidências e entrega de resultados
+  * feat(ui): filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal
+  * feat(composer): chave "VR" no lugar do chip Agente VR
+  * perf(remote): connect remoto não pergunta SO_ERROR depois de concluir
 
   </details>
