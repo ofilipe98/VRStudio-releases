@@ -1,21 +1,83 @@
-version: 0.6.24-beta.4
+version: 0.6.25-beta.1
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24-beta.4/Keystone-Studio-0.6.24-beta.4-x64.exe
-    sha512: 7jl1gZDUzxbLYnTkS/8OaqL1Qsn3aff7t7lVSGYQA7dB5UFXv8t605QGUr3VYprtdduVW5k0t/r3mtKR8I1cwQ==
-    size: 638295554
-releaseDate: '2026-12-13T19:16:37Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.1/Keystone-Studio-0.6.25-beta.1-x64.exe
+    sha512: 9HjaGEbWc87INC9pDjLlhFu84H1jOrs/8liHmfpmE4O87K2cgphpc3dq+sldsruldVhQ4dVyXKDXRDu5QjiV0w==
+    size: 635712172
+releaseDate: '2026-12-14T20:44:40Z'
 releaseNotes: |
-  **v0.6.24-beta.4** · 3 mudanças de 1 colaborador
+  **v0.6.25-beta.1** · 62 mudanças de 2 colaboradores
 
-  - **Interface.** Filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal.
-  - **Composer.** Chave "VR" no lugar do chip Agente VR.
-  - **Remote.** Connect remoto não pergunta SO_ERROR depois de concluir.
+  - Escolha onde executar cada conversa e configure o balanceamento automático entre computadores.
+  - Mencione conversas e máquinas com @. Referências a caminhos absolutos mantêm o rascunho no computador de origem.
+  - Imagens em Markdown ficam separadas por conversa, mesmo quando os arquivos têm o mesmo nome.
+  - O cliente web recupera envios interrompidos e reaproveita anexos ao retomar a primeira mensagem.
+
+  ### Mais 21 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(ui): filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal
-  * feat(composer): chave "VR" no lugar do chip Agente VR
-  * perf(remote): connect remoto não pergunta SO_ERROR depois de concluir
+  * fix(remoto): isole mídia e referências e recupere entregas, tarefas e revisões da web
+  * test(interface): confira a pasta e a dica de Workspace no cartão compacto
+  * test(remoto): cubra fixados e seleção por teclado com balanceamento opcional
+  * feat(remoto): balanceamento de carga com preferência nas Configurações (C09, E06)
+  * fix(pdf): estabilize a rolagem e limite a renderização de páginas extremas e com erro
+  * feat(interface): previa de PDF do desktop sem corte e com senha local (D07)
+  * fix(agenda): preserve o editor e o escopo de todas as máquinas na reconexão
+  * feat(remoto): escopo Todas as máquinas nas tarefas agendadas (E05)
+  * fix(remoto): revalide as permissões e o rascunho antes de gravar transcritos
+  * feat(remoto): menção @ de conversa e de máquina de outro ambiente (C06)
+  * fix(remoto): valide a versão confirmada e separe Automático das máquinas fixadas
+  * feat(remoto): atualizar, tentar de novo e atualizar todos na lista (B07)
+  * feat(remoto): pin por item, separadores e atalho nos seletores de ambiente (B03)
+  * fix(remoto): confira o conteúdo dos arquivos ao retomar uma transferência
+  * fix(web): limite a descompressão de documentos e cancele leituras de PDF
+  * feat(remoto): seleção automática de máquina com a carga real do host (C09, E06)
+  * fix(links): proteja o destino do rascunho e copie prompts do editor web
+  * fix(browser): exija o interceptor antes de carregar HTML isolado
+  * fix(remoto): contrato de entrega do ThreadHandoff (E01)
+  * feat(web): prévia de PDF e de documentos no painel de arquivos (D07)
+  * feat(remoto): prévia de PDF, Office, OpenDocument e RTF no painel de arquivos (D07)
+  * fix(browser): interceptor do perfil isolado do HTML no objeto real
+  * fix(web): leitura incremental do detalhe sempre recalcula as linhas (D06)
+  * feat(remoto): projecao do host legivel offline, Roda em na agenda e Uso parcial
+  * fix(remoto): corpo da edicao da fila sem anexos volta ao do t3
+  * feat(remoto): anexos na resposta a pergunta do agente (C10)
+  * feat(remoto): edicao da fila do host com anexos (C05)
+  * feat(links): links de prompt no desktop e no cliente web (C11)
+  * feat(remoto): mencao @modelo no composer (C06)
+  * fix(web): preserva rascunho, foco e rolagem na timeline virtual (F04, F09)
+  * feat(web): composer rico (Tiptap) e timeline virtualizada (F09, F04)
+  * docs(remoto): registra a decisão sobre as melhorias de ambientes do T3
+  * fix(remoto): limita a cópia à pasta da conversa e protege arquivos do destino (E01)
+  * feat(remoto): mover a conversa inteira para outro computador (E01)
+  * fix(remoto): publica também a saúde do host no descritor do desktop (A07, B04)
+  * feat(remoto): paridade das telas de ambientes com o T3 (B03-B15, C09, E06)
+  * test(web): delta do detalhe simula a invalidação que o app emite (D06 × F04)
+  * feat(remoto): detalhe incremental do host e prévias de arquivo (D06, D07)
+  * feat(remoto): plano/etapas do host na barra de tarefas e menu de link de arquivo remoto (D05, D08)
+  * feat(remoto): imagem e mídia de conversa do host servidas pelo host (D01, D02, D04)
+  * docs(interface): composer da web segue o texto Markdown do desktop, não o Tiptap (F09)
+  * feat(web): reconexão incremental, revisões por recurso e projeção reaproveitada (F03, F04)
+  * docs(remoto): lista os testes da frente C na especificacao
+  * test(remoto): atualiza o contrato do @ remoto e protege alvo sem sessao
+  * docs(remoto): registra a lacuna de anexos na resposta a pergunta do agente
+  * fix(remoto): edicao da fila do host preserva os anexos da mensagem
+  * feat(remoto): stash guarda o ambiente e recusa restaurar noutro computador
+  * feat(remoto): rascunho do composer e identidade do rascunho do host persistem
+  * feat(remoto): Stop do host com «Parando…» e guarda de duplo clique
+  * fix(remoto): menu @, pastas e catalogo do host no composer de outro computador
+  * fix(remoto): escopo do par preso ao cliente autenticado (E02)
+  * feat(remoto): escopo do par no host e acompanhamento da tarefa delegada
+  * fix(remoto): hedge não repete download binário de anexo (A04)
+  * refactor(conexoes): a linha usa a regra única de "esperado offline" (A07, B01)
+  * docs(remoto): especificação da retomada, descoberta, hedge e saúde do host
+  * feat(remoto): retomada, descoberta, hedge e saúde do host (A01, A03, A04, A05, A07, B01)
+  * feat(web): links de pareamento e pedidos pendentes duráveis (A06)
+  * feat(web): rascunhos por ambiente, conversa excluída, envio otimista e layout estreito (F05, F06, F07, F10, F11)
+  * feat(web): recibos, criação atômica e evento de acesso no host (F01, F02, F08, F11)
+  * fix(ui): evita leituras repetidas do clipboard e restaura a resolução dos modais
+  * feat(conexoes): pedido da tailnet só com Recusar e Aprovar
+  * chore(release): start 0.6.25
 
   </details>
