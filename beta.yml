@@ -1,24 +1,19 @@
-version: 0.6.25-beta.3
+version: 0.6.25-beta.4
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.3/Keystone-Studio-0.6.25-beta.3-x64.exe
-    sha512: dflDmqeCwewQg3GhzXETXWj7irQ/bN3JH+Xa5qkxEv6ls591v7XKf6bP7gVg5DQ6LHwhPPaFjRQ65Y2Ht+/Y6w==
-    size: 635973664
-releaseDate: '2026-12-15T17:57:18Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.4/Keystone-Studio-0.6.25-beta.4-x64.exe
+    sha512: lB1R4nUVSTs3y8CEzMtrIp/3las0y6qwZOENAP6J1GFV8MejMsqBKsTQtH9R3gOlNQPKbHbY1fcGmArpKdn2rg==
+    size: 635972420
+releaseDate: '2026-12-15T20:51:02Z'
 releaseNotes: |
-  **v0.6.25-beta.3** · 5 mudanças de 1 colaborador
+  **v0.6.25-beta.4** · 2 mudanças de 1 colaborador
 
-  - **Interface.** Otimize fluidez da interface e abertura de páginas para <= 20ms.
-  - **Build.** Reaproveite o ccache entre releases e dimensione os jobs C pelo hardware.
-  - **Timeline.** Roteie redução adiada de tools por _extract_tool_entry.
-  - **Timeline.** Registrar o retorno ao deslocamento da conversa deixada.
+  - **Composer.** Anexar abre direto o seletor de arquivos.
+  - **Timeline.** Registre e recupere a roda para baixo devolvida pelo compositor.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(timeline): roteie redução adiada de tools por _extract_tool_entry
-  * perf(ui): otimize fluidez da interface e abertura de páginas para <= 20ms
-  * docs(build): jobs C pelo hardware, __helpers.h estável e medição do ccache
-  * fix(timeline): registrar o retorno ao deslocamento da conversa deixada
-  * perf(build): reaproveite o ccache entre releases e dimensione os jobs C pelo hardware
+  * feat(composer): Anexar abre direto o seletor de arquivos
+  * fix(timeline): registre e recupere a roda para baixo devolvida pelo compositor
 
   </details>
