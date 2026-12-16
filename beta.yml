@@ -1,19 +1,35 @@
-version: 0.6.25-beta.4
+version: 0.6.25-beta.5
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.4/Keystone-Studio-0.6.25-beta.4-x64.exe
-    sha512: lB1R4nUVSTs3y8CEzMtrIp/3las0y6qwZOENAP6J1GFV8MejMsqBKsTQtH9R3gOlNQPKbHbY1fcGmArpKdn2rg==
-    size: 635972420
-releaseDate: '2026-12-15T20:51:02Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.5/Keystone-Studio-0.6.25-beta.5-x64.exe
+    sha512: LhnRVy9D8j7z5Xp7yJR+DZ9nky3gRHI3PiBRGe0CpUw0v96eMS327DVPOjp8WRWnPWbltXrHLleIYEbgLdZ8Zg==
+    size: 636914457
+releaseDate: '2026-12-16T22:19:38Z'
 releaseNotes: |
-  **v0.6.25-beta.4** · 2 mudanças de 1 colaborador
+  **v0.6.25-beta.5** · 14 mudanças de 1 colaborador
 
-  - **Composer.** Anexar abre direto o seletor de arquivos.
-  - **Timeline.** Registre e recupere a roda para baixo devolvida pelo compositor.
+  - **Antigravity.** Paridade com o t3 nightly 6316 (1ª rodada).
+  - **Auditoria.** Mesmas features dos outros chats.
+  - **Antigravity.** Corrige as falhas do gate completo da 2ª rodada.
+  - **Interface Web.** Só opções normalizadas do provider reordenam a aprovação.
+
+  ### Mais 9 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(composer): Anexar abre direto o seletor de arquivos
-  * fix(timeline): registre e recupere a roda para baixo devolvida pelo compositor
+  * fix(antigravity): corrige as falhas do gate completo da 2ª rodada
+  * fix(web): só opções normalizadas do provider reordenam a aprovação
+  * fix(antigravity): fecha ui-11, ACP-19 e o aviso sem ToolTip na integração
+  * fix(antigravity): paridade de UI de aprovação, conta, runtime, assistente e alias
+  * fix(antigravity): fecha pendências da integração da 2ª rodada
+  * fix(antigravity): paridade do desfecho do turno e filhos/swarm (2ª rodada)
+  * fix(antigravity): corrige lacunas W4 de instalação, runtime, login e logout
+  * fix(antigravity): paridade de adapter, permissões e geração de texto (2ª rodada)
+  * fix(antigravity): banner de status do provedor e setup no seletor de modelos
+  * fix(antigravity): limites, skills e histórico de uso em paridade com o t3
+  * fix(antigravity): alinhar ACP, arquivos e configuracao ao t3
+  * feat(antigravity): paridade com o t3 nightly 6316 (1ª rodada)
+  * test: corrige falhas do gate da auditoria com features dos outros chats
+  * feat(auditoria): mesmas features dos outros chats
 
   </details>
