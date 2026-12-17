@@ -1,35 +1,35 @@
-version: 0.6.25-beta.5
+version: 0.6.25-beta.6
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.5/Keystone-Studio-0.6.25-beta.5-x64.exe
-    sha512: LhnRVy9D8j7z5Xp7yJR+DZ9nky3gRHI3PiBRGe0CpUw0v96eMS327DVPOjp8WRWnPWbltXrHLleIYEbgLdZ8Zg==
-    size: 636914457
-releaseDate: '2026-12-16T22:19:38Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.6/Keystone-Studio-0.6.25-beta.6-x64.exe
+    sha512: wM+/jeVoABsEJIrOtMmQV5jZsiGiX5WUpB5GmapiCco/x7t47lw38hVO2JZGi57XSWw2Ko8b3qF0nNn1f+Mu0Q==
+    size: 643019099
+releaseDate: '2026-12-17T22:33:53Z'
 releaseNotes: |
-  **v0.6.25-beta.5** · 14 mudanças de 1 colaborador
+  **v0.6.25-beta.6** · 14 mudanças de 1 colaborador
 
-  - **Antigravity.** Paridade com o t3 nightly 6316 (1ª rodada).
-  - **Auditoria.** Mesmas features dos outros chats.
-  - **Antigravity.** Corrige as falhas do gate completo da 2ª rodada.
-  - **Interface Web.** Só opções normalizadas do provider reordenam a aprovação.
+  - **Abertura do Studio.** As notificações do Windows agora carregam em um processo separado para evitar que a janela congele durante a inicialização.
+  - **Documentos internos.** Em Wiki e KB → Importar e exportar, adicione arquivos PDF, DOCX, XLSX, CSV, TXT ou Markdown de até 50 MB por arquivo.
+  - **Conversas remotas.** O envio com anexos aparece de imediato na conversa. Clique no aviso de conclusão de um subagente para abrir a conversa dele.
+  - **Uso.** Totais e gráficos mostram os novos valores assim que o histórico chega. A atualização do mesmo período mantém os números visíveis.
 
-  ### Mais 9 correções e melhorias de desempenho.
+  ### Mais 10 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(antigravity): corrige as falhas do gate completo da 2ª rodada
-  * fix(web): só opções normalizadas do provider reordenam a aprovação
-  * fix(antigravity): fecha ui-11, ACP-19 e o aviso sem ToolTip na integração
-  * fix(antigravity): paridade de UI de aprovação, conta, runtime, assistente e alias
-  * fix(antigravity): fecha pendências da integração da 2ª rodada
-  * fix(antigravity): paridade do desfecho do turno e filhos/swarm (2ª rodada)
-  * fix(antigravity): corrige lacunas W4 de instalação, runtime, login e logout
-  * fix(antigravity): paridade de adapter, permissões e geração de texto (2ª rodada)
-  * fix(antigravity): banner de status do provedor e setup no seletor de modelos
-  * fix(antigravity): limites, skills e histórico de uso em paridade com o t3
-  * fix(antigravity): alinhar ACP, arquivos e configuracao ao t3
-  * feat(antigravity): paridade com o t3 nightly 6316 (1ª rodada)
-  * test: corrige falhas do gate da auditoria com features dos outros chats
-  * feat(auditoria): mesmas features dos outros chats
+  * test(uso): alimentar a tela de paridade pela resposta do histórico
+  * fix(uso): invalidar o histórico antes da leitura dos totais pelo QML
+  * test: atualizar isolamento do Antigravity e revisão visual do composer
+  * fix(subagentes): linha de conclusão abre a conversa do subagente e filhas do host abrem fora da lista (paridade t3)
+  * fix(notificações): isolar o carregamento do WinRT na abertura do Studio
+  * feat(remoto): alinhar envio, histórico, reconexão e controles de conversa ao T3
+  * fix(composer): o brilho interno superior acompanha os cantos arredondados
+  * fix(uso): atualizar os números sem esmaecer a tela
+  * fix: remover marca fixa dos avisos e validar a origem interna na API web
+  * feat(conhecimento): adicionar documentos internos pela tela Wiki e KB
+  * fix(remoto): a linha do host assume a bolha otimista sem recriar a linha
+  * fix(remoto): envio com anexo vira bolha otimista, sem card acima do composer
+  * fix(audit): preservar acesso autorizado ao host quando o catálogo retorna 503
+  * fix(timeline): a roda rola a conversa também ao lado da coluna de leitura
 
   </details>
