@@ -1,17 +1,26 @@
-version: 0.6.25-beta.8
+version: 0.6.25-beta.9
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.8/Keystone-Studio-0.6.25-beta.8-x64.exe
-    sha512: PzvhGOdw0voXqyFivMEAj3HP6Mt/R6rQRJgAnFkM5GGe1+coIzX5KG1O8St2hjNkvh/wMJiKyMNh+EMSyJcR/w==
-    size: 643012433
-releaseDate: '2026-12-18T05:25:25Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.9/Keystone-Studio-0.6.25-beta.9-x64.exe
+    sha512: CXnweH9+RYNMFzgxe/jgjkTw28W8UjPBcFQYjNe5nj8M/4LK2WSGct283UGrwrI0U34pHgAupHrJgP1IMyAItA==
+    size: 643052726
+releaseDate: '2026-12-18T14:33:31Z'
 releaseNotes: |
-  **v0.6.25-beta.8** · 1 mudança de 1 colaborador
+  **v0.6.25-beta.9** · 5 mudanças de 1 colaborador
 
-  - **Remoto.** Reabrir concluídas, projeto do rascunho e anexos sem travar a interface.
+  - **Timeline.** Seleção arrastada além da borda não briga com o histórico antigo.
+  - **Remoto.** Resposta da criação não se perde numa reconexão rápida.
+  - **Auditoria.** Arrastar uma conversa comum para o composer da auditoria.
+  - **Remoto.** Ícone das máquinas desktop, Linux, Mini PC e Workstation.
+
+  ### Mais 1 correção e melhoria de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(remoto): reabrir concluídas, projeto do rascunho e anexos sem travar a interface
+  * fix(timeline): seleção arrastada além da borda não briga com o histórico antigo
+  * fix(remoto): resposta da criação não se perde numa reconexão rápida
+  * fix(auditoria): arrastar uma conversa comum para o composer da auditoria
+  * fix(remoto): ícone das máquinas desktop, Linux, Mini PC e Workstation
+  * fix(remoto): espera de aprovação mostra o código e o host registra cada decisão
 
   </details>
