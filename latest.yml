@@ -1,41 +1,139 @@
-version: 0.6.24
+version: 0.6.25
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.24/Keystone-Studio-0.6.24-x64.exe
-    sha512: GNO49Z9JpvcgeTTx7CsnXSHhEC0uGr15Y/sxdJOvjGKgs49MOb8MPFolLn5E1TWGNS9JyuDwkyI8/QfHAxZeMg==
-    size: 638222996
-releaseDate: '2026-12-13T19:55:54Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25/Keystone-Studio-0.6.25-x64.exe
+    sha512: pQy5L7dWumcD4LUZBlixEGzGXwoqHlPgDQ9AIx8evjXT3EgI4GLuCIHiXRIuiUnfGsFhr4DIzOebZLY2hivpdw==
+    size: 643092566
+releaseDate: '2026-12-18T22:39:52Z'
 releaseNotes: |
-  **v0.6.24** · 20 mudanças de 1 colaborador
+  **v0.6.25** · 118 mudanças de 2 colaboradores
 
-  - **Interface.** Filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal.
-  - **Composer.** Chave "VR" no lugar do chip Agente VR.
-  - **Remote.** Connect remoto não pergunta SO_ERROR depois de concluir.
-  - **Remote.** Anexos em blocos de 4 MiB e registro de chamadas remotas lentas.
+  - Conversas remotas mostram o andamento assim que você envia uma mensagem. A barra lateral também responde ao clique enquanto o computador confirma a alteração.
+  - A reconexão recupera o histórico e os rascunhos do computador selecionado. O envio com anexos mantém a prévia na conversa.
+  - O chat mostra quando uma solicitação de parada está em andamento e mantém o turno aberto se o provedor recusar.
+  - O cliente web recupera atualizações ao reconectar e mantém rascunhos separados por ambiente.
 
-  ### Mais 9 correções e melhorias de desempenho.
+  ### Mais 64 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(ui): filtro de projetos em português, Adicionar projeto só com Pasta local e blur em todo modal
-  * feat(composer): chave "VR" no lugar do chip Agente VR
-  * perf(remote): connect remoto não pergunta SO_ERROR depois de concluir
-  * fix(remote): seletor remoto não sonda de novo provider ausente a cada leitura
-  * docs: gate completo roda numa unica maquina
-  * Documentar reauditoria e homologação do limite FETCH
-  * Auditoria DB: preservar limites FETCH explícitos na avaliação de cobertura
-  * fix(ui): hover dos controles não passa por uma caixa escura
-  * fix(speech): modelo vinculado por symlink sem o prefixo \\?\
-  * perf(remote): anexos em blocos de 4 MiB e registro de chamadas remotas lentas
-  * fix(web): aviso do build web chega com o switch; teste do connect abortado na camada nova
-  * perf(remote): tira a espera de ~15 ms de cada chamada remota
-  * fix(web): tira a verificação do build web da thread da UI do host
-  * docs: proíbe criar branch remota sem autorização do usuário
-  * Auditoria DB: controlar leituras concorrentes e validar evidências e entrega de resultados
-  * test(chat): verifica o autosave sem depender de uma espera menor que o debounce
-  * fix(ui): corrige o contraste entre a barra lateral e o chat no VR Code escuro
-  * perf(release): prepara e valida a candidata Beta antes da publicação
-  * perf(ui): acelera a abertura a frio do Studio e das Configurações
-  * chore(release): start 0.6.24
+  * perf(remoto): exiba a atividade do envio e atualize os cartões no clique
+  * perf(remoto): reconexão, seletor e lista lateral sem esperas fixas
+  * fix(ui): ícones de máquina e selos de atualização legíveis em 100%
+  * fix(parada): Stop recusado pelo provider não encerra o turno na interface
+  * feat(parada): cartão de parada com paridade ao t3 (run-stop)
+  * fix(remoto): acelera modelos e corrige os controles da conversa
+  * fix(timeline): seleção arrastada além da borda não briga com o histórico antigo
+  * fix(remoto): resposta da criação não se perde numa reconexão rápida
+  * fix(auditoria): arrastar uma conversa comum para o composer da auditoria
+  * fix(remoto): ícone das máquinas desktop, Linux, Mini PC e Workstation
+  * fix(remoto): espera de aprovação mostra o código e o host registra cada decisão
+  * fix(remoto): reabrir concluídas, projeto do rascunho e anexos sem travar a interface
+  * perf(remoto): acelerar a atualização da conversa aberta e reutilizar mensagens inalteradas
+  * fix(chat): composer fica ancorado enquanto a conversa selecionada carrega
+  * fix(remoto): botões Concluir e Adormecer do cartão também em conversas remotas
+  * test(uso): alimentar a tela de paridade pela resposta do histórico
+  * fix(uso): invalidar o histórico antes da leitura dos totais pelo QML
+  * test: atualizar isolamento do Antigravity e revisão visual do composer
+  * fix(subagentes): linha de conclusão abre a conversa do subagente e filhas do host abrem fora da lista (paridade t3)
+  * fix(notificações): isolar o carregamento do WinRT na abertura do Studio
+  * feat(remoto): alinhar envio, histórico, reconexão e controles de conversa ao T3
+  * fix(composer): o brilho interno superior acompanha os cantos arredondados
+  * fix(uso): atualizar os números sem esmaecer a tela
+  * fix: remover marca fixa dos avisos e validar a origem interna na API web
+  * feat(conhecimento): adicionar documentos internos pela tela Wiki e KB
+  * fix(remoto): a linha do host assume a bolha otimista sem recriar a linha
+  * fix(remoto): envio com anexo vira bolha otimista, sem card acima do composer
+  * fix(audit): preservar acesso autorizado ao host quando o catálogo retorna 503
+  * fix(timeline): a roda rola a conversa também ao lado da coluna de leitura
+  * fix(antigravity): corrige as falhas do gate completo da 2ª rodada
+  * fix(web): só opções normalizadas do provider reordenam a aprovação
+  * fix(antigravity): fecha ui-11, ACP-19 e o aviso sem ToolTip na integração
+  * fix(antigravity): paridade de UI de aprovação, conta, runtime, assistente e alias
+  * fix(antigravity): fecha pendências da integração da 2ª rodada
+  * fix(antigravity): paridade do desfecho do turno e filhos/swarm (2ª rodada)
+  * fix(antigravity): corrige lacunas W4 de instalação, runtime, login e logout
+  * fix(antigravity): paridade de adapter, permissões e geração de texto (2ª rodada)
+  * fix(antigravity): banner de status do provedor e setup no seletor de modelos
+  * fix(antigravity): limites, skills e histórico de uso em paridade com o t3
+  * fix(antigravity): alinhar ACP, arquivos e configuracao ao t3
+  * feat(antigravity): paridade com o t3 nightly 6316 (1ª rodada)
+  * test: corrige falhas do gate da auditoria com features dos outros chats
+  * feat(auditoria): mesmas features dos outros chats
+  * feat(composer): Anexar abre direto o seletor de arquivos
+  * fix(timeline): registre e recupere a roda para baixo devolvida pelo compositor
+  * fix(timeline): roteie redução adiada de tools por _extract_tool_entry
+  * perf(ui): otimize fluidez da interface e abertura de páginas para <= 20ms
+  * docs(build): jobs C pelo hardware, __helpers.h estável e medição do ccache
+  * fix(timeline): registrar o retorno ao deslocamento da conversa deixada
+  * perf(build): reaproveite o ccache entre releases e dimensione os jobs C pelo hardware
+  * test(subagentes): polir o layout antes de clicar em Parar no cartão do pai
+  * test(opencode): atualize o turno de orquestração para o ID do prompt e a reserva do servidor
+  * fix(remoto): confirme por TSMP o computador marcado offline por engano na Tailscale
+  * fix(barra-lateral): não transforme em rascunho a conversa aberta enquanto digita
+  * feat(opencode): reconecte o canal de eventos e diagnostique turnos como a nightly 6253
+  * fix(composer): deixe visível a palavra selecionada com duplo clique
+  * fix(remoto): isole mídia e referências e recupere entregas, tarefas e revisões da web
+  * test(interface): confira a pasta e a dica de Workspace no cartão compacto
+  * test(remoto): cubra fixados e seleção por teclado com balanceamento opcional
+  * feat(remoto): balanceamento de carga com preferência nas Configurações (C09, E06)
+  * fix(pdf): estabilize a rolagem e limite a renderização de páginas extremas e com erro
+  * feat(interface): previa de PDF do desktop sem corte e com senha local (D07)
+  * fix(agenda): preserve o editor e o escopo de todas as máquinas na reconexão
+  * feat(remoto): escopo Todas as máquinas nas tarefas agendadas (E05)
+  * fix(remoto): revalide as permissões e o rascunho antes de gravar transcritos
+  * feat(remoto): menção @ de conversa e de máquina de outro ambiente (C06)
+  * fix(remoto): valide a versão confirmada e separe Automático das máquinas fixadas
+  * feat(remoto): atualizar, tentar de novo e atualizar todos na lista (B07)
+  * feat(remoto): pin por item, separadores e atalho nos seletores de ambiente (B03)
+  * fix(remoto): confira o conteúdo dos arquivos ao retomar uma transferência
+  * fix(web): limite a descompressão de documentos e cancele leituras de PDF
+  * feat(remoto): seleção automática de máquina com a carga real do host (C09, E06)
+  * fix(links): proteja o destino do rascunho e copie prompts do editor web
+  * fix(browser): exija o interceptor antes de carregar HTML isolado
+  * fix(remoto): contrato de entrega do ThreadHandoff (E01)
+  * feat(web): prévia de PDF e de documentos no painel de arquivos (D07)
+  * feat(remoto): prévia de PDF, Office, OpenDocument e RTF no painel de arquivos (D07)
+  * fix(browser): interceptor do perfil isolado do HTML no objeto real
+  * fix(web): leitura incremental do detalhe sempre recalcula as linhas (D06)
+  * feat(remoto): projecao do host legivel offline, Roda em na agenda e Uso parcial
+  * fix(remoto): corpo da edicao da fila sem anexos volta ao do t3
+  * feat(remoto): anexos na resposta a pergunta do agente (C10)
+  * feat(remoto): edicao da fila do host com anexos (C05)
+  * feat(links): links de prompt no desktop e no cliente web (C11)
+  * feat(remoto): mencao @modelo no composer (C06)
+  * fix(web): preserva rascunho, foco e rolagem na timeline virtual (F04, F09)
+  * feat(web): composer rico (Tiptap) e timeline virtualizada (F09, F04)
+  * docs(remoto): registra a decisão sobre as melhorias de ambientes do T3
+  * fix(remoto): limita a cópia à pasta da conversa e protege arquivos do destino (E01)
+  * feat(remoto): mover a conversa inteira para outro computador (E01)
+  * fix(remoto): publica também a saúde do host no descritor do desktop (A07, B04)
+  * feat(remoto): paridade das telas de ambientes com o T3 (B03-B15, C09, E06)
+  * test(web): delta do detalhe simula a invalidação que o app emite (D06 × F04)
+  * feat(remoto): detalhe incremental do host e prévias de arquivo (D06, D07)
+  * feat(remoto): plano/etapas do host na barra de tarefas e menu de link de arquivo remoto (D05, D08)
+  * feat(remoto): imagem e mídia de conversa do host servidas pelo host (D01, D02, D04)
+  * docs(interface): composer da web segue o texto Markdown do desktop, não o Tiptap (F09)
+  * feat(web): reconexão incremental, revisões por recurso e projeção reaproveitada (F03, F04)
+  * docs(remoto): lista os testes da frente C na especificacao
+  * test(remoto): atualiza o contrato do @ remoto e protege alvo sem sessao
+  * docs(remoto): registra a lacuna de anexos na resposta a pergunta do agente
+  * fix(remoto): edicao da fila do host preserva os anexos da mensagem
+  * feat(remoto): stash guarda o ambiente e recusa restaurar noutro computador
+  * feat(remoto): rascunho do composer e identidade do rascunho do host persistem
+  * feat(remoto): Stop do host com «Parando…» e guarda de duplo clique
+  * fix(remoto): menu @, pastas e catalogo do host no composer de outro computador
+  * fix(remoto): escopo do par preso ao cliente autenticado (E02)
+  * feat(remoto): escopo do par no host e acompanhamento da tarefa delegada
+  * fix(remoto): hedge não repete download binário de anexo (A04)
+  * refactor(conexoes): a linha usa a regra única de "esperado offline" (A07, B01)
+  * docs(remoto): especificação da retomada, descoberta, hedge e saúde do host
+  * feat(remoto): retomada, descoberta, hedge e saúde do host (A01, A03, A04, A05, A07, B01)
+  * feat(web): links de pareamento e pedidos pendentes duráveis (A06)
+  * feat(web): rascunhos por ambiente, conversa excluída, envio otimista e layout estreito (F05, F06, F07, F10, F11)
+  * feat(web): recibos, criação atômica e evento de acesso no host (F01, F02, F08, F11)
+  * fix(ui): evita leituras repetidas do clipboard e restaura a resolução dos modais
+  * feat(conexoes): pedido da tailnet só com Recusar e Aprovar
+  * chore(release): start 0.6.25
 
   </details>
