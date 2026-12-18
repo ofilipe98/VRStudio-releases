@@ -1,35 +1,23 @@
-version: 0.6.25-beta.6
+version: 0.6.25-beta.7
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.6/Keystone-Studio-0.6.25-beta.6-x64.exe
-    sha512: wM+/jeVoABsEJIrOtMmQV5jZsiGiX5WUpB5GmapiCco/x7t47lw38hVO2JZGi57XSWw2Ko8b3qF0nNn1f+Mu0Q==
-    size: 643019099
-releaseDate: '2026-12-17T22:33:53Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.7/Keystone-Studio-0.6.25-beta.7-x64.exe
+    sha512: wcc9f8J0IxWIQKgYUlgYsaA36X4giyLZDPTuohLPA1JemdGW6RoJYdXoA0o6wgrrC+ZFLUcWQQSRgYY0qzH35g==
+    size: 643021900
+releaseDate: '2026-12-18T01:17:27Z'
 releaseNotes: |
-  **v0.6.25-beta.6** · 14 mudanças de 1 colaborador
+  **v0.6.25-beta.7** · 3 mudanças de 1 colaborador
 
-  - **Abertura do Studio.** As notificações do Windows agora carregam em um processo separado para evitar que a janela congele durante a inicialização.
-  - **Documentos internos.** Em Wiki e KB → Importar e exportar, adicione arquivos PDF, DOCX, XLSX, CSV, TXT ou Markdown de até 50 MB por arquivo.
-  - **Conversas remotas.** O envio com anexos aparece de imediato na conversa. Clique no aviso de conclusão de um subagente para abrir a conversa dele.
-  - **Uso.** Totais e gráficos mostram os novos valores assim que o histórico chega. A atualização do mesmo período mantém os números visíveis.
+  - **Conversas remotas.** A primeira atualização depois de uma pausa chega mais rápido. Durante a resposta, o Studio reaproveita as mensagens que não mudaram.
+  - **Barra lateral.** Passe o mouse sobre uma conversa remota para usar Concluir ou Adormecer diretamente no cartão.
+  - **Troca de conversa.** A caixa de mensagem permanece no rodapé enquanto o histórico carrega.
 
-  ### Mais 10 correções e melhorias de desempenho.
+  ### Mais 3 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test(uso): alimentar a tela de paridade pela resposta do histórico
-  * fix(uso): invalidar o histórico antes da leitura dos totais pelo QML
-  * test: atualizar isolamento do Antigravity e revisão visual do composer
-  * fix(subagentes): linha de conclusão abre a conversa do subagente e filhas do host abrem fora da lista (paridade t3)
-  * fix(notificações): isolar o carregamento do WinRT na abertura do Studio
-  * feat(remoto): alinhar envio, histórico, reconexão e controles de conversa ao T3
-  * fix(composer): o brilho interno superior acompanha os cantos arredondados
-  * fix(uso): atualizar os números sem esmaecer a tela
-  * fix: remover marca fixa dos avisos e validar a origem interna na API web
-  * feat(conhecimento): adicionar documentos internos pela tela Wiki e KB
-  * fix(remoto): a linha do host assume a bolha otimista sem recriar a linha
-  * fix(remoto): envio com anexo vira bolha otimista, sem card acima do composer
-  * fix(audit): preservar acesso autorizado ao host quando o catálogo retorna 503
-  * fix(timeline): a roda rola a conversa também ao lado da coluna de leitura
+  * perf(remoto): acelerar a atualização da conversa aberta e reutilizar mensagens inalteradas
+  * fix(chat): composer fica ancorado enquanto a conversa selecionada carrega
+  * fix(remoto): botões Concluir e Adormecer do cartão também em conversas remotas
 
   </details>
