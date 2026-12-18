@@ -1,23 +1,17 @@
-version: 0.6.25-beta.7
+version: 0.6.25-beta.8
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.7/Keystone-Studio-0.6.25-beta.7-x64.exe
-    sha512: wcc9f8J0IxWIQKgYUlgYsaA36X4giyLZDPTuohLPA1JemdGW6RoJYdXoA0o6wgrrC+ZFLUcWQQSRgYY0qzH35g==
-    size: 643021900
-releaseDate: '2026-12-18T01:17:27Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25-beta.8/Keystone-Studio-0.6.25-beta.8-x64.exe
+    sha512: PzvhGOdw0voXqyFivMEAj3HP6Mt/R6rQRJgAnFkM5GGe1+coIzX5KG1O8St2hjNkvh/wMJiKyMNh+EMSyJcR/w==
+    size: 643012433
+releaseDate: '2026-12-18T05:25:25Z'
 releaseNotes: |
-  **v0.6.25-beta.7** · 3 mudanças de 1 colaborador
+  **v0.6.25-beta.8** · 1 mudança de 1 colaborador
 
-  - **Conversas remotas.** A primeira atualização depois de uma pausa chega mais rápido. Durante a resposta, o Studio reaproveita as mensagens que não mudaram.
-  - **Barra lateral.** Passe o mouse sobre uma conversa remota para usar Concluir ou Adormecer diretamente no cartão.
-  - **Troca de conversa.** A caixa de mensagem permanece no rodapé enquanto o histórico carrega.
-
-  ### Mais 3 correções e melhorias de desempenho.
+  - **Remoto.** Reabrir concluídas, projeto do rascunho e anexos sem travar a interface.
 
   <details>
   <summary>Registro completo</summary>
 
-  * perf(remoto): acelerar a atualização da conversa aberta e reutilizar mensagens inalteradas
-  * fix(chat): composer fica ancorado enquanto a conversa selecionada carrega
-  * fix(remoto): botões Concluir e Adormecer do cartão também em conversas remotas
+  * fix(remoto): reabrir concluídas, projeto do rascunho e anexos sem travar a interface
 
   </details>
