@@ -1,86 +1,48 @@
-version: 0.6.26-beta.4
+version: 0.6.26-beta.5
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.4/Keystone-Studio-0.6.26-beta.4-x64.exe
-    sha512: KUg+MOv6OKwc1f0Vxf/46h4NT+TPWQEz7VUqhjivH9GjGrnaQ/Awx7fl/eSRaFS3qSZjmgpzFpYgkYRqcCgpFA==
-    size: 643964922
-releaseDate: '2026-12-23T00:10:35Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.5/Keystone-Studio-0.6.26-beta.5-x64.exe
+    sha512: AHrvweLeQ00xj30E+XdFvuZR5EwuBav4577C1ZkyMFPUWHd7xbSBFQfRjL3LnFPESgHW80SEKBUSTDEyoavV8g==
+    size: 644302068
+releaseDate: '2026-12-23T13:55:32Z'
 releaseNotes: |
-  **v0.6.26-beta.4** · 65 mudanças de 1 colaborador
+  **v0.6.26-beta.5** · 27 mudanças de 1 colaborador
 
-  - **Configuracoes.** Corrija rolagem de erros, folha estreita e busca de temas.
-  - **Configuracoes.** Complete diálogos, ícones e busca de temas como no T3.
-  - **Configuracoes.** Alinhe diálogos, editor de temas e cartões ao T3.
-  - **Provedores.** Linha Conta ChatGPT no formato do T3 (desktop e web).
+  - **Telemetria.** Resuma atrasos de 20 a 500 ms em ui_lag.
+  - **Telemetria.** Adicione vigia de travamentos fora do processo (Beta/dev).
+  - **Telemetria.** Meça criação de threads/processos, seções de Configurações e módulos de terceiros.
+  - **Barra lateral.** Compare linhas iguais de uma vez.
 
-  ### Mais 34 correções e melhorias de desempenho.
+  ### Mais 15 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(configuracoes): mantenha resultados na busca, aviso de terminal e lista de entregas
-  * test(provedores): alinhe testes de integração ao VrButton, _note_models_instance e loader remoto
-  * fix(configuracoes): feche achados finais do council (clip de orbs, busca, entregas e teclado)
-  * fix(provedores): iguale a cor monocromática dos ícones OpenAI e OpenRouter nos geradores
-  * fix(provedores): exija manutenção para cancelar e invalide conexão ao sair da página
-  * fix(provedores): preserve permissões na lista vazia e alinhe ícones e avisos ao T3
-  * fix(provedores): confirme instalação remota e isole respostas de rascunhos e geradores
-  * feat(configuracoes): corrija rolagem de erros, folha estreita e busca de temas
-  * fix(provedores): alinhe edição, permissões remotas e layout responsivo ao T3
-  * feat(configuracoes): complete diálogos, ícones e busca de temas como no T3
-  * feat(configuracoes): alinhe diálogos, editor de temas e cartões ao T3
-  * test(barra-lateral): não dispute corrida com o relógio da proteção de cliques
-  * fix(provedores): corrija os achados da 2a rodada do council (Astra)
-  * docs(provedores): registre a paridade com a nightly 6627 e as divergências
-  * fix(armazenamento): feche as brechas da união apontadas na última revisão
-  * fix(provedores): alinhe modelos, instalação e status às medidas do T3
-  * feat(provedores): linha Conta ChatGPT no formato do T3 (desktop e web)
-  * fix(armazenamento): proteja quem salva durante a união e informe o espaço pendente
-  * feat(aplicativos): guarde uma só vez no índice o texto de cada fonte repetido
-  * feat(aplicativos): una por hardlink as cópias repetidas do código já importado
-  * fix(provedores): use as primitivas novas e esconda o que um computador antigo não conhece
-  * fix(composer): restaure a posicao da nova conversa ao sair de uma conversa aberta
-  * feat(ui): opção para exibir limites de uso nos detalhes da conversa
-  * feat(configurações): teclado, editores de tarefa e painel de tema como no T3
-  * feat(provedores): alinhe a lista e o editor de provedores ao T3
-  * fix(menus): mantenha a largura padrão das linhas de menu
-  * fix(aplicativos): ações do pacote em uma linha na janela mínima
-  * feat(provedores): alinhe fontes de uso e fonte HTTP ao T3
-  * feat(provedores): alinhe geradores de texto e ações de seção ao T3
-  * feat(provedores): alinhe o assistente Adicionar provedor ao T3
-  * fix(provedores): avise do reinício só no servidor OpenCode externo
-  * feat(provedores): backend da paridade com o T3
-  * fix(provedores): ajuste a aba web após a revisão da paridade
-  * feat(provedores): alinhe a aba Provedores do cliente web ao T3 Code
-  * fix(configurações): sem coluna vazia no carregamento da janela mínima
-  * fix(configurações): devolva a largura inteira ao formulário na janela mínima com zoom
-  * feat(configurações): Conexões e categorias da VR nas medidas do T3
-  * fix(menus): use o vermelho do tema na ação destrutiva e iguale os blocos do vazio de Arquivados
-  * feat(configurações): alinhe Browser e Projetos arquivados ao T3
-  * fix(controles): preserve a sombra dos botões de ícone preenchidos e quebre palavras longas nas linhas
-  * feat(configurações): agrupe Aparência como o T3 e alinhe controles base
-  * fix(configurações): descreva o pré-aquecimento pelo que ele faz
-  * feat(configurações): agrupe Geral por assunto e mostre a versão só uma vez
-  * test(voz): use a assinatura atual de revealItem
-  * test(início): Configurações abre como modal na página inicial
-  * feat(configurações): atalhos com popover de condição e voz em dobra avançada
-  * fix(tarefas): empilhe os controles da porta no cartão mais estreito
-  * test(tarefas): use o menu do cartão e mostre a falha do token no diálogo
-  * docs(configurações): registre a moldura do T3
-  * feat(configurações): Tarefas agendadas e Logs no desenho do T3
-  * test(configurações): fixe a moldura do T3 em testes e corrija o que eles acusaram
-  * fix(conexoes): conceda todas as permissões ao aprovar um computador
-  * test(ui): espere o texto da nota do computador remoto, não só a linha
-  * feat(configurações): abra como modal do T3, com trilho compacto e primitivas na mesma medida
-  * fix(aplicativos): use só a leitura mais nova do outro computador
-  * fix(aplicativos): não descarte aplicativos escolhidos antes de o índice ser conferido
-  * fix(aplicativos): prenda o rascunho do pacote ao computador e espere o catálogo
-  * fix(aplicativos): some as escolhas feitas durante um salvamento
-  * fix(aplicativos): não perca o rascunho do pacote ao navegar ou salvar devagar
-  * fix(aplicativos): mantenha o editor aberto até o outro computador aceitar
-  * fix(aplicativos): não grave pacotes nem corrija versões durante uma remoção
-  * fix(aplicativos): impeça que um pacote traga de volta a importação removida
-  * fix(aplicativos): feche os achados do council na remoção e no armazenamento
-  * fix(codigo): não ocupe o dobro do disco ao importar código descompilado
-  * feat(aplicativos): refaça a tela em abas e retire dos pacotes o que foi removido
+  * test(qml): descarte caches de propriedades de pontes já liberadas
+  * test(barra-lateral): segure a marca da linha não desenhada durante o clique
+  * fix(geradores): não releia a origem trocada dentro do índice do modelo
+  * feat(telemetria): resuma atrasos de 20 a 500 ms em ui_lag
+  * perf(barra lateral): compare linhas iguais de uma vez
+  * perf(importação): valide nomes comuns de pacotes sem pathlib
+  * perf(composer): tire do Python o trabalho por tecla e agrupe o lote do corretor
+  * perf(catálogo): leia a escolha uma vez e não republique modelos iguais
+  * perf(abertura): comece na nova conversa sem carregar e descartar a primeira
+  * test(auditoria): aceite as três visões paralelas no erro de relógio do Monitor
+  * perf(auditoria): reutilizar catálogo recente e permitir seleção durante a atualização
+  * perf(auditoria): consultar as três visões de clientes do Monitor em paralelo
+  * test(antigravity): não deixe a renderização por software valer para os testes seguintes
+  * fix(release): leia o relatório do Nuitka com nomes acentuados
+  * fix(hang-watch): não trate a suspensão do computador como trava
+  * fix(telemetria): aplique o limite de linhas às chamadas adiadas pelo logging
+  * fix(telemetria): limite composer.surface a piscadas e agregue list_clients periódico
+  * feat(telemetria): adicione vigia de travamentos fora do processo (Beta/dev)
+  * feat(telemetria): meça criação de threads/processos, seções de Configurações e módulos de terceiros
+  * fix(shutdown): espere o pré-aquecimento só depois de fechar o orquestrador
+  * fix(startup): reduza criação de threads Python com GIL preso no pré-aquecimento e no tailscale
+  * fix(web): não chame socket.getfqdn em _StudioHTTPServer.server_bind
+  * fix(configuracoes): fixe a barra de abas, mova Aplicativos para Código e respeite os limites ocultos
+  * test: corrija as corridas que o gate de 23/12 expôs e reserve a máquina no build
+  * docs: AGENTS.md enxuto, política de testes própria e relatórios arquivados
+  * test: versione o executor, limpe os temporários e corrija as esperas instáveis
+  * docs(release): processo auxiliar de congelamentos só nas builds Beta
 
   </details>
