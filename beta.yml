@@ -1,48 +1,66 @@
-version: 0.6.26-beta.5
+version: 0.6.26-beta.6
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.5/Keystone-Studio-0.6.26-beta.5-x64.exe
-    sha512: AHrvweLeQ00xj30E+XdFvuZR5EwuBav4577C1ZkyMFPUWHd7xbSBFQfRjL3LnFPESgHW80SEKBUSTDEyoavV8g==
-    size: 644302068
-releaseDate: '2026-12-23T13:55:32Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.6/Keystone-Studio-0.6.26-beta.6-x64.exe
+    sha512: +gFOZOTcD/wSyxWZjqCDmMFCwZgfhn0VnRQ/TGm2DjXck6b/g3suzpzqH56N9jBir1kpy7QWKqXv3sShUmXlow==
+    size: 644504096
+releaseDate: '2026-12-23T19:34:31Z'
 releaseNotes: |
-  **v0.6.26-beta.5** · 27 mudanças de 1 colaborador
+  **v0.6.26-beta.6** · 45 mudanças de 1 colaborador
 
-  - **Telemetria.** Resuma atrasos de 20 a 500 ms em ui_lag.
-  - **Telemetria.** Adicione vigia de travamentos fora do processo (Beta/dev).
-  - **Telemetria.** Meça criação de threads/processos, seções de Configurações e módulos de terceiros.
-  - **Barra lateral.** Compare linhas iguais de uma vez.
+  - **Auditoria.** Entenda antes de propor e responda ao analista e ao cliente.
+  - **Chat.** Não releia turnos grandes já encerrados ao recarregar a conversa.
+  - **Código.** Isole análise Java da importação em processo auxiliar spawn.
+  - **Chat.** Evite releitura do histórico e prepare cache fora da interface.
 
-  ### Mais 15 correções e melhorias de desempenho.
+  ### Mais 38 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test(qml): descarte caches de propriedades de pontes já liberadas
-  * test(barra-lateral): segure a marca da linha não desenhada durante o clique
-  * fix(geradores): não releia a origem trocada dentro do índice do modelo
-  * feat(telemetria): resuma atrasos de 20 a 500 ms em ui_lag
-  * perf(barra lateral): compare linhas iguais de uma vez
-  * perf(importação): valide nomes comuns de pacotes sem pathlib
-  * perf(composer): tire do Python o trabalho por tecla e agrupe o lote do corretor
-  * perf(catálogo): leia a escolha uma vez e não republique modelos iguais
-  * perf(abertura): comece na nova conversa sem carregar e descartar a primeira
-  * test(auditoria): aceite as três visões paralelas no erro de relógio do Monitor
-  * perf(auditoria): reutilizar catálogo recente e permitir seleção durante a atualização
-  * perf(auditoria): consultar as três visões de clientes do Monitor em paralelo
-  * test(antigravity): não deixe a renderização por software valer para os testes seguintes
-  * fix(release): leia o relatório do Nuitka com nomes acentuados
-  * fix(hang-watch): não trate a suspensão do computador como trava
-  * fix(telemetria): aplique o limite de linhas às chamadas adiadas pelo logging
-  * fix(telemetria): limite composer.surface a piscadas e agregue list_clients periódico
-  * feat(telemetria): adicione vigia de travamentos fora do processo (Beta/dev)
-  * feat(telemetria): meça criação de threads/processos, seções de Configurações e módulos de terceiros
-  * fix(shutdown): espere o pré-aquecimento só depois de fechar o orquestrador
-  * fix(startup): reduza criação de threads Python com GIL preso no pré-aquecimento e no tailscale
-  * fix(web): não chame socket.getfqdn em _StudioHTTPServer.server_bind
-  * fix(configuracoes): fixe a barra de abas, mova Aplicativos para Código e respeite os limites ocultos
-  * test: corrija as corridas que o gate de 23/12 expôs e reserve a máquina no build
-  * docs: AGENTS.md enxuto, política de testes própria e relatórios arquivados
-  * test: versione o executor, limpe os temporários e corrija as esperas instáveis
-  * docs(release): processo auxiliar de congelamentos só nas builds Beta
+  * feat(auditoria): entenda antes de propor e responda ao analista e ao cliente
+  * fix(audit): preserve o erro do SQL quando a busca extra no catálogo falha
+  * fix(testes): espere o formulário parar de rolar antes de medir o aviso
+  * fix(testes): leia o tipo de itens QML sem deixar QMetaObject morto registrado
+  * fix(testes): relate a falha sem imprimir objetos Qt já desmontados
+  * fix(scripts): grave as capturas de citações e contexto na pasta pedida
+  * fix(scripts): atualize verificações de estado vazio em nightly e surfaces
+  * fix(scripts): aguarde Loaders aninhados e layout estável nas revisões de Configurações
+  * fix(scripts): leia followingRoles, fillPalette e spreads em generate_t3_themes
+  * perf(chat): não releia turnos grandes já encerrados ao recarregar a conversa
+  * perf(código): isole análise Java da importação em processo auxiliar spawn
+  * perf(chat): evite releitura do histórico e prepare cache fora da interface
+  * fix(provedores): não troque o runtime por um resultado anterior ao fim da instalação
+  * fix(desfazer): execute o desarquivamento de conversa fora da thread da UI
+  * perf(provedores): calcule compatibilidade e runtime gerenciado do Antigravity fora da thread da UI
+  * test(timeline): espere o Chromium decodificar a imagem antes de medir
+  * perf(timeline): limpe a saída truncada já salva sem refazer as conversas
+  * fix(timeline): una linhas de compactação seguidas do mesmo run
+  * fix(timeline): exiba aviso e cópia de caminho na saída truncada do Claude
+  * fix(claude): preserve o modelo escolhido durante o turno e atualize o seletor aberto
+  * fix(claude): desativa tools de Artifact em conversas filhas delegadas
+  * fix(claude): atualiza o modelo da conversa em restrição da organização
+  * fix(claude): registra código de saída de comandos que falham
+  * fix(audit): consultar o catálogo após falhas de coluna ou relação sem repetir SQL
+  * fix(barra lateral): oculte o cartão que saiu da lista ao concluir a conversa
+  * fix(configurações): mantenha visível a linha selecionada sobre a nova cor da navegação
+  * fix(configurações): pinte a navegação com a cor de barra do t3 no tema padrão escuro
+  * fix(ui): meça o conteúdo próprio de qualquer VrButton na criação
+  * fix(ui): desative cabeçalho de estante vazia na barra lateral
+  * fix(ui): preserve largura do ícone em VrProviderAction na primeira criação
+  * fix(timeline): selecione todo o código inline no duplo clique
+  * fix(timeline): destaque a citação com 80% no tema escuro
+  * fix(timeline): oculte as linhas ::: das perguntas finais do Codex
+  * fix(timeline): reconheça títulos de código com ~, colchetes e parênteses
+  * test(opencode): exija a recusa do agendador nativo em todos os perfis
+  * fix(timeline): ignore o texto retirado desde o início da releitura
+  * fix(claude): descarta texto parcial de retry de stream via assistant_withdrawn
+  * fix(claude): mantém subagente em segundo plano ativo até task_notification
+  * fix(provedores): não prenda o turno a comandos iniciados em segundo plano
+  * fix(opencode): alinhe audit_file_permissions com a negação do agendador nativo
+  * style(test): ajuste a quebra de linha dos imports em test_opencode_profiles
+  * fix(opencode): mova comando longo para segundo plano ao receber steer
+  * fix(opencode): negue as tools nativas do agendador do OpenCode
+  * fix(antigravity): reconheça status numérico de gateway em STATUS_ERROR
+  * fix(antigravity): descarte a sessão nativa após mídia inválida salva (INVALID_MEDIA)
 
   </details>
