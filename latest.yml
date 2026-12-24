@@ -1,139 +1,253 @@
-version: 0.6.25
+version: 0.6.26
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.25/Keystone-Studio-0.6.25-x64.exe
-    sha512: pQy5L7dWumcD4LUZBlixEGzGXwoqHlPgDQ9AIx8evjXT3EgI4GLuCIHiXRIuiUnfGsFhr4DIzOebZLY2hivpdw==
-    size: 643092566
-releaseDate: '2026-12-18T22:39:52Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26/Keystone-Studio-0.6.26-x64.exe
+    sha512: rrQAtSen3FeUmS96Le7WSZ3bdUx6ttCJ8kxlXW2KOfQNPFTid8Yfb6Em/1NLYCQjVe9I4R0s36dM2GzRuBR2/g==
+    size: 649849023
+releaseDate: '2026-12-24T16:51:44Z'
 releaseNotes: |
-  **v0.6.25** · 118 mudanças de 2 colaboradores
+  **v0.6.26** · 232 mudanças de 1 colaborador
 
-  - Conversas remotas mostram o andamento assim que você envia uma mensagem. A barra lateral também responde ao clique enquanto o computador confirma a alteração.
-  - A reconexão recupera o histórico e os rascunhos do computador selecionado. O envio com anexos mantém a prévia na conversa.
-  - O chat mostra quando uma solicitação de parada está em andamento e mantém o turno aberto se o provedor recusar.
-  - O cliente web recupera atualizações ao reconectar e mantém rascunhos separados por ambiente.
+  - **Composer.** Sugira a próxima mensagem depois da resposta.
+  - **Lateral.** Conclua sozinhas as conversas inativas, se quiser.
+  - **Paleta.** Abra um arquivo do projeto com Ctrl+P.
+  - **Conversa.** Escolha quais chamadas de ferramentas aparecem.
 
-  ### Mais 64 correções e melhorias de desempenho.
+  ### Mais 144 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * perf(remoto): exiba a atividade do envio e atualize os cartões no clique
-  * perf(remoto): reconexão, seletor e lista lateral sem esperas fixas
-  * fix(ui): ícones de máquina e selos de atualização legíveis em 100%
-  * fix(parada): Stop recusado pelo provider não encerra o turno na interface
-  * feat(parada): cartão de parada com paridade ao t3 (run-stop)
-  * fix(remoto): acelera modelos e corrige os controles da conversa
-  * fix(timeline): seleção arrastada além da borda não briga com o histórico antigo
-  * fix(remoto): resposta da criação não se perde numa reconexão rápida
-  * fix(auditoria): arrastar uma conversa comum para o composer da auditoria
-  * fix(remoto): ícone das máquinas desktop, Linux, Mini PC e Workstation
-  * fix(remoto): espera de aprovação mostra o código e o host registra cada decisão
-  * fix(remoto): reabrir concluídas, projeto do rascunho e anexos sem travar a interface
-  * perf(remoto): acelerar a atualização da conversa aberta e reutilizar mensagens inalteradas
-  * fix(chat): composer fica ancorado enquanto a conversa selecionada carrega
-  * fix(remoto): botões Concluir e Adormecer do cartão também em conversas remotas
-  * test(uso): alimentar a tela de paridade pela resposta do histórico
-  * fix(uso): invalidar o histórico antes da leitura dos totais pelo QML
-  * test: atualizar isolamento do Antigravity e revisão visual do composer
-  * fix(subagentes): linha de conclusão abre a conversa do subagente e filhas do host abrem fora da lista (paridade t3)
-  * fix(notificações): isolar o carregamento do WinRT na abertura do Studio
-  * feat(remoto): alinhar envio, histórico, reconexão e controles de conversa ao T3
-  * fix(composer): o brilho interno superior acompanha os cantos arredondados
-  * fix(uso): atualizar os números sem esmaecer a tela
-  * fix: remover marca fixa dos avisos e validar a origem interna na API web
-  * feat(conhecimento): adicionar documentos internos pela tela Wiki e KB
-  * fix(remoto): a linha do host assume a bolha otimista sem recriar a linha
-  * fix(remoto): envio com anexo vira bolha otimista, sem card acima do composer
-  * fix(audit): preservar acesso autorizado ao host quando o catálogo retorna 503
-  * fix(timeline): a roda rola a conversa também ao lado da coluna de leitura
-  * fix(antigravity): corrige as falhas do gate completo da 2ª rodada
-  * fix(web): só opções normalizadas do provider reordenam a aprovação
-  * fix(antigravity): fecha ui-11, ACP-19 e o aviso sem ToolTip na integração
-  * fix(antigravity): paridade de UI de aprovação, conta, runtime, assistente e alias
-  * fix(antigravity): fecha pendências da integração da 2ª rodada
-  * fix(antigravity): paridade do desfecho do turno e filhos/swarm (2ª rodada)
-  * fix(antigravity): corrige lacunas W4 de instalação, runtime, login e logout
-  * fix(antigravity): paridade de adapter, permissões e geração de texto (2ª rodada)
-  * fix(antigravity): banner de status do provedor e setup no seletor de modelos
-  * fix(antigravity): limites, skills e histórico de uso em paridade com o t3
-  * fix(antigravity): alinhar ACP, arquivos e configuracao ao t3
-  * feat(antigravity): paridade com o t3 nightly 6316 (1ª rodada)
-  * test: corrige falhas do gate da auditoria com features dos outros chats
-  * feat(auditoria): mesmas features dos outros chats
-  * feat(composer): Anexar abre direto o seletor de arquivos
-  * fix(timeline): registre e recupere a roda para baixo devolvida pelo compositor
-  * fix(timeline): roteie redução adiada de tools por _extract_tool_entry
-  * perf(ui): otimize fluidez da interface e abertura de páginas para <= 20ms
-  * docs(build): jobs C pelo hardware, __helpers.h estável e medição do ccache
-  * fix(timeline): registrar o retorno ao deslocamento da conversa deixada
-  * perf(build): reaproveite o ccache entre releases e dimensione os jobs C pelo hardware
-  * test(subagentes): polir o layout antes de clicar em Parar no cartão do pai
-  * test(opencode): atualize o turno de orquestração para o ID do prompt e a reserva do servidor
-  * fix(remoto): confirme por TSMP o computador marcado offline por engano na Tailscale
-  * fix(barra-lateral): não transforme em rascunho a conversa aberta enquanto digita
-  * feat(opencode): reconecte o canal de eventos e diagnostique turnos como a nightly 6253
-  * fix(composer): deixe visível a palavra selecionada com duplo clique
-  * fix(remoto): isole mídia e referências e recupere entregas, tarefas e revisões da web
-  * test(interface): confira a pasta e a dica de Workspace no cartão compacto
-  * test(remoto): cubra fixados e seleção por teclado com balanceamento opcional
-  * feat(remoto): balanceamento de carga com preferência nas Configurações (C09, E06)
-  * fix(pdf): estabilize a rolagem e limite a renderização de páginas extremas e com erro
-  * feat(interface): previa de PDF do desktop sem corte e com senha local (D07)
-  * fix(agenda): preserve o editor e o escopo de todas as máquinas na reconexão
-  * feat(remoto): escopo Todas as máquinas nas tarefas agendadas (E05)
-  * fix(remoto): revalide as permissões e o rascunho antes de gravar transcritos
-  * feat(remoto): menção @ de conversa e de máquina de outro ambiente (C06)
-  * fix(remoto): valide a versão confirmada e separe Automático das máquinas fixadas
-  * feat(remoto): atualizar, tentar de novo e atualizar todos na lista (B07)
-  * feat(remoto): pin por item, separadores e atalho nos seletores de ambiente (B03)
-  * fix(remoto): confira o conteúdo dos arquivos ao retomar uma transferência
-  * fix(web): limite a descompressão de documentos e cancele leituras de PDF
-  * feat(remoto): seleção automática de máquina com a carga real do host (C09, E06)
-  * fix(links): proteja o destino do rascunho e copie prompts do editor web
-  * fix(browser): exija o interceptor antes de carregar HTML isolado
-  * fix(remoto): contrato de entrega do ThreadHandoff (E01)
-  * feat(web): prévia de PDF e de documentos no painel de arquivos (D07)
-  * feat(remoto): prévia de PDF, Office, OpenDocument e RTF no painel de arquivos (D07)
-  * fix(browser): interceptor do perfil isolado do HTML no objeto real
-  * fix(web): leitura incremental do detalhe sempre recalcula as linhas (D06)
-  * feat(remoto): projecao do host legivel offline, Roda em na agenda e Uso parcial
-  * fix(remoto): corpo da edicao da fila sem anexos volta ao do t3
-  * feat(remoto): anexos na resposta a pergunta do agente (C10)
-  * feat(remoto): edicao da fila do host com anexos (C05)
-  * feat(links): links de prompt no desktop e no cliente web (C11)
-  * feat(remoto): mencao @modelo no composer (C06)
-  * fix(web): preserva rascunho, foco e rolagem na timeline virtual (F04, F09)
-  * feat(web): composer rico (Tiptap) e timeline virtualizada (F09, F04)
-  * docs(remoto): registra a decisão sobre as melhorias de ambientes do T3
-  * fix(remoto): limita a cópia à pasta da conversa e protege arquivos do destino (E01)
-  * feat(remoto): mover a conversa inteira para outro computador (E01)
-  * fix(remoto): publica também a saúde do host no descritor do desktop (A07, B04)
-  * feat(remoto): paridade das telas de ambientes com o T3 (B03-B15, C09, E06)
-  * test(web): delta do detalhe simula a invalidação que o app emite (D06 × F04)
-  * feat(remoto): detalhe incremental do host e prévias de arquivo (D06, D07)
-  * feat(remoto): plano/etapas do host na barra de tarefas e menu de link de arquivo remoto (D05, D08)
-  * feat(remoto): imagem e mídia de conversa do host servidas pelo host (D01, D02, D04)
-  * docs(interface): composer da web segue o texto Markdown do desktop, não o Tiptap (F09)
-  * feat(web): reconexão incremental, revisões por recurso e projeção reaproveitada (F03, F04)
-  * docs(remoto): lista os testes da frente C na especificacao
-  * test(remoto): atualiza o contrato do @ remoto e protege alvo sem sessao
-  * docs(remoto): registra a lacuna de anexos na resposta a pergunta do agente
-  * fix(remoto): edicao da fila do host preserva os anexos da mensagem
-  * feat(remoto): stash guarda o ambiente e recusa restaurar noutro computador
-  * feat(remoto): rascunho do composer e identidade do rascunho do host persistem
-  * feat(remoto): Stop do host com «Parando…» e guarda de duplo clique
-  * fix(remoto): menu @, pastas e catalogo do host no composer de outro computador
-  * fix(remoto): escopo do par preso ao cliente autenticado (E02)
-  * feat(remoto): escopo do par no host e acompanhamento da tarefa delegada
-  * fix(remoto): hedge não repete download binário de anexo (A04)
-  * refactor(conexoes): a linha usa a regra única de "esperado offline" (A07, B01)
-  * docs(remoto): especificação da retomada, descoberta, hedge e saúde do host
-  * feat(remoto): retomada, descoberta, hedge e saúde do host (A01, A03, A04, A05, A07, B01)
-  * feat(web): links de pareamento e pedidos pendentes duráveis (A06)
-  * feat(web): rascunhos por ambiente, conversa excluída, envio otimista e layout estreito (F05, F06, F07, F10, F11)
-  * feat(web): recibos, criação atômica e evento de acesso no host (F01, F02, F08, F11)
-  * fix(ui): evita leituras repetidas do clipboard e restaura a resolução dos modais
-  * feat(conexoes): pedido da tailnet só com Recusar e Aprovar
-  * chore(release): start 0.6.25
+  * feat(composer): sugira a próxima mensagem depois da resposta
+  * fix(configurações): deixe um botão por ação e o estado da fonte ao lado do nome
+  * docs(desempenho): arquive o relatório de paridade com os lotes concluídos
+  * docs(desenvolvimento): inclua os módulos novos dos lotes de paridade no mapa
+  * fix(orquestração): use o nome da marca nas instruções reenviadas ao modelo
+  * docs(desempenho): registre o resultado do lote 5 e as decisões dele
+  * feat(lateral): conclua sozinhas as conversas inativas, se quiser
+  * feat(paleta): abra um arquivo do projeto com Ctrl+P
+  * feat(conversa): escolha quais chamadas de ferramentas aparecem
+  * feat(chat): comece com o modelo alternativo quando o padrão está sem uso
+  * feat(teclado): vá de uma área a outra da janela com F6
+  * feat(chat): abra a conversa na sua última mensagem, se quiser
+  * feat(composer): ofereça /fork e /goal no menu /
+  * docs(desempenho): registre os resultados do lote 2
+  * fix(barra lateral): espere o cartão da seção nova para levar o foco
+  * perf(barra lateral): atualize só o cartão da conversa que mudou
+  * fix(timeline): refaça as alturas dos artigos fora da tela após o zoom
+  * fix(timeline): alinhe o ícone e o nome no cabeçalho do bloco de código
+  * fix(testes): dê uma pasta de evidência própria a cada execução simultânea
+  * fix(chat): tire da conversa a mensagem recusada que volta ao composer
+  * docs(desempenho): registre os resultados dos lotes 3, 3B e 4
+  * fix(options): leia comandos nativos e tools na pasta da conversa aberta
+  * fix(web): separe a edição da fonte do Markdown do realce do desktop
+  * test(orquestração): feche o Studio com três partidas esperando o ritmo
+  * test(orquestração): mate um processo real e confira a retomada das tarefas
+  * fix(orquestração): dê sempre um fim à continuação que espera a filha ficar livre
+  * docs(decisões): registre as decisões dos lotes de paridade com o T3
+  * feat(orquestração): continue a tarefa delegada depois de reiniciar o Studio
+  * perf(agenda): acorde o agendador no próximo vencimento, não a cada 30 s
+  * feat(orquestração): inicie a tarefa delegada em segundo plano e respeite a recusa por carga
+  * feat(chat): envie o guia VR e a orquestração uma vez por sessão nativa
+  * fix(composer): atualize o rascunho fora da tela quando a imagem termina
+  * fix(skills): ofereça em $ e / as skills da pasta da conversa aberta
+  * fix(composer): não deixe a repintura do Markdown valer como edição digitada
+  * perf(composer): grave a imagem colada fora da thread da interface
+  * feat(composer): ordene o @ por relevância e mostre o tipo do arquivo
+  * feat(composer): ligue o Markdown por padrão, como no T3
+  * perf(composer): pare de medir o rascunho inteiro a cada tecla
+  * fix(composer): abra o seletor local no provider atual sem favoritos
+  * fix(composer): preserve o Desfazer ao escolher e ignore o Enter segurado
+  * fix(composer): liste no @ a pasta da conversa aberta
+  * perf(chat): agrupe os avisos ao composer numa rajada de ferramentas
+  * perf(timeline): não meça tabelas de artigos fora da tela a cada pacote
+  * feat(timeline): mostre o logo da linguagem no bloco de código
+  * perf(timeline): refaça só o bloco do diagrama Mermaid pronto
+  * fix(chat): mostre a mensagem antes de copiar os anexos
+  * fix(timeline): mostre o texto retido quando o modelo faz uma pausa
+  * feat(configuracoes): ligue e desligue a seção Trabalhando em Geral
+  * feat(barra-lateral): separe as conversas em execução na seção Trabalhando
+  * fix(modelos): mostre um nome legível enquanto o catálogo não chega
+  * feat(terminal): mostre só o terminal, com os ícones no canto como no T3
+  * fix(paleta): dê linha própria ao rótulo da seção e siga a densidade do T3
+  * fix(configuracoes): tire a barra de rolagem de cima dos cartões e não cite outro modelo de voz
+  * feat(voz): mostre o modelo local na seção principal, com Baixar e Usar modelo
+  * feat(notificacoes): escolha aviso, som e só quando a conversa precisa de você
+  * feat(tarefas): ofereça os três modelos prontos do T3 na lista vazia
+  * feat(atalhos): adicione, desative e restaure atalhos em Configurações
+  * feat(energia): mantenha o computador ativo enquanto houver turno
+  * test(hang-watch): espere o nome da memória compartilhada, não só o arquivo
+  * fix(runtime): poupe a sessão mantida ao desarquivar e não segure a janela ao salvar um provider
+  * fix(runtime): retire a credencial se o fim do turno quebrar e ignore a versão do CLI anterior
+  * test(barra-lateral): compare a rolagem com a marca da própria abertura
+  * fix(runtime): Parar, sair da conta e fim recusado também largam a reserva
+  * fix(runtime): espere a reserva encerrada antes de retomar a sessão
+  * test(opencode): o servidor privado fica guardado depois da resposta
+  * fix(runtime): tire os poderes da credencial antes de avisar o fim do turno
+  * fix(claude): não perca a resposta sobre um trabalho em segundo plano
+  * fix(runtime): feche as corridas da reserva entre os turnos
+  * fix(opencode): devolva o servidor real para a reserva depois do turno
+  * perf(runtime): mantenha o runtime vivo entre os turnos
+  * fix(importação): aceite assinaturas acima de 64 KiB no pacote acelerado
+  * perf(inicio,configuracoes): prepare as abas antes do clique e o Chromium durante o preparo
+  * fix(testes): tire prazos de relógio dos testes que falhavam sob carga
+  * fix(testes): meça só o deslizamento da roda e grave o turno ativo no banco
+  * fix(ui): não leia a área de transferência enquanto a página é montada
+  * feat(conversas): pastas das conversas sem projeto em paridade com o t3
+  * fix(remoto): mantenha a mensagem e o composer no lugar ao criar a conversa
+  * fix(temas): mantenha a rolagem e o foco ao aplicar um tema
+  * fix(testes): espere a animação do hover em vez de um tempo fixo
+  * fix(chat): mova o rascunho ao trocar o projeto em vez de criar outro
+  * perf(importação): recrie os índices do código no fim da carga
+  * fix(barra lateral): não pinte a mensagem do aviso sobre "Ctrl+Z para desfazer"
+  * docs(desempenho): registre a rodada visual e os tempos de abertura contra o T3
+  * docs(desempenho): compare o Studio com o T3 Nightly 6683 e proponha o plano de paridade
+  * feat(auditoria): entenda antes de propor e responda ao analista e ao cliente
+  * fix(audit): preserve o erro do SQL quando a busca extra no catálogo falha
+  * fix(testes): espere o formulário parar de rolar antes de medir o aviso
+  * fix(testes): leia o tipo de itens QML sem deixar QMetaObject morto registrado
+  * fix(testes): relate a falha sem imprimir objetos Qt já desmontados
+  * fix(scripts): grave as capturas de citações e contexto na pasta pedida
+  * fix(scripts): atualize verificações de estado vazio em nightly e surfaces
+  * fix(scripts): aguarde Loaders aninhados e layout estável nas revisões de Configurações
+  * fix(scripts): leia followingRoles, fillPalette e spreads em generate_t3_themes
+  * perf(chat): não releia turnos grandes já encerrados ao recarregar a conversa
+  * perf(código): isole análise Java da importação em processo auxiliar spawn
+  * perf(chat): evite releitura do histórico e prepare cache fora da interface
+  * fix(provedores): não troque o runtime por um resultado anterior ao fim da instalação
+  * fix(desfazer): execute o desarquivamento de conversa fora da thread da UI
+  * perf(provedores): calcule compatibilidade e runtime gerenciado do Antigravity fora da thread da UI
+  * test(timeline): espere o Chromium decodificar a imagem antes de medir
+  * perf(timeline): limpe a saída truncada já salva sem refazer as conversas
+  * fix(timeline): una linhas de compactação seguidas do mesmo run
+  * fix(timeline): exiba aviso e cópia de caminho na saída truncada do Claude
+  * fix(claude): preserve o modelo escolhido durante o turno e atualize o seletor aberto
+  * fix(claude): desativa tools de Artifact em conversas filhas delegadas
+  * fix(claude): atualiza o modelo da conversa em restrição da organização
+  * fix(claude): registra código de saída de comandos que falham
+  * fix(audit): consultar o catálogo após falhas de coluna ou relação sem repetir SQL
+  * fix(barra lateral): oculte o cartão que saiu da lista ao concluir a conversa
+  * fix(configurações): mantenha visível a linha selecionada sobre a nova cor da navegação
+  * fix(configurações): pinte a navegação com a cor de barra do t3 no tema padrão escuro
+  * fix(ui): meça o conteúdo próprio de qualquer VrButton na criação
+  * fix(ui): desative cabeçalho de estante vazia na barra lateral
+  * fix(ui): preserve largura do ícone em VrProviderAction na primeira criação
+  * fix(timeline): selecione todo o código inline no duplo clique
+  * fix(timeline): destaque a citação com 80% no tema escuro
+  * fix(timeline): oculte as linhas ::: das perguntas finais do Codex
+  * fix(timeline): reconheça títulos de código com ~, colchetes e parênteses
+  * test(opencode): exija a recusa do agendador nativo em todos os perfis
+  * fix(timeline): ignore o texto retirado desde o início da releitura
+  * fix(claude): descarta texto parcial de retry de stream via assistant_withdrawn
+  * fix(claude): mantém subagente em segundo plano ativo até task_notification
+  * fix(provedores): não prenda o turno a comandos iniciados em segundo plano
+  * fix(opencode): alinhe audit_file_permissions com a negação do agendador nativo
+  * style(test): ajuste a quebra de linha dos imports em test_opencode_profiles
+  * fix(opencode): mova comando longo para segundo plano ao receber steer
+  * fix(opencode): negue as tools nativas do agendador do OpenCode
+  * fix(antigravity): reconheça status numérico de gateway em STATUS_ERROR
+  * fix(antigravity): descarte a sessão nativa após mídia inválida salva (INVALID_MEDIA)
+  * test(qml): descarte caches de propriedades de pontes já liberadas
+  * test(barra-lateral): segure a marca da linha não desenhada durante o clique
+  * fix(geradores): não releia a origem trocada dentro do índice do modelo
+  * feat(telemetria): resuma atrasos de 20 a 500 ms em ui_lag
+  * perf(barra lateral): compare linhas iguais de uma vez
+  * perf(importação): valide nomes comuns de pacotes sem pathlib
+  * perf(composer): tire do Python o trabalho por tecla e agrupe o lote do corretor
+  * perf(catálogo): leia a escolha uma vez e não republique modelos iguais
+  * perf(abertura): comece na nova conversa sem carregar e descartar a primeira
+  * test(auditoria): aceite as três visões paralelas no erro de relógio do Monitor
+  * perf(auditoria): reutilizar catálogo recente e permitir seleção durante a atualização
+  * perf(auditoria): consultar as três visões de clientes do Monitor em paralelo
+  * test(antigravity): não deixe a renderização por software valer para os testes seguintes
+  * fix(release): leia o relatório do Nuitka com nomes acentuados
+  * fix(hang-watch): não trate a suspensão do computador como trava
+  * fix(telemetria): aplique o limite de linhas às chamadas adiadas pelo logging
+  * fix(telemetria): limite composer.surface a piscadas e agregue list_clients periódico
+  * feat(telemetria): adicione vigia de travamentos fora do processo (Beta/dev)
+  * feat(telemetria): meça criação de threads/processos, seções de Configurações e módulos de terceiros
+  * fix(shutdown): espere o pré-aquecimento só depois de fechar o orquestrador
+  * fix(startup): reduza criação de threads Python com GIL preso no pré-aquecimento e no tailscale
+  * fix(web): não chame socket.getfqdn em _StudioHTTPServer.server_bind
+  * fix(configuracoes): fixe a barra de abas, mova Aplicativos para Código e respeite os limites ocultos
+  * test: corrija as corridas que o gate de 23/12 expôs e reserve a máquina no build
+  * docs: AGENTS.md enxuto, política de testes própria e relatórios arquivados
+  * test: versione o executor, limpe os temporários e corrija as esperas instáveis
+  * docs(release): processo auxiliar de congelamentos só nas builds Beta
+  * fix(configuracoes): mantenha resultados na busca, aviso de terminal e lista de entregas
+  * test(provedores): alinhe testes de integração ao VrButton, _note_models_instance e loader remoto
+  * fix(configuracoes): feche achados finais do council (clip de orbs, busca, entregas e teclado)
+  * fix(provedores): iguale a cor monocromática dos ícones OpenAI e OpenRouter nos geradores
+  * fix(provedores): exija manutenção para cancelar e invalide conexão ao sair da página
+  * fix(provedores): preserve permissões na lista vazia e alinhe ícones e avisos ao T3
+  * fix(provedores): confirme instalação remota e isole respostas de rascunhos e geradores
+  * feat(configuracoes): corrija rolagem de erros, folha estreita e busca de temas
+  * fix(provedores): alinhe edição, permissões remotas e layout responsivo ao T3
+  * feat(configuracoes): complete diálogos, ícones e busca de temas como no T3
+  * feat(configuracoes): alinhe diálogos, editor de temas e cartões ao T3
+  * test(barra-lateral): não dispute corrida com o relógio da proteção de cliques
+  * fix(provedores): corrija os achados da 2a rodada do council (Astra)
+  * docs(provedores): registre a paridade com a nightly 6627 e as divergências
+  * fix(armazenamento): feche as brechas da união apontadas na última revisão
+  * fix(provedores): alinhe modelos, instalação e status às medidas do T3
+  * feat(provedores): linha Conta ChatGPT no formato do T3 (desktop e web)
+  * fix(armazenamento): proteja quem salva durante a união e informe o espaço pendente
+  * feat(aplicativos): guarde uma só vez no índice o texto de cada fonte repetido
+  * feat(aplicativos): una por hardlink as cópias repetidas do código já importado
+  * fix(provedores): use as primitivas novas e esconda o que um computador antigo não conhece
+  * fix(composer): restaure a posicao da nova conversa ao sair de uma conversa aberta
+  * feat(ui): opção para exibir limites de uso nos detalhes da conversa
+  * feat(configurações): teclado, editores de tarefa e painel de tema como no T3
+  * feat(provedores): alinhe a lista e o editor de provedores ao T3
+  * fix(menus): mantenha a largura padrão das linhas de menu
+  * fix(aplicativos): ações do pacote em uma linha na janela mínima
+  * feat(provedores): alinhe fontes de uso e fonte HTTP ao T3
+  * feat(provedores): alinhe geradores de texto e ações de seção ao T3
+  * feat(provedores): alinhe o assistente Adicionar provedor ao T3
+  * fix(provedores): avise do reinício só no servidor OpenCode externo
+  * feat(provedores): backend da paridade com o T3
+  * fix(provedores): ajuste a aba web após a revisão da paridade
+  * feat(provedores): alinhe a aba Provedores do cliente web ao T3 Code
+  * fix(configurações): sem coluna vazia no carregamento da janela mínima
+  * fix(configurações): devolva a largura inteira ao formulário na janela mínima com zoom
+  * feat(configurações): Conexões e categorias da VR nas medidas do T3
+  * fix(menus): use o vermelho do tema na ação destrutiva e iguale os blocos do vazio de Arquivados
+  * feat(configurações): alinhe Browser e Projetos arquivados ao T3
+  * fix(controles): preserve a sombra dos botões de ícone preenchidos e quebre palavras longas nas linhas
+  * feat(configurações): agrupe Aparência como o T3 e alinhe controles base
+  * fix(configurações): descreva o pré-aquecimento pelo que ele faz
+  * feat(configurações): agrupe Geral por assunto e mostre a versão só uma vez
+  * test(voz): use a assinatura atual de revealItem
+  * test(início): Configurações abre como modal na página inicial
+  * feat(configurações): atalhos com popover de condição e voz em dobra avançada
+  * fix(tarefas): empilhe os controles da porta no cartão mais estreito
+  * test(tarefas): use o menu do cartão e mostre a falha do token no diálogo
+  * docs(configurações): registre a moldura do T3
+  * feat(configurações): Tarefas agendadas e Logs no desenho do T3
+  * test(configurações): fixe a moldura do T3 em testes e corrija o que eles acusaram
+  * fix(conexoes): conceda todas as permissões ao aprovar um computador
+  * test(ui): espere o texto da nota do computador remoto, não só a linha
+  * feat(configurações): abra como modal do T3, com trilho compacto e primitivas na mesma medida
+  * fix(aplicativos): use só a leitura mais nova do outro computador
+  * fix(aplicativos): não descarte aplicativos escolhidos antes de o índice ser conferido
+  * fix(aplicativos): prenda o rascunho do pacote ao computador e espere o catálogo
+  * fix(aplicativos): some as escolhas feitas durante um salvamento
+  * fix(aplicativos): não perca o rascunho do pacote ao navegar ou salvar devagar
+  * fix(aplicativos): mantenha o editor aberto até o outro computador aceitar
+  * fix(aplicativos): não grave pacotes nem corrija versões durante uma remoção
+  * fix(aplicativos): impeça que um pacote traga de volta a importação removida
+  * fix(aplicativos): feche os achados do council na remoção e no armazenamento
+  * fix(codigo): não ocupe o dobro do disco ao importar código descompilado
+  * feat(aplicativos): refaça a tela em abas e retire dos pacotes o que foi removido
+  * feat(ui): alinhe interface e interações do desktop e da web ao T3 Nightly
+  * fix(claude): mostre a versão dos aliases e inclua Opus 5.6 e Sonnet 5.6
+  * fix(aplicativos): mostre o cancelamento da importação enquanto a limpeza roda
+  * feat(audit): informe que a Auditoria DB é usada pela equipe interna da VR Software
+  * test(ui): conclua a incubação das Configurações nas esperas, sem depender da CPU livre
+  * Move tarefas para Detalhes e aprimora a edição e a renderização de Markdown no desktop
+  * test(ui): isole a conta Codex do assistente e aguarde as sugestões do menu de comandos
+  * fix(chat): evite travar a interface ao arquivar com o Codex indisponível
+  * fix(providers): Codex com provedor personalizado sem login ChatGPT falso
+  * fix(chat): preserve o Markdown nos envios seguintes e oculte a instrução de retomada automática
+  * chore(release): start 0.6.26
 
   </details>
