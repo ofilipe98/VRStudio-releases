@@ -1,66 +1,47 @@
-version: 0.6.26-beta.6
+version: 0.6.26-beta.7
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.6/Keystone-Studio-0.6.26-beta.6-x64.exe
-    sha512: +gFOZOTcD/wSyxWZjqCDmMFCwZgfhn0VnRQ/TGm2DjXck6b/g3suzpzqH56N9jBir1kpy7QWKqXv3sShUmXlow==
-    size: 644504096
-releaseDate: '2026-12-23T19:34:31Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.7/Keystone-Studio-0.6.26-beta.7-x64.exe
+    sha512: LbhVTawV1wMhAdo8uEKDJ8BacFqZaAwnY8d4FUq0+anG0ge+rPNF00Lm7mid8bWsDg+Tg41eFA6UjN1Eu7Sc9A==
+    size: 644829066
+releaseDate: '2026-12-24T05:28:11Z'
 releaseNotes: |
-  **v0.6.26-beta.6** · 45 mudanças de 1 colaborador
+  **v0.6.26-beta.7** · 26 mudanças de 1 colaborador
 
-  - **Auditoria.** Entenda antes de propor e responda ao analista e ao cliente.
-  - **Chat.** Não releia turnos grandes já encerrados ao recarregar a conversa.
-  - **Código.** Isole análise Java da importação em processo auxiliar spawn.
-  - **Chat.** Evite releitura do histórico e prepare cache fora da interface.
+  - **Conversas.** Pastas das conversas sem projeto em paridade com o t3.
+  - **Runtime.** Mantenha o runtime vivo entre os turnos.
+  - **Inicio,configuracoes.** Prepare as abas antes do clique e o Chromium durante o preparo.
+  - **Importação.** Recrie os índices do código no fim da carga.
 
-  ### Mais 38 correções e melhorias de desempenho.
+  ### Mais 17 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(auditoria): entenda antes de propor e responda ao analista e ao cliente
-  * fix(audit): preserve o erro do SQL quando a busca extra no catálogo falha
-  * fix(testes): espere o formulário parar de rolar antes de medir o aviso
-  * fix(testes): leia o tipo de itens QML sem deixar QMetaObject morto registrado
-  * fix(testes): relate a falha sem imprimir objetos Qt já desmontados
-  * fix(scripts): grave as capturas de citações e contexto na pasta pedida
-  * fix(scripts): atualize verificações de estado vazio em nightly e surfaces
-  * fix(scripts): aguarde Loaders aninhados e layout estável nas revisões de Configurações
-  * fix(scripts): leia followingRoles, fillPalette e spreads em generate_t3_themes
-  * perf(chat): não releia turnos grandes já encerrados ao recarregar a conversa
-  * perf(código): isole análise Java da importação em processo auxiliar spawn
-  * perf(chat): evite releitura do histórico e prepare cache fora da interface
-  * fix(provedores): não troque o runtime por um resultado anterior ao fim da instalação
-  * fix(desfazer): execute o desarquivamento de conversa fora da thread da UI
-  * perf(provedores): calcule compatibilidade e runtime gerenciado do Antigravity fora da thread da UI
-  * test(timeline): espere o Chromium decodificar a imagem antes de medir
-  * perf(timeline): limpe a saída truncada já salva sem refazer as conversas
-  * fix(timeline): una linhas de compactação seguidas do mesmo run
-  * fix(timeline): exiba aviso e cópia de caminho na saída truncada do Claude
-  * fix(claude): preserve o modelo escolhido durante o turno e atualize o seletor aberto
-  * fix(claude): desativa tools de Artifact em conversas filhas delegadas
-  * fix(claude): atualiza o modelo da conversa em restrição da organização
-  * fix(claude): registra código de saída de comandos que falham
-  * fix(audit): consultar o catálogo após falhas de coluna ou relação sem repetir SQL
-  * fix(barra lateral): oculte o cartão que saiu da lista ao concluir a conversa
-  * fix(configurações): mantenha visível a linha selecionada sobre a nova cor da navegação
-  * fix(configurações): pinte a navegação com a cor de barra do t3 no tema padrão escuro
-  * fix(ui): meça o conteúdo próprio de qualquer VrButton na criação
-  * fix(ui): desative cabeçalho de estante vazia na barra lateral
-  * fix(ui): preserve largura do ícone em VrProviderAction na primeira criação
-  * fix(timeline): selecione todo o código inline no duplo clique
-  * fix(timeline): destaque a citação com 80% no tema escuro
-  * fix(timeline): oculte as linhas ::: das perguntas finais do Codex
-  * fix(timeline): reconheça títulos de código com ~, colchetes e parênteses
-  * test(opencode): exija a recusa do agendador nativo em todos os perfis
-  * fix(timeline): ignore o texto retirado desde o início da releitura
-  * fix(claude): descarta texto parcial de retry de stream via assistant_withdrawn
-  * fix(claude): mantém subagente em segundo plano ativo até task_notification
-  * fix(provedores): não prenda o turno a comandos iniciados em segundo plano
-  * fix(opencode): alinhe audit_file_permissions com a negação do agendador nativo
-  * style(test): ajuste a quebra de linha dos imports em test_opencode_profiles
-  * fix(opencode): mova comando longo para segundo plano ao receber steer
-  * fix(opencode): negue as tools nativas do agendador do OpenCode
-  * fix(antigravity): reconheça status numérico de gateway em STATUS_ERROR
-  * fix(antigravity): descarte a sessão nativa após mídia inválida salva (INVALID_MEDIA)
+  * test(hang-watch): espere o nome da memória compartilhada, não só o arquivo
+  * fix(runtime): poupe a sessão mantida ao desarquivar e não segure a janela ao salvar um provider
+  * fix(runtime): retire a credencial se o fim do turno quebrar e ignore a versão do CLI anterior
+  * test(barra-lateral): compare a rolagem com a marca da própria abertura
+  * fix(runtime): Parar, sair da conta e fim recusado também largam a reserva
+  * fix(runtime): espere a reserva encerrada antes de retomar a sessão
+  * test(opencode): o servidor privado fica guardado depois da resposta
+  * fix(runtime): tire os poderes da credencial antes de avisar o fim do turno
+  * fix(claude): não perca a resposta sobre um trabalho em segundo plano
+  * fix(runtime): feche as corridas da reserva entre os turnos
+  * fix(opencode): devolva o servidor real para a reserva depois do turno
+  * perf(runtime): mantenha o runtime vivo entre os turnos
+  * fix(importação): aceite assinaturas acima de 64 KiB no pacote acelerado
+  * perf(inicio,configuracoes): prepare as abas antes do clique e o Chromium durante o preparo
+  * fix(testes): tire prazos de relógio dos testes que falhavam sob carga
+  * fix(testes): meça só o deslizamento da roda e grave o turno ativo no banco
+  * fix(ui): não leia a área de transferência enquanto a página é montada
+  * feat(conversas): pastas das conversas sem projeto em paridade com o t3
+  * fix(remoto): mantenha a mensagem e o composer no lugar ao criar a conversa
+  * fix(temas): mantenha a rolagem e o foco ao aplicar um tema
+  * fix(testes): espere a animação do hover em vez de um tempo fixo
+  * fix(chat): mova o rascunho ao trocar o projeto em vez de criar outro
+  * perf(importação): recrie os índices do código no fim da carga
+  * fix(barra lateral): não pinte a mensagem do aviso sobre "Ctrl+Z para desfazer"
+  * docs(desempenho): registre a rodada visual e os tempos de abertura contra o T3
+  * docs(desempenho): compare o Studio com o T3 Nightly 6683 e proponha o plano de paridade
 
   </details>
