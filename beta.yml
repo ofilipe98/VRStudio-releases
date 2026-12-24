@@ -1,47 +1,79 @@
-version: 0.6.26-beta.7
+version: 0.6.26-beta.8
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.7/Keystone-Studio-0.6.26-beta.7-x64.exe
-    sha512: LbhVTawV1wMhAdo8uEKDJ8BacFqZaAwnY8d4FUq0+anG0ge+rPNF00Lm7mid8bWsDg+Tg41eFA6UjN1Eu7Sc9A==
-    size: 644829066
-releaseDate: '2026-12-24T05:28:11Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.8/Keystone-Studio-0.6.26-beta.8-x64.exe
+    sha512: 7LoxBGw4epevX7xH7nWoyFiyQymnJZapf5R/SCrNICWh09bdwZqoI6P56qHPU8o5Qd4zvSrfNI0g5VctUzQf3w==
+    size: 645325810
+releaseDate: '2026-12-24T15:41:04Z'
 releaseNotes: |
-  **v0.6.26-beta.7** · 26 mudanças de 1 colaborador
+  **v0.6.26-beta.8** · 58 mudanças de 1 colaborador
 
-  - **Conversas.** Pastas das conversas sem projeto em paridade com o t3.
-  - **Runtime.** Mantenha o runtime vivo entre os turnos.
-  - **Inicio,configuracoes.** Prepare as abas antes do clique e o Chromium durante o preparo.
-  - **Importação.** Recrie os índices do código no fim da carga.
+  - **Composer.** Sugira a próxima mensagem depois da resposta.
+  - **Lateral.** Conclua sozinhas as conversas inativas, se quiser.
+  - **Paleta.** Abra um arquivo do projeto com Ctrl+P.
+  - **Conversa.** Escolha quais chamadas de ferramentas aparecem.
 
-  ### Mais 17 correções e melhorias de desempenho.
+  ### Mais 28 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test(hang-watch): espere o nome da memória compartilhada, não só o arquivo
-  * fix(runtime): poupe a sessão mantida ao desarquivar e não segure a janela ao salvar um provider
-  * fix(runtime): retire a credencial se o fim do turno quebrar e ignore a versão do CLI anterior
-  * test(barra-lateral): compare a rolagem com a marca da própria abertura
-  * fix(runtime): Parar, sair da conta e fim recusado também largam a reserva
-  * fix(runtime): espere a reserva encerrada antes de retomar a sessão
-  * test(opencode): o servidor privado fica guardado depois da resposta
-  * fix(runtime): tire os poderes da credencial antes de avisar o fim do turno
-  * fix(claude): não perca a resposta sobre um trabalho em segundo plano
-  * fix(runtime): feche as corridas da reserva entre os turnos
-  * fix(opencode): devolva o servidor real para a reserva depois do turno
-  * perf(runtime): mantenha o runtime vivo entre os turnos
-  * fix(importação): aceite assinaturas acima de 64 KiB no pacote acelerado
-  * perf(inicio,configuracoes): prepare as abas antes do clique e o Chromium durante o preparo
-  * fix(testes): tire prazos de relógio dos testes que falhavam sob carga
-  * fix(testes): meça só o deslizamento da roda e grave o turno ativo no banco
-  * fix(ui): não leia a área de transferência enquanto a página é montada
-  * feat(conversas): pastas das conversas sem projeto em paridade com o t3
-  * fix(remoto): mantenha a mensagem e o composer no lugar ao criar a conversa
-  * fix(temas): mantenha a rolagem e o foco ao aplicar um tema
-  * fix(testes): espere a animação do hover em vez de um tempo fixo
-  * fix(chat): mova o rascunho ao trocar o projeto em vez de criar outro
-  * perf(importação): recrie os índices do código no fim da carga
-  * fix(barra lateral): não pinte a mensagem do aviso sobre "Ctrl+Z para desfazer"
-  * docs(desempenho): registre a rodada visual e os tempos de abertura contra o T3
-  * docs(desempenho): compare o Studio com o T3 Nightly 6683 e proponha o plano de paridade
+  * feat(composer): sugira a próxima mensagem depois da resposta
+  * fix(configurações): deixe um botão por ação e o estado da fonte ao lado do nome
+  * docs(desempenho): arquive o relatório de paridade com os lotes concluídos
+  * docs(desenvolvimento): inclua os módulos novos dos lotes de paridade no mapa
+  * fix(orquestração): use o nome da marca nas instruções reenviadas ao modelo
+  * docs(desempenho): registre o resultado do lote 5 e as decisões dele
+  * feat(lateral): conclua sozinhas as conversas inativas, se quiser
+  * feat(paleta): abra um arquivo do projeto com Ctrl+P
+  * feat(conversa): escolha quais chamadas de ferramentas aparecem
+  * feat(chat): comece com o modelo alternativo quando o padrão está sem uso
+  * feat(teclado): vá de uma área a outra da janela com F6
+  * feat(chat): abra a conversa na sua última mensagem, se quiser
+  * feat(composer): ofereça /fork e /goal no menu /
+  * docs(desempenho): registre os resultados do lote 2
+  * fix(barra lateral): espere o cartão da seção nova para levar o foco
+  * perf(barra lateral): atualize só o cartão da conversa que mudou
+  * fix(timeline): refaça as alturas dos artigos fora da tela após o zoom
+  * fix(timeline): alinhe o ícone e o nome no cabeçalho do bloco de código
+  * fix(testes): dê uma pasta de evidência própria a cada execução simultânea
+  * fix(chat): tire da conversa a mensagem recusada que volta ao composer
+  * docs(desempenho): registre os resultados dos lotes 3, 3B e 4
+  * fix(options): leia comandos nativos e tools na pasta da conversa aberta
+  * fix(web): separe a edição da fonte do Markdown do realce do desktop
+  * test(orquestração): feche o Studio com três partidas esperando o ritmo
+  * test(orquestração): mate um processo real e confira a retomada das tarefas
+  * fix(orquestração): dê sempre um fim à continuação que espera a filha ficar livre
+  * docs(decisões): registre as decisões dos lotes de paridade com o T3
+  * feat(orquestração): continue a tarefa delegada depois de reiniciar o Studio
+  * perf(agenda): acorde o agendador no próximo vencimento, não a cada 30 s
+  * feat(orquestração): inicie a tarefa delegada em segundo plano e respeite a recusa por carga
+  * feat(chat): envie o guia VR e a orquestração uma vez por sessão nativa
+  * fix(composer): atualize o rascunho fora da tela quando a imagem termina
+  * fix(skills): ofereça em $ e / as skills da pasta da conversa aberta
+  * fix(composer): não deixe a repintura do Markdown valer como edição digitada
+  * perf(composer): grave a imagem colada fora da thread da interface
+  * feat(composer): ordene o @ por relevância e mostre o tipo do arquivo
+  * feat(composer): ligue o Markdown por padrão, como no T3
+  * perf(composer): pare de medir o rascunho inteiro a cada tecla
+  * fix(composer): abra o seletor local no provider atual sem favoritos
+  * fix(composer): preserve o Desfazer ao escolher e ignore o Enter segurado
+  * fix(composer): liste no @ a pasta da conversa aberta
+  * perf(chat): agrupe os avisos ao composer numa rajada de ferramentas
+  * perf(timeline): não meça tabelas de artigos fora da tela a cada pacote
+  * feat(timeline): mostre o logo da linguagem no bloco de código
+  * perf(timeline): refaça só o bloco do diagrama Mermaid pronto
+  * fix(chat): mostre a mensagem antes de copiar os anexos
+  * fix(timeline): mostre o texto retido quando o modelo faz uma pausa
+  * feat(configuracoes): ligue e desligue a seção Trabalhando em Geral
+  * feat(barra-lateral): separe as conversas em execução na seção Trabalhando
+  * fix(modelos): mostre um nome legível enquanto o catálogo não chega
+  * feat(terminal): mostre só o terminal, com os ícones no canto como no T3
+  * fix(paleta): dê linha própria ao rótulo da seção e siga a densidade do T3
+  * fix(configuracoes): tire a barra de rolagem de cima dos cartões e não cite outro modelo de voz
+  * feat(voz): mostre o modelo local na seção principal, com Baixar e Usar modelo
+  * feat(notificacoes): escolha aviso, som e só quando a conversa precisa de você
+  * feat(tarefas): ofereça os três modelos prontos do T3 na lista vazia
+  * feat(atalhos): adicione, desative e restaure atalhos em Configurações
+  * feat(energia): mantenha o computador ativo enquanto houver turno
 
   </details>
