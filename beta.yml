@@ -1,79 +1,59 @@
-version: 0.6.26-beta.8
+version: 0.6.27-beta.1
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.26-beta.8/Keystone-Studio-0.6.26-beta.8-x64.exe
-    sha512: 7LoxBGw4epevX7xH7nWoyFiyQymnJZapf5R/SCrNICWh09bdwZqoI6P56qHPU8o5Qd4zvSrfNI0g5VctUzQf3w==
-    size: 645325810
-releaseDate: '2026-12-24T15:41:04Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.1/Keystone-Studio-0.6.27-beta.1-x64.exe
+    sha512: 4txDU9DRZLUR7xGAPYUxVuGFj1pxstCU1VWhLmfBxj41qvc6Nj6DL2YRnywQlydroZDQ+yl6fau1oqbQW1fsMg==
+    size: 645397320
+releaseDate: '2026-12-26T07:06:24Z'
 releaseNotes: |
-  **v0.6.26-beta.8** · 58 mudanças de 1 colaborador
+  **v0.6.27-beta.1** · 38 mudanças de 1 colaborador
 
-  - **Composer.** Sugira a próxima mensagem depois da resposta.
-  - **Lateral.** Conclua sozinhas as conversas inativas, se quiser.
-  - **Paleta.** Abra um arquivo do projeto com Ctrl+P.
-  - **Conversa.** Escolha quais chamadas de ferramentas aparecem.
+  - **Ortografia.** Pause o coletor cíclico durante a carga dos dicionários Hunspell.
+  - **Testes.** Reserve 2 núcleos físicos para a fila nativa do Chromium no gate.
+  - **Testes.** Retenha conexões SQLite na fixture audit_env.
+  - **Testes.** Retenha conexões SQLite em test_context_handoff.
 
-  ### Mais 28 correções e melhorias de desempenho.
+  ### Mais 27 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(composer): sugira a próxima mensagem depois da resposta
-  * fix(configurações): deixe um botão por ação e o estado da fonte ao lado do nome
-  * docs(desempenho): arquive o relatório de paridade com os lotes concluídos
-  * docs(desenvolvimento): inclua os módulos novos dos lotes de paridade no mapa
-  * fix(orquestração): use o nome da marca nas instruções reenviadas ao modelo
-  * docs(desempenho): registre o resultado do lote 5 e as decisões dele
-  * feat(lateral): conclua sozinhas as conversas inativas, se quiser
-  * feat(paleta): abra um arquivo do projeto com Ctrl+P
-  * feat(conversa): escolha quais chamadas de ferramentas aparecem
-  * feat(chat): comece com o modelo alternativo quando o padrão está sem uso
-  * feat(teclado): vá de uma área a outra da janela com F6
-  * feat(chat): abra a conversa na sua última mensagem, se quiser
-  * feat(composer): ofereça /fork e /goal no menu /
-  * docs(desempenho): registre os resultados do lote 2
-  * fix(barra lateral): espere o cartão da seção nova para levar o foco
-  * perf(barra lateral): atualize só o cartão da conversa que mudou
-  * fix(timeline): refaça as alturas dos artigos fora da tela após o zoom
-  * fix(timeline): alinhe o ícone e o nome no cabeçalho do bloco de código
-  * fix(testes): dê uma pasta de evidência própria a cada execução simultânea
-  * fix(chat): tire da conversa a mensagem recusada que volta ao composer
-  * docs(desempenho): registre os resultados dos lotes 3, 3B e 4
-  * fix(options): leia comandos nativos e tools na pasta da conversa aberta
-  * fix(web): separe a edição da fonte do Markdown do realce do desktop
-  * test(orquestração): feche o Studio com três partidas esperando o ritmo
-  * test(orquestração): mate um processo real e confira a retomada das tarefas
-  * fix(orquestração): dê sempre um fim à continuação que espera a filha ficar livre
-  * docs(decisões): registre as decisões dos lotes de paridade com o T3
-  * feat(orquestração): continue a tarefa delegada depois de reiniciar o Studio
-  * perf(agenda): acorde o agendador no próximo vencimento, não a cada 30 s
-  * feat(orquestração): inicie a tarefa delegada em segundo plano e respeite a recusa por carga
-  * feat(chat): envie o guia VR e a orquestração uma vez por sessão nativa
-  * fix(composer): atualize o rascunho fora da tela quando a imagem termina
-  * fix(skills): ofereça em $ e / as skills da pasta da conversa aberta
-  * fix(composer): não deixe a repintura do Markdown valer como edição digitada
-  * perf(composer): grave a imagem colada fora da thread da interface
-  * feat(composer): ordene o @ por relevância e mostre o tipo do arquivo
-  * feat(composer): ligue o Markdown por padrão, como no T3
-  * perf(composer): pare de medir o rascunho inteiro a cada tecla
-  * fix(composer): abra o seletor local no provider atual sem favoritos
-  * fix(composer): preserve o Desfazer ao escolher e ignore o Enter segurado
-  * fix(composer): liste no @ a pasta da conversa aberta
-  * perf(chat): agrupe os avisos ao composer numa rajada de ferramentas
-  * perf(timeline): não meça tabelas de artigos fora da tela a cada pacote
-  * feat(timeline): mostre o logo da linguagem no bloco de código
-  * perf(timeline): refaça só o bloco do diagrama Mermaid pronto
-  * fix(chat): mostre a mensagem antes de copiar os anexos
-  * fix(timeline): mostre o texto retido quando o modelo faz uma pausa
-  * feat(configuracoes): ligue e desligue a seção Trabalhando em Geral
-  * feat(barra-lateral): separe as conversas em execução na seção Trabalhando
-  * fix(modelos): mostre um nome legível enquanto o catálogo não chega
-  * feat(terminal): mostre só o terminal, com os ícones no canto como no T3
-  * fix(paleta): dê linha própria ao rótulo da seção e siga a densidade do T3
-  * fix(configuracoes): tire a barra de rolagem de cima dos cartões e não cite outro modelo de voz
-  * feat(voz): mostre o modelo local na seção principal, com Baixar e Usar modelo
-  * feat(notificacoes): escolha aviso, som e só quando a conversa precisa de você
-  * feat(tarefas): ofereça os três modelos prontos do T3 na lista vazia
-  * feat(atalhos): adicione, desative e restaure atalhos em Configurações
-  * feat(energia): mantenha o computador ativo enquanto houver turno
+  * fix(testes): use wait_incubated na fixture settings_window de test_settings_async_tabs
+  * perf(ortografia): pause o coletor cíclico durante a carga dos dicionários Hunspell
+  * fix(testes): isole prewarm automático em test_turn_prewarm e aguarde flush de pendingOwnMove
+  * fix(testes): use wait_incubated para páginas e pré-carregamento assíncrono de Configurações
+  * perf(testes): reserve 2 núcleos físicos para a fila nativa do Chromium no gate
+  * fix(testes): use wait_incubated para os Loaders pré-carregados de Configurações
+  * fix(testes): espere botão habilitado e dentro do recorte de connectionsSettings
+  * perf(testes): retenha conexões SQLite na fixture audit_env
+  * fix(testes): delegue until() para wait_until e aguarde fim do rebaseline na prateleira
+  * perf(testes): retenha conexões SQLite em test_context_handoff
+  * fix(testes): posicione o leitor sem acionar auto-load ao testar o botão de histórico
+  * fix(timeline): acorde artigos far alterados também em pacote completo
+  * perf(testes): rode checagem rápida antes das etapas longas do gate
+  * fix(testes): espere o botão de fechar das Configurações chegar ao lugar
+  * fix(testes): espere a proteção de deslocamento antes de clicar em Adormecidas
+  * perf(build): analise do Nuitka sem o coletor cíclico do Python
+  * fix(testes): espere a incubação das páginas criadas por Loader assíncrono
+  * perf(testes): apague os temporários dos workers em paralelo no fim do gate
+  * perf(testes): rode as janelas nativas em fila ao lado da etapa paralela
+  * fix(testes): ignore heartbeats SSE ao ler eventos em test_tailnet_auth
+  * fix(ui): evite ler metaObject do editor em watchEditorClipboard
+  * test: remova testes que não podiam falhar, repetiam outros ou só vigiavam recursos removidos
+  * test(interface): cubra cada tema, largura e escala sem o produto cartesiano
+  * fix(testes): espere o turno da mãe e aceite "starting"; corte esperas de rede e setup repetido
+  * fix(testes): aguarda turno de aviso do pai encerrar em World.ended antes de fechar
+  * fix(audit): ajusta tokens Theme.palette.danger, _paginated_result_links e ThemeInspector
+  * chore(audit): remove componentes QML mortos, fachadas sem uso, script obsoleto e clones
+  * chore(webapp): remove componentes, paginas e helpers mortos identificados na auditoria
+  * fix(audit): corrige bugs altos no cliente web (MCP, env, transferencia, Enter, voz, clipboard) e testes
+  * fix(audit): corrige 11 bugs altos em voz, startup, remoto, tema, QML, RTF e slot de conversa
+  * fix(audit): corrige 6 bugs criticos/altos em conhecimento, handoff, anexos e antigravity
+  * docs(agents): document scripts/remove_worktree.py in command tables
+  * perf(code): reuse manifest and read-only connection in ClasspathResolver (#195)
+  * perf(tests): retain SQLite connections in audit and history fixtures (#194)
+  * perf(tests): load ChatBridge and StudioBridge lazily in package __init__ (#193)
+  * perf(tooling): remove worktrees atomically and purge in background (#192)
+  * docs(agents): document fast repo search, RAM check, and avoiding fixed sleep loops (#191)
+  * chore(release): start 0.6.27
 
   </details>
