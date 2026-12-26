@@ -1,28 +1,22 @@
-version: 0.6.27-beta.2
+version: 0.6.27-beta.3
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.2/Keystone-Studio-0.6.27-beta.2-x64.exe
-    sha512: BeLJgD4fTyyyUf7pYJtL6X5P6nWW/dE8OmoCkUt/PGj7eX37FXEeBgjv4orLt3QyFu7i10J6hJ6qlhyWfSBdJg==
-    size: 645655414
-releaseDate: '2026-12-26T19:32:59Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.3/Keystone-Studio-0.6.27-beta.3-x64.exe
+    sha512: h8hCzsV4gkJzZVhwV/YizPYjtLxEG3k0Wtqw7cKq+bBnXWo63PXl3byGxqMOlr6DB/ZQyIIS8ei6cNr5aoXGdA==
+    size: 645816461
+releaseDate: '2026-12-26T21:22:33Z'
 releaseNotes: |
-  **v0.6.27-beta.2** · 10 mudanças de 1 colaborador
+  **v0.6.27-beta.3** · 4 mudanças de 1 colaborador
 
-  - [Segurança e Markdown: bloqueio de mídia de rede (UNC/SMB), caminhos Windows preservados e cópia fiel de código, listas e tabelas.,Composer e novos comandos: colagem do Excel/Word mantendo texto, imagens preservadas ao trocar de conversa, /clear, /secret e /side.,Orquestração e remoto: recuperação de orientações não lidas, preservação da sessão no Stop, gzip, timeout por progresso e deltas no terminal remoto.,Produtividade e acabamento: busca no projeto (Ctrl+Shift+F), exportar conversa em .md, linhas de argumentos MCP, busca sem acento e modo Broadcast.]
-
-  ### Mais 8 correções e melhorias de desempenho.
+  - **Chat.** Conversa paralela no painel, bandeja, MCP de todas as contas e acessos por aparelho.
+  - **Chat.** Ligue na interface os recursos que só existiam no backend e proteja segredos colados.
+  - **Configurações.** Crie o editor de adormecer fora da aba Geral.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(gate): corrige regressões de migração, preload >100, steer, Antigravity, deltas remotos e contratos UI
-  * fix(ui): corrige linhas de argumento MCP e chevron de submenu na paleta
-  * feat(lote-g2-g5): adicione busca arquivo/projeto, gateScript/silenciosa, /secret, cartões, Broadcast, MCP base e /side
-  * feat(lote-g1): adicione exportar .md, linhas de args MCP, limpeza de browser, snooze editável, previewUrl e reiniciar sessão
-  * fix(lote-f): unifique busca sem acento, reduceMotion do Windows, sombras, foco e acessibilidade
-  * perf(lote-e): adicione timeout por progresso, gzip, resync SSE, detalhe paralelo, delta terminal e matriz de acesso
-  * fix(lote-d): rastreie leitura de steer, preserve sessão no Stop e adicione fronteira de contexto (/clear)
-  * fix(lote-c): corrija colagem/envio do composer, caminhos Windows, linkify e cópia Markdown
-  * perf(lote-b): filtre handoff/send/run_messages no SQL, limite preload/cache e adicione índices
-  * fix(lote-a): bloqueie mídia de rede, corrija diálogos QML, OpenCode 2 e retenção de uso
+  * fix(configurações): crie o editor de adormecer fora da aba Geral
+  * test(chromium): prove a pergunta paralela e a busca na página em Chromium real
+  * feat(chat): conversa paralela no painel, bandeja, MCP de todas as contas e acessos por aparelho
+  * feat(chat): ligue na interface os recursos que só existiam no backend e proteja segredos colados
 
   </details>
