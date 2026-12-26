@@ -1,59 +1,28 @@
-version: 0.6.27-beta.1
+version: 0.6.27-beta.2
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.1/Keystone-Studio-0.6.27-beta.1-x64.exe
-    sha512: 4txDU9DRZLUR7xGAPYUxVuGFj1pxstCU1VWhLmfBxj41qvc6Nj6DL2YRnywQlydroZDQ+yl6fau1oqbQW1fsMg==
-    size: 645397320
-releaseDate: '2026-12-26T07:06:24Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.2/Keystone-Studio-0.6.27-beta.2-x64.exe
+    sha512: BeLJgD4fTyyyUf7pYJtL6X5P6nWW/dE8OmoCkUt/PGj7eX37FXEeBgjv4orLt3QyFu7i10J6hJ6qlhyWfSBdJg==
+    size: 645655414
+releaseDate: '2026-12-26T19:32:59Z'
 releaseNotes: |
-  **v0.6.27-beta.1** · 38 mudanças de 1 colaborador
+  **v0.6.27-beta.2** · 10 mudanças de 1 colaborador
 
-  - **Ortografia.** Pause o coletor cíclico durante a carga dos dicionários Hunspell.
-  - **Testes.** Reserve 2 núcleos físicos para a fila nativa do Chromium no gate.
-  - **Testes.** Retenha conexões SQLite na fixture audit_env.
-  - **Testes.** Retenha conexões SQLite em test_context_handoff.
+  - [Segurança e Markdown: bloqueio de mídia de rede (UNC/SMB), caminhos Windows preservados e cópia fiel de código, listas e tabelas.,Composer e novos comandos: colagem do Excel/Word mantendo texto, imagens preservadas ao trocar de conversa, /clear, /secret e /side.,Orquestração e remoto: recuperação de orientações não lidas, preservação da sessão no Stop, gzip, timeout por progresso e deltas no terminal remoto.,Produtividade e acabamento: busca no projeto (Ctrl+Shift+F), exportar conversa em .md, linhas de argumentos MCP, busca sem acento e modo Broadcast.]
 
-  ### Mais 27 correções e melhorias de desempenho.
+  ### Mais 8 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(testes): use wait_incubated na fixture settings_window de test_settings_async_tabs
-  * perf(ortografia): pause o coletor cíclico durante a carga dos dicionários Hunspell
-  * fix(testes): isole prewarm automático em test_turn_prewarm e aguarde flush de pendingOwnMove
-  * fix(testes): use wait_incubated para páginas e pré-carregamento assíncrono de Configurações
-  * perf(testes): reserve 2 núcleos físicos para a fila nativa do Chromium no gate
-  * fix(testes): use wait_incubated para os Loaders pré-carregados de Configurações
-  * fix(testes): espere botão habilitado e dentro do recorte de connectionsSettings
-  * perf(testes): retenha conexões SQLite na fixture audit_env
-  * fix(testes): delegue until() para wait_until e aguarde fim do rebaseline na prateleira
-  * perf(testes): retenha conexões SQLite em test_context_handoff
-  * fix(testes): posicione o leitor sem acionar auto-load ao testar o botão de histórico
-  * fix(timeline): acorde artigos far alterados também em pacote completo
-  * perf(testes): rode checagem rápida antes das etapas longas do gate
-  * fix(testes): espere o botão de fechar das Configurações chegar ao lugar
-  * fix(testes): espere a proteção de deslocamento antes de clicar em Adormecidas
-  * perf(build): analise do Nuitka sem o coletor cíclico do Python
-  * fix(testes): espere a incubação das páginas criadas por Loader assíncrono
-  * perf(testes): apague os temporários dos workers em paralelo no fim do gate
-  * perf(testes): rode as janelas nativas em fila ao lado da etapa paralela
-  * fix(testes): ignore heartbeats SSE ao ler eventos em test_tailnet_auth
-  * fix(ui): evite ler metaObject do editor em watchEditorClipboard
-  * test: remova testes que não podiam falhar, repetiam outros ou só vigiavam recursos removidos
-  * test(interface): cubra cada tema, largura e escala sem o produto cartesiano
-  * fix(testes): espere o turno da mãe e aceite "starting"; corte esperas de rede e setup repetido
-  * fix(testes): aguarda turno de aviso do pai encerrar em World.ended antes de fechar
-  * fix(audit): ajusta tokens Theme.palette.danger, _paginated_result_links e ThemeInspector
-  * chore(audit): remove componentes QML mortos, fachadas sem uso, script obsoleto e clones
-  * chore(webapp): remove componentes, paginas e helpers mortos identificados na auditoria
-  * fix(audit): corrige bugs altos no cliente web (MCP, env, transferencia, Enter, voz, clipboard) e testes
-  * fix(audit): corrige 11 bugs altos em voz, startup, remoto, tema, QML, RTF e slot de conversa
-  * fix(audit): corrige 6 bugs criticos/altos em conhecimento, handoff, anexos e antigravity
-  * docs(agents): document scripts/remove_worktree.py in command tables
-  * perf(code): reuse manifest and read-only connection in ClasspathResolver (#195)
-  * perf(tests): retain SQLite connections in audit and history fixtures (#194)
-  * perf(tests): load ChatBridge and StudioBridge lazily in package __init__ (#193)
-  * perf(tooling): remove worktrees atomically and purge in background (#192)
-  * docs(agents): document fast repo search, RAM check, and avoiding fixed sleep loops (#191)
-  * chore(release): start 0.6.27
+  * fix(gate): corrige regressões de migração, preload >100, steer, Antigravity, deltas remotos e contratos UI
+  * fix(ui): corrige linhas de argumento MCP e chevron de submenu na paleta
+  * feat(lote-g2-g5): adicione busca arquivo/projeto, gateScript/silenciosa, /secret, cartões, Broadcast, MCP base e /side
+  * feat(lote-g1): adicione exportar .md, linhas de args MCP, limpeza de browser, snooze editável, previewUrl e reiniciar sessão
+  * fix(lote-f): unifique busca sem acento, reduceMotion do Windows, sombras, foco e acessibilidade
+  * perf(lote-e): adicione timeout por progresso, gzip, resync SSE, detalhe paralelo, delta terminal e matriz de acesso
+  * fix(lote-d): rastreie leitura de steer, preserve sessão no Stop e adicione fronteira de contexto (/clear)
+  * fix(lote-c): corrija colagem/envio do composer, caminhos Windows, linkify e cópia Markdown
+  * perf(lote-b): filtre handoff/send/run_messages no SQL, limite preload/cache e adicione índices
+  * fix(lote-a): bloqueie mídia de rede, corrija diálogos QML, OpenCode 2 e retenção de uso
 
   </details>
