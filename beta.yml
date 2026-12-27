@@ -1,17 +1,48 @@
-version: 0.6.27-beta.4
+version: 0.6.27-beta.5
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.4/Keystone-Studio-0.6.27-beta.4-x64.exe
-    sha512: hXy7A3pQMUtd/CTta3h6jGt7TakuzOwBqFj4F3eDsm7GE7gWAklv4NuLQbNAI3aJYbqkhOW7ha9gD1cTNWCnxQ==
-    size: 645816855
-releaseDate: '2026-12-27T00:18:22Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.5/Keystone-Studio-0.6.27-beta.5-x64.exe
+    sha512: 2vxhY9r/W6Cv6pX4Bpn44Te7oRsCTJ/l7MaylUgzdNM/4xFsSjFfVdm9Yx6+WX/o7NKx5RXIYPYdAlpkHLJq5Q==
+    size: 645931572
+releaseDate: '2026-12-27T12:39:39Z'
 releaseNotes: |
-  **v0.6.27-beta.4** · 1 mudança de 1 colaborador
+  **v0.6.27-beta.5** · 27 mudanças de 1 colaborador
 
-  - **Antigravity.** Deixe o agy decidir se o modelo é válido.
+  - **Segredos.** O /secret não vaza mais para a fila, a web, outro computador, rascunhos, títulos ou prompts guardados.
+  - **Interface.** Reiniciar, parar, retomar e "Enviar agora" não travam mais a janela, e parar antes do envio sempre encerra o turno.
+  - **Tarefas agendadas.** Uma tarefa pausada ou reagendada não roda mais no horário antigo, e a condição é salva junto com ela.
+  - **Mensagens durante o turno.** Só são repetidas quando há prova de que o agente não as leu; sem prova, você é avisado.
+
+  ### Mais 24 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(antigravity): deixe o agy decidir se o modelo é válido
+  * fix(orquestração): encerre o turno parado antes do envio quando o provedor falha
+  * fix(council): rodada 12 — início de ditado órfão, anexos no aviso e lista nativa
+  * fix(council): rodada 12 — envio sem resposta, contrato de saída e Enter no ditado
+  * fix(council): rodada 11 — avisos de leitura e início repetido do ditado
+  * fix(council): rodada 11 — histórico incompleto não prova nada e aceite antes do registro
+  * test(agenda): exija que a tarefa livre termine enquanto a condição lenta espera
+  * fix(council): rodada 10 — só repete a orientação com prova e avisa quando não há
+  * fix(council): rodada 10 — orientação sem prova, edição concorrente e Esc no ditado
+  * docs(orquestração): descreva a orientação não lida depois do Stop
+  * fix(council): rodada 9 — orientação não lida antes do Stop chega ao próximo turno
+  * fix(council): rodada 9 — fim do turno OpenCode, autorização da agenda e ditado web
+  * test: espere o vigia de travamentos começar e informe o vencimento da tarefa
+  * fix(council): rodada 8 — ditado solto na preparação e listagem sem tamanho
+  * fix(council): rodada 8 — ocorrência obsoleta, identidade da Endoo e fila
+  * fix(council): rodada 7 — condição sem pasta e paradas fora da interface
+  * fix(council): rodada 7 — paginação da Endoo, reagendamento e palavra inteira
+  * fix(council): rodada 6 — parada forçada e reinício não seguram a interface
+  * fix(council): rodada 6 — pasta da condição, última execução e trava
+  * fix(council): rodada 5 — condição de uma linha e sessão perdida
+  * fix(council): rodada 5 — trava no reinício, fork automático e buscas
+  * fix(council): rodada 4 — /clear nas cópias, fila no reinício e privacidade
+  * fix(council): rodada 4 — agenda atômica, referências, Endoo e acessos
+  * fix(council): rodada 3 — projetos remotos, CRLF, modo transmissão e web
+  * fix(council): rodada 3 — segredos na gravação, Endoo, imagens e reinício
+  * fix(council): rodada 2 — terminal remoto, rascunhos, uploads e formulários
+  * fix(council): rodada 2 — ditado, navegador, modo transmissão e buscas
+  * fix(council): feche os vazamentos do /secret e corrija os achados da beta.4
 
   </details>
