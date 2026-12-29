@@ -1,32 +1,34 @@
-version: 0.6.27-beta.7
+version: 0.6.27-beta.8
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.7/Keystone-Studio-0.6.27-beta.7-x64.exe
-    sha512: NgbwmfaHRnk36k+Z4NR/4jdEuluPFkSX6WC9IEsUahtmhy+PX0rUCuLMdAdkON05sPm77RdWiNCn+r7Hx0YOFg==
-    size: 646653646
-releaseDate: '2026-12-29T00:48:53Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.8/Keystone-Studio-0.6.27-beta.8-x64.exe
+    sha512: ezpxdCHBWO1Usli1URHBaeLEZCcBu1A8SEFgieoJcV9LCGk5j3jhGDd02JClQhnFX1EwoiZtm/U/HSjIyn/ukQ==
+    size: 646777711
+releaseDate: '2026-12-29T14:26:35Z'
 releaseNotes: |
-  **v0.6.27-beta.7** · 11 mudanças de 1 colaborador
+  **v0.6.27-beta.8** · 13 mudanças de 1 colaborador
 
-  - **Tarefas e rascunhos.** Marcar tarefas ou editar um arquivo Markdown numa conexão lenta não perde mais nenhuma marca nem texto, mesmo ao fechar, reabrir ou trocar de arquivo.
-  - **Fim de linha.** Salvar ou marcar uma tarefa muda só as linhas editadas, também em arquivos que misturam CRLF e LF.
-  - **Markdown.** Caminhos do Windows, citações, tags em mensagens, imagens e links entre arquivos aparecem na web como no desktop.
-  - **Subagentes.** O Stop do Codex encerra também o subagente que ainda rodava, e um processo ocioso ou recusado do Antigravity é fechado.
+  - **Subagente ao lado da conversa.** Um clique abre o subagente numa aba do painel, com o chat completo dele, e a conversa principal continua como estava. Ctrl + clique ou o botão do meio abre na área principal. Em Configurações → Geral → Abrir subagentes em, você troca o padrão.
+  - **Parar subagente no cabeçalho da aba.** O botão saiu da barra do rodapé. Parar por ali interrompe só o subagente e guarda as mensagens que você deixou na fila dele.
+  - **Estado à vista em cada aba.** Um ponto mostra quando o subagente está executando ou esperando a sua aprovação ou resposta.
+  - **Conversa de origem no título.** O nome da conversa pai aparece no caminho do título e abre com um clique, no lugar do botão Voltar ao pai.
 
-  ### Mais 10 correções e melhorias de desempenho.
+  ### Mais 9 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * fix(markdown): council R5 — caminhos com asterisco, tags em mensagens e tarefas com código
-  * fix(arquivos): council R5 — nenhuma marca ou rascunho se perde numa conexão lenta
-  * fix(markdown): council R4 — citações com caminho do Windows e pastas como C#
-  * fix(arquivos): council R4 — tarefas iguais e conflito num arquivo reaberto
-  * fix(codex): council R3 — o Stop não perde o fim do subagente que ainda roda
-  * fix(arquivos): council R3 — marcas por arquivo, limite real e linhas repetidas
-  * fix(council): R2 — dono do rascunho e processo ocioso do Antigravity
-  * fix(council): R2 — tarefa reaberta, sessão Antigravity recusada e limites do leitor
-  * test(barra lateral): não conte a linha adormecida que já saiu da lista
-  * fix(arquivos): council R1 — rascunho colado, fim de linha e pacote reimportado
-  * fix(arquivos): council R1 — rascunho da conversa certa, tarefa certa e gravação única
+  * test(chat): tire a preparação automática da corrida com a explícita
+  * fix(council): novas tentativas de leitura da web recomeçam a cada evento
+  * feat(subagentes): mostre na aba se o subagente executa ou espera você
+  * fix(council): foco das abas, página pendente e rascunho único do subagente
+  * test(subagentes): remova a linha em branco no fim do arquivo
+  * fix(council): nova tentativa de leitura, fila retida no Parar e foco na aba
+  * fix(council): Parar da web encerra também o trabalho do subagente delegado
+  * fix(council): histórico sem lacunas, rascunho e reabertura da aba do subagente
+  * fix(council): leitura limitada após erro e artefatos do subagente na web
+  * fix(council): parada, fila e troca rápida de abas do subagente
+  * fix(council): abas por conversa na web, pai na área principal e fim real do subagente
+  * fix(subagentes): identidade própria da aba em links, teclas e fila
+  * feat(subagentes): abra o subagente ao lado da conversa, como o t3
 
   </details>
