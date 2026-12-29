@@ -1,57 +1,32 @@
-version: 0.6.27-beta.6
+version: 0.6.27-beta.7
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.6/Keystone-Studio-0.6.27-beta.6-x64.exe
-    sha512: qv/6FllshizHO6uePjnZrTETyda35/cZ3z8a0zBvBVLD4g1ro3mPjuzaVYD1vPjtgDfE9WxDH/2AJzmmuWB//A==
-    size: 646588418
-releaseDate: '2026-12-28T21:26:38Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.7/Keystone-Studio-0.6.27-beta.7-x64.exe
+    sha512: NgbwmfaHRnk36k+Z4NR/4jdEuluPFkSX6WC9IEsUahtmhy+PX0rUCuLMdAdkON05sPm77RdWiNCn+r7Hx0YOFg==
+    size: 646653646
+releaseDate: '2026-12-29T00:48:53Z'
 releaseNotes: |
-  **v0.6.27-beta.6** · 36 mudanças de 1 colaborador
+  **v0.6.27-beta.7** · 11 mudanças de 1 colaborador
 
-  - **Barra lateral.** Mostre e ordene "Concluídas" pelo momento da conclusão.
-  - **Markdown.** Siga o T3 Nightly 6924 nas respostas, nas mensagens e na leitura de arquivos.
-  - **Barra lateral.** Iguale as linhas de Concluídas e Adormecidas às do t3.
-  - **Antigravity.** Siga o T3 Nightly 6924 nos turnos com trabalho em segundo plano.
+  - **Tarefas e rascunhos.** Marcar tarefas ou editar um arquivo Markdown numa conexão lenta não perde mais nenhuma marca nem texto, mesmo ao fechar, reabrir ou trocar de arquivo.
+  - **Fim de linha.** Salvar ou marcar uma tarefa muda só as linhas editadas, também em arquivos que misturam CRLF e LF.
+  - **Markdown.** Caminhos do Windows, citações, tags em mensagens, imagens e links entre arquivos aparecem na web como no desktop.
+  - **Subagentes.** O Stop do Codex encerra também o subagente que ainda rodava, e um processo ocioso ou recusado do Antigravity é fechado.
 
-  ### Mais 27 correções e melhorias de desempenho.
+  ### Mais 10 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(barra lateral): mostre e ordene "Concluídas" pelo momento da conclusão
-  * fix(chat): mostre a barra do subagente nativo como a do t3
-  * test(composer): use a regra real de caminho de rede ao resolver um chip
-  * fix(markdown): nomeie os chips pelo arquivo todo e não toque servidores alheios
-  * fix(markdown): grave cada tarefa no seu arquivo e preserve o que foi digitado
-  * fix(chat): não perca a tecla que a página devolve depois que o foco saiu
-  * test(leitor): cubra o PDF local fora do projeto e espere a janela ativa
-  * refactor(markdown): desfaça o ciclo de imports entre a timeline e o leitor
-  * fix(markdown): corte o arquivo pelo parser e proteja tarefas e rascunhos
-  * feat(markdown): siga o T3 Nightly 6924 nas respostas, nas mensagens e na leitura de arquivos
-  * feat(barra lateral): iguale as linhas de Concluídas e Adormecidas às do t3
-  * fix(importação): recupere o pacote cujo índice terminou sem chegar ao catálogo
-  * fix(timeline): só conte o tempo do destaque da citação quando a origem aparece
-  * fix(interface): role as seções com o dedo e solte o arraste da linha que sai
-  * fix(aplicativos): conte só o que a remoção apaga e termine-a ao fechar
-  * fix(chat): prenda o limite de uso ao modelo que rodou e retome ao voltar a ele
-  * fix(antigravity): council R5 — subagentes terminam com o processo
-  * fix(antigravity): council R5 — id de ferramenta reusado e retomadas
-  * test(providers): use o provider Antigravity inteiro no contrato de protocolo
-  * fix(delegação): não conclua a tarefa antes de a mensagem dela entrar na fila
-  * fix(antigravity): council R4 — uma mensagem por resposta e últimas palavras do processo
-  * fix(interface): preserve o arraste de conversas adormecidas ao atualizar a lista
-  * fix(interface): permita arrastar conversas concluídas para o composer da auditoria
-  * fix(chat): retire o aviso de limite ao trocar de modelo ou instância
-  * fix(codex): libere a conversa quando o Stop confirma que não há turno ativo
-  * fix(antigravity): tire o nome do produto da recusa de servidores MCP
-  * fix(antigravity): council R3 — orientação na falha, worker e fim dos comandos
-  * fix(antigravity): council R3 — troca de processo e adoção sem janelas
-  * fix(antigravity): council R2 — cancelled do agente, abertura e limpeza da retomada
-  * fix(antigravity): council R2 — ordem das travas, retomadas em fila e fim definitivo
-  * fix(storage): reserve a escrita ao instalar as revisões de apresentação
-  * fix(antigravity): preserve a retomada quando o turno seguinte falha
-  * fix(antigravity): council R1 — retomada sem repetição, perguntas e processos
-  * fix(antigravity): council R1 — fim atômico do turno, processo morto e retomada na troca
-  * feat(antigravity): siga o T3 Nightly 6924 nos turnos com trabalho em segundo plano
-  * feat(aplicativos): mostre o progresso real ao remover uma importação
+  * fix(markdown): council R5 — caminhos com asterisco, tags em mensagens e tarefas com código
+  * fix(arquivos): council R5 — nenhuma marca ou rascunho se perde numa conexão lenta
+  * fix(markdown): council R4 — citações com caminho do Windows e pastas como C#
+  * fix(arquivos): council R4 — tarefas iguais e conflito num arquivo reaberto
+  * fix(codex): council R3 — o Stop não perde o fim do subagente que ainda roda
+  * fix(arquivos): council R3 — marcas por arquivo, limite real e linhas repetidas
+  * fix(council): R2 — dono do rascunho e processo ocioso do Antigravity
+  * fix(council): R2 — tarefa reaberta, sessão Antigravity recusada e limites do leitor
+  * test(barra lateral): não conte a linha adormecida que já saiu da lista
+  * fix(arquivos): council R1 — rascunho colado, fim de linha e pacote reimportado
+  * fix(arquivos): council R1 — rascunho da conversa certa, tarefa certa e gravação única
 
   </details>
