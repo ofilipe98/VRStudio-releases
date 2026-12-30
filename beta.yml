@@ -1,34 +1,17 @@
-version: 0.6.27-beta.8
+version: 0.6.27-beta.9
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.8/Keystone-Studio-0.6.27-beta.8-x64.exe
-    sha512: ezpxdCHBWO1Usli1URHBaeLEZCcBu1A8SEFgieoJcV9LCGk5j3jhGDd02JClQhnFX1EwoiZtm/U/HSjIyn/ukQ==
-    size: 646777711
-releaseDate: '2026-12-29T14:26:35Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.9/Keystone-Studio-0.6.27-beta.9-x64.exe
+    sha512: ZZ5aGLbxaZC0p8AGtzQqCASvX6o+sDeoG45iFFGAjBhYol0OIi/Ni/8JP+/sOa5xH5Ea2hd6/HFNcMgKoT4o4g==
+    size: 646786427
+releaseDate: '2026-12-30T13:50:27Z'
 releaseNotes: |
-  **v0.6.27-beta.8** · 13 mudanças de 1 colaborador
+  **v0.6.27-beta.9** · 1 mudança de 1 colaborador
 
-  - **Subagente ao lado da conversa.** Um clique abre o subagente numa aba do painel, com o chat completo dele, e a conversa principal continua como estava. Ctrl + clique ou o botão do meio abre na área principal. Em Configurações → Geral → Abrir subagentes em, você troca o padrão.
-  - **Parar subagente no cabeçalho da aba.** O botão saiu da barra do rodapé. Parar por ali interrompe só o subagente e guarda as mensagens que você deixou na fila dele.
-  - **Estado à vista em cada aba.** Um ponto mostra quando o subagente está executando ou esperando a sua aprovação ou resposta.
-  - **Conversa de origem no título.** O nome da conversa pai aparece no caminho do título e abre com um clique, no lugar do botão Voltar ao pai.
-
-  ### Mais 9 correções e melhorias de desempenho.
+  - **Agente VR.** Selecione sempre um pacote quando o modo VR está ativado.
 
   <details>
   <summary>Registro completo</summary>
 
-  * test(chat): tire a preparação automática da corrida com a explícita
-  * fix(council): novas tentativas de leitura da web recomeçam a cada evento
-  * feat(subagentes): mostre na aba se o subagente executa ou espera você
-  * fix(council): foco das abas, página pendente e rascunho único do subagente
-  * test(subagentes): remova a linha em branco no fim do arquivo
-  * fix(council): nova tentativa de leitura, fila retida no Parar e foco na aba
-  * fix(council): Parar da web encerra também o trabalho do subagente delegado
-  * fix(council): histórico sem lacunas, rascunho e reabertura da aba do subagente
-  * fix(council): leitura limitada após erro e artefatos do subagente na web
-  * fix(council): parada, fila e troca rápida de abas do subagente
-  * fix(council): abas por conversa na web, pai na área principal e fim real do subagente
-  * fix(subagentes): identidade própria da aba em links, teclas e fila
-  * feat(subagentes): abra o subagente ao lado da conversa, como o t3
+  * feat(vr): selecione sempre um pacote quando o modo VR está ativado
 
   </details>
