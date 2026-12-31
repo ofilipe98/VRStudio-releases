@@ -1,17 +1,167 @@
-version: 0.6.27-beta.9
+version: 0.6.27-beta.10
 files:
-  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.9/Keystone-Studio-0.6.27-beta.9-x64.exe
-    sha512: ZZ5aGLbxaZC0p8AGtzQqCASvX6o+sDeoG45iFFGAjBhYol0OIi/Ni/8JP+/sOa5xH5Ea2hd6/HFNcMgKoT4o4g==
-    size: 646786427
-releaseDate: '2026-12-30T13:50:27Z'
+  - url: https://github.com/ofilipe98/VRStudio-releases/releases/download/v0.6.27-beta.10/Keystone-Studio-0.6.27-beta.10-x64.exe
+    sha512: YeYY6zG6gpUC3JAGlIsCYs873XFCI5pN90wS1Z0rz1PWN8CxpYbJmFwaY6LC7Ke1z2TunCvIwHGUAdeiDbDieA==
+    size: 650312869
+releaseDate: '2026-12-31T18:44:43Z'
 releaseNotes: |
-  **v0.6.27-beta.9** · 1 mudança de 1 colaborador
+  **v0.6.27-beta.10** · 146 mudanças de 1 colaborador
 
-  - **Agente VR.** Selecione sempre um pacote quando o modo VR está ativado.
+  - **Claude: conta e login.** Entre, troque de conta e saia do Claude em Configurações → Provedores, também pelo cliente web e em outro computador.
+  - **Claude: conversa contínua.** O processo continua ativo entre as mensagens, e o trabalho em segundo plano não prende mais a resposta.
+  - **Claude: novos recursos.** Voltar no tempo e bifurcar a conversa, /goal, PDF nativo, Ultrathink, Claude no Chrome e compactação em segundo plano (desligada por padrão).
+  - **Servidores MCP.** Entrada com conta (OAuth) e aplicativos MCP dentro da conversa, no computador e na web.
+
+  ### Mais 87 correções e melhorias de desempenho.
 
   <details>
   <summary>Registro completo</summary>
 
-  * feat(vr): selecione sempre um pacote quando o modo VR está ativado
+  * test(janela): espere a janela ficar parada antes de contar os quadros
+  * feat(opencode): mostre o trabalho do subagente em cartões, como no T3
+  * fix(opencode): não perca a resposta quando o servidor anuncia o catálogo
+  * fix(providers): feche as falhas da regressão da integração
+  * fix(codex): corrija os achados finais do council
+  * feat(providers): integre os lotes do Antigravity e do OpenCode
+  * fix(codex): corrija os achados do Astra na rodada 3 do council
+  * fix(antigravity): mantenha a ordem das orientações enviadas durante a partida
+  * fix(opencode): preserve cancelamento no boot e botões nativos no diálogo QML
+  * Agrupa falhas da mesma consulta e orienta a busca de colunas no Monitor
+  * fix(codex): corrija os achados do Neon na rodada 2 do council
+  * feat(opencode): suporte texto/imagens externas, retry SQLITE_BUSY, upgrade curl e jobs V2
+  * fix(codex): corrija os achados do Opus na rodada 2 do council
+  * fix(opencode): alinhe limites de uso, isolamento externo e histórico de custos
+  * fix(codex): corrija os achados do Astra na rodada 2 do council
+  * feat(antigravity): mostre o subagente nativo como conversa e siga o objetivo do /goal
+  * feat(opencode): alinhe catálogo, variantes, comandos slash e skills nativas
+  * fix(antigravity): desacelere delegações na sobrecarga e não herde o modo Plan de outro provider
+  * fix(antigravity): explique a cota de contas corporativas e retome o download do runtime
+  * fix(antigravity): envie por caminho a mídia acima de 30 MiB e volte ao raciocínio padrão do modelo
+  * fix(antigravity): respeite limites, números exatos e o enunciado nos formulários do agente
+  * feat(opencode): habilite /compact, saída shell ao vivo, orçamento de retry e uso com raciocínio
+  * fix(codex): corrija os demais achados da rodada 1 do council
+  * fix(opencode): limpe saídas de ferramentas V2, diffs de edição e IDs de chamada
+  * fix(antigravity): leia no log da sessão o consumo do turno e a prova de que o aviso foi lido
+  * fix(opencode): preserve erros/retry no V1 e projete planos nativos V1/V2
+  * fix(antigravity): mostre compactação, avisos e a saída em blocos como eles chegam
+  * fix(opencode): corrija linhagem de subagentes e corrida de despertar em background
+  * fix(codex): corrija os achados da rodada 1 do council
+  * fix(antigravity): não segure o turno por um aviso não lido anterior ao pedido
+  * fix(antigravity): abra o login do cliente web só no cliente e recuse na hora um link inválido
+  * fix(antigravity): guarde o login só no perfil e cite as skills globais no skills.json
+  * fix(antigravity): reúna os caminhos e o comando da ferramenta antes de aprovar um pedido parcial
+  * fix(opencode): peça aprovação nos perfis restritos e formate cartões nativos
+  * Verifica a consulta de tiers na retomada e aguarda foco nativo antes de copiar
+  * Restaura Standard na partida fria e preserva diffs parciais e destinos de rede
+  * Alinha o provider Codex e os cartões de execução ao T3 Nightly 7032
+  * fix(claude): ignore avisos repetidos da mesma compactação e valide as sessões no login
+  * docs(mcp): registre OAuth, gateway HTTP/stdio e MCP Apps em PROVIDERS.md e DECISIONS.md
+  * fix(mcp): feche as lacunas de conversa, permissões e atualização de tema nos apps e cartões
+  * feat(mcp): encaminhe servidores stdio do Claude pelo gateway com catálogo e cessão a políticas
+  * fix(claude): elimine a colisão de _settings_documents após o merge
+  * fix(claude): vincule membros de workflow pelo tool_use_id do coordenador
+  * fix(claude): remova definição duplicada de _settings_documents após merge de claude-lote2
+  * docs(spec): atualize PROVIDERS e ORCHESTRATION para o comportamento final da frente F
+  * fix(claude): não reabra o processo vivo na primeira imagem, como no T3
+  * fix(claude): limite a detecção do Claude in Chrome em 250 ms, como no T3
+  * fix(claude): habilite Parar por filho, corrija membros de workflow ociosos e complete testes
+  * fix: restaure o que o commit 6a7fd8c5 desfez por engano
+  * feat(claude): mostre tokens de antes e depois na compactação, como no T3
+  * feat(aplicativos): peça ao Windows que não indexe o conteúdo do código importado
+  * feat(mcp): atenda a entrada e os apps de conversas de outro computador
+  * fix(claude): segure o processo pelo mesmo critério de servidor do T3
+  * fix(claude): encerre o que o CLI abriu também quando o processo sai sozinho
+  * fix(web): mantenha as variantes dos botões dentro da conversa
+  * fix(claude): conheça os nomes dos modelos também depois de salvar um ajuste
+  * fix(claude): recuse /goal pause e resume já no envio, como o T3
+  * feat(claude): não segure o turno com o subagente em segundo plano
+  * feat(web): desenhe o app e a entrada MCP na conversa web
+  * feat(mcp): mostre o app e a entrada MCP também na lista nativa
+  * fix(claude): releia as rotas de nuvem quando as variáveis da instância mudam
+  * fix(claude): resolva o alias pela pasta e espere a primeira leitura da lista
+  * feat(mcp): desenhe o app e o cartão de entrada na linha do tempo do desktop
+  * fix(provedores): mantenha o aviso de carregamento na página de modelos
+  * fix(claude): reconheça os modelos lidos só na pasta e os ids de nuvem salvos
+  * feat(chat): guarde o app e a entrada MCP na conversa e atenda os pedidos
+  * fix(claude): envie o id de nuvem escolhido e oculte o modelo em uso
+  * feat(claude): leve os apps, a entrada e o contexto MCP à sessão viva
+  * fix(claude): use o id da nuvem só onde a pasta resolve o mesmo modelo
+  * fix(chat): só restaure arquivos num worktree isolado, como no T3
+  * feat(claude): ligue o login ao erro de conta e o Ultrathink ao catálogo
+  * fix(web): ache o modelo padrão da conta e o esforço salvo no id exato
+  * fix(claude): mantenha no turno o relatório do subagente e reproduza as gravações do T3
+  * fix(claude): não devolva às listas um modelo oculto em uso numa conversa
+  * fix(claude): mostre cada bloco do subagente e use o id da nuvem
+  * docs(spec): corrija o nome da pasta do cache de checkpoints
+  * perf(chat): capture só o que mudou e reaproveite o cache por pasta
+  * fix(claude): liste cada modelo uma vez e procure a escolha salva num só lugar
+  * docs(claude): especifique o processo vivo, o /goal, a compactação e os anexos
+  * fix(claude): responda aos controles com a conversa ociosa e espere o mcp_status
+  * refactor(claude): retire o pré-aquecimento pós-turno, sem uso com o processo vivo
+  * feat(claude): ligue a compactação em segundo plano em Configurações → Geral
+  * fix(chat): mantenha o rascunho ao voltar e não devolva o prompt interno de anexos
+  * test(remoto): cubra voltar e limpar o objetivo numa conversa do host
+  * fix(claude): respeite a janela, a data e a ocultação de um modelo salvo
+  * feat(claude): compacte o contexto em segundo plano, desligado por padrão
+  * docs(spec): registre as regras de junções, cópia de segurança e rascunho ao voltar
+  * fix(web): mantenha o rascunho digitado ao voltar, como o T3
+  * fix(chat): não perca arquivos ao restaurar nem siga junções nos checkpoints
+  * fix(web): mostre as três ações de voltar numa linha, com restaurar em contorno
+  * fix(claude): encontre o modelo salvo pelo id exato em toda parte
+  * test(claude): cubra o ENABLE_TOOL_SEARCH e o TTL do subagente
+  * test(claude): cubra quando o Claude in Chrome é oferecido
+  * test(claude): cubra o PDF nativo e os limites dele
+  * fix(claude): leve o /goal limpo ao CLI e espere o turno dele
+  * fix(ui): ponha as ações de voltar numa linha e discretize as do objetivo
+  * fix(claude): não perca turnos nem credencial quando o processo vivo encerra
+  * test(chat): cubra voltar, fork, objetivo e Ultrathink e documente as regras
+  * feat(web): aplique as regras do Ultrathink e teste voltar e a linha do /goal
+  * feat(claude): leve o ENABLE_TOOL_SEARCH e o TTL de cache do subagente (parcial)
+  * feat(claude): ofereça o Claude in Chrome (parcial)
+  * feat(claude): anexe o PDF como documento nativo (parcial)
+  * feat(claude): defina, consulte e limpe o /goal (parcial)
+  * feat(claude): mantenha o processo vivo entre mensagens (parcial)
+  * feat(ui): voltar, Ultrathink e linha do /goal no desktop e na web (parcial)
+  * feat(chat): checkpoints de arquivos, voltar e fork nativo do Claude (parcial)
+  * fix(claude): aceite o turno que termina num bloqueio, plano ou aviso sem texto
+  * fix(claude): atenda conversas antigas no catálogo e complete linhas, avisos e contexto
+  * fix(claude): separe a chamada que lança um trabalho do trabalho em si
+  * fix(claude): preserve o subagente retomado, a parada não confirmada e os bloqueios
+  * fix(claude): leve a janela de contexto e o esforço do modelo ao CLI
+  * revert(claude): retire Implementar e Ajustar do composer
+  * test(claude): segure o turno ao vivo até o histórico da conversa carregar
+  * fix(chat): mostre uma vez só o erro de um comando que falhou
+  * feat(claude): faça o login pelo cliente web e em outro computador
+  * feat(claude): entre, troque de conta e saia do Claude pela tela de Provedores
+  * test(uso): não deixe o agy instalado decidir o resultado do Antigravity
+  * test(claude): fixe as opções de cada modelo no seletor
+  * feat(claude): implemente ou ajuste o plano proposto pelo composer
+  * fix(claude): mantenha os avisos na conversa e mostre o plano proposto
+  * fix(claude): nomeie os arquivos do patch a partir da pasta de trabalho
+  * fix(claude): leve as tarefas do subagente ao plano e não grave o arquivo original
+  * fix(claude): informe sempre o modo de permissão ao CLI
+  * fix(antigravity): não consulte os limites da conta do terminal sem login no perfil
+  * test(claude): cubra membro de workflow, MCP pendente e retomada do espelho
+  * fix(claude): nomeie o produto pela marca e aceite o leitor sem init
+  * fix(mcp): use o nome do produto no cartão web e prepare o contexto do app
+  * fix(mcp): peça as permissões declaradas e não quebre o cadastro remoto
+  * feat(web): entre nos servidores MCP e rode os MCP Apps no cliente web
+  * fix(claude): encerre a linha da chamada cortada pelo fim do turno
+  * test(claude): fixe a conversa reaberta do subagente
+  * fix(claude): capture o plano, atenda o MCP e respeite o pedido do CLI
+  * feat(web): exponha a entrada MCP e os pedidos dos MCP Apps
+  * feat(mcp): entre e saia dos servidores pelo gerenciador e pelo cartão
+  * fix(claude): deixe na conversa os avisos que o t3 deixa
+  * feat(mcp): mostre o app MCP num quadro isolado no desktop
+  * fix(claude): não ofereça a sessão quando o CLI pede e atenda a confirmação MCP
+  * fix(claude): mova comandos e subagentes para segundo plano ao orientar
+  * feat(mcp): porte os MCP Apps do t3 e os pedidos de controle MCP do Claude
+  * fix(claude): abra a linha da ferramenta enquanto a entrada é escrita
+  * feat(mcp): faça a entrada OAuth dos servidores HTTP e leve o token só pelo gateway local
+  * fix(claude): mostre a mensagem do SendUserMessage na conversa
+  * fix(claude): mantenha o trabalho do subagente na conversa dele
+  * fix(claude): iguale o catálogo de modelos ao manifesto do t3
+  * fix(claude): mostre o diff das edições, trate PowerShell como comando e nomeie cada ferramenta
+  * feat(auditoria): selecione sempre um pacote também na Auditoria DB
 
   </details>
